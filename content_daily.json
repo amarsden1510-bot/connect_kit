@@ -1,13 +1,13 @@
 {
   "edition": "",
-  "date": "Tuesday 24 November 2026",
+  "date": "Monday 30 November 2026",
   "topline": [
-    {"text": "A genuinely quiet 24-48 hours for UK education news - no major DfE, Ofsted, SEND/AP, behaviour, safeguarding or funding stories broke overnight, and nothing new has surfaced from Sheffield or South Yorkshire either.", "action": ""},
+    {"text": "A genuinely quiet 24-48 hours for UK education news - no major DfE, Ofsted, SEND/AP, behaviour, safeguarding or funding stories broke over the weekend, and nothing new has surfaced from Sheffield or South Yorkshire either.", "action": ""},
     {"text": "Rather than pad this out with last week's stories, today's briefing is short - normal service (and length) resumes as soon as something genuinely new lands.", "action": ""}
   ],
   "diary": [
-    {"date": "Thursday 26 November 2026", "color": "grey", "text": "ONS publishes its latest NEET (not in education, employment or training) statistics for the UK - relevant to post-16 pathways and AP/SEND transitions work."}
+    {"date": "Thursday 4 December 2026", "color": "grey", "text": "Deadline for academies to submit their 2026 School Workforce Census return - the underlying data for future staffing, SEND and inclusion funding decisions."}
   ],
   "sections": [],
-  "box": {"type": "jargon", "label": "Jargon-buster - AP", "intro": "Seen in SEND reform coverage this term:", "text": "'Alternative Provision' (AP) - education arranged for pupils who can't attend mainstream school, including due to exclusion, illness or SEND. Current reform proposals would shift AP toward earlier, in-school support rather than off-site placement after things break down."}
+  "box": {"type": "datapoint", "big": "6.10%", "text": "Overall pupil absence rate for the week commencing 2 November 2026, per DfE's fortnightly attendance tracker - the latest published figure, and still above pre-pandemic norms. Based on 95% of schools reporting, so treat as indicative.", "attribution": "DfE, Pupil attendance in schools, Nov 2026"}
 }
