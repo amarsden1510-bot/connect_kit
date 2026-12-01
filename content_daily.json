@@ -1,13 +1,49 @@
 {
   "edition": "",
-  "date": "Monday 30 November 2026",
+  "date": "Tuesday 1 December 2026",
   "topline": [
-    {"text": "A genuinely quiet 24-48 hours for UK education news - no major DfE, Ofsted, SEND/AP, behaviour, safeguarding or funding stories broke over the weekend, and nothing new has surfaced from Sheffield or South Yorkshire either.", "action": ""},
-    {"text": "Rather than pad this out with last week's stories, today's briefing is short - normal service (and length) resumes as soon as something genuinely new lands.", "action": ""}
+    {"text": "DfE published the draft national curriculum yesterday, 30 November. The consultation closes on 7 February 2027; first teaching is from September 2028.", "action": "Ask subject leads to read their draft programme of study and agree who co-ordinates a response."},
+    {"text": "Progress 8 would change: English, maths and science plus four other subjects from at least two of four areas.", "action": ""},
+    {"text": "Draft guidance on adapting the curriculum for pupils with SEND in mainstream settings came out alongside.", "action": ""}
   ],
   "diary": [
-    {"date": "Thursday 4 December 2026", "color": "grey", "text": "Deadline for academies to submit their 2026 School Workforce Census return - the underlying data for future staffing, SEND and inclusion funding decisions."}
+    {"date": "4 Dec 2026", "color": "grey", "text": "School workforce census 2026: deadline for submitting data."},
+    {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
+    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools to publish their 2026 to 2027 inclusion strategy statement (inclusive mainstream fund)."},
+    {"date": "7 Feb 2027", "color": "purple", "text": "DfE national curriculum consultation closes at 11:59pm."},
+    {"date": "8 Feb 2027", "color": "indigo", "text": "Ofqual consultation 'Changes to GCSEs from 2029', opened 30 November, closes at 11:45pm."}
   ],
-  "sections": [],
-  "box": {"type": "datapoint", "big": "6.10%", "text": "Overall pupil absence rate for the week commencing 2 November 2026, per DfE's fortnightly attendance tracker - the latest published figure, and still above pre-pandemic norms. Based on 95% of schools reporting, so treat as indicative.", "attribution": "DfE, Pupil attendance in schools, Nov 2026"}
+  "sections": [
+    {
+      "heading": "National policy",
+      "color": "purple",
+      "items": [
+        {"lede": "Draft curriculum out for consultation.", "body": "Published yesterday, 30 November, DfE's consultation covers draft programmes of study, first-phase GCSE content, Progress 8 and draft RE content. The final curriculum is due in summer 2027. The Year 8 reading check will be statutory from 2029/30, after a pilot in 2028/29.", "source": "DfE, 30 Nov", "url": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"}
+      ]
+    },
+    {
+      "heading": "Accountability and exams",
+      "color": "indigo",
+      "items": [
+        {"lede": "Progress 8 redesign.", "body": "DfE's 29 November proposal went to consultation yesterday, 30 November. The four areas are humanities and social sciences, creative subjects, languages, and technical and vocational learning. It would apply to pupils starting key stage 4 in September 2028.", "source": "DfE, 29 Nov", "url": "https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh", "action": "Check how your options blocks sit against the four areas before responding."},
+        {"lede": "Less exam time.", "body": "DfE said yesterday, 30 November, that it is working with Ofqual to cut around three hours, about 10%, from pupils' average GCSE exam time. It will consult on making the Year 6 grammar, punctuation and spelling test non-statutory from 2027/28.", "source": "DfE, 30 Nov", "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed"},
+        {"lede": "Vocational GCSEs.", "body": "Tes reported yesterday, 30 November, that DfE has listed 11 indicative areas, including engineering and robotics. ASCL warned of \"significant practical implications\"; Lucy Powell has said she does not expect every school to offer all vocational subjects.", "source": "Tes, 30 Nov", "url": "https://www.tes.com/magazine/news/general/vocational-gcse-subject-plan-revealed-curriculum-reforms"}
+      ]
+    },
+    {
+      "heading": "Inclusion and SEND",
+      "color": "teal",
+      "items": [
+        {"lede": "Draft SEND curriculum guidance.", "body": "Published with the consultation yesterday, 30 November: draft guidance on curriculum adaptations for pupils with SEND in mainstream settings. DfE says it will update it in due course to support specialist settings too.", "source": "DfE consultation document, 30 Nov", "url": "https://assets.publishing.service.gov.uk/media/6b0aa0c31467fac8f01bd88e/Consultation_document_-_Education_for_all_-_a_national_curriculum_with_ambition_for_every_child_accessible.pdf", "action": "Ask your SENCO to review the draft and feed into the school's response."}
+      ]
+    },
+    {
+      "heading": "Sheffield",
+      "color": "amber",
+      "items": [
+        {"lede": "Sixth-form applications open today.", "body": "Sheffield City Council's guidance says applications for 2027 entry open today, 1 December. The closing date is 31 January 2027.", "source": "Sheffield City Council", "url": "https://www.sheffield.gov.uk/sites/default/files/2026-09/sixth-form-application-info-entry-2027.pdf"}
+      ]
+    }
+  ],
+  "box": {"type": "datapoint", "big": "3 hours", "text": "The cut to pupils' average GCSE exam time that DfE says it is working on with Ofqual - around a ten per cent reduction.", "attribution": "DfE press release, 30 November 2026"}
 }
