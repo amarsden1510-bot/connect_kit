@@ -1,49 +1,48 @@
 {
   "edition": "",
-  "date": "Tuesday 1 December 2026",
+  "date": "Wednesday 2 December 2026",
   "topline": [
-    {"text": "DfE published the draft national curriculum yesterday, 30 November. The consultation closes on 7 February 2027; first teaching is from September 2028.", "action": "Ask subject leads to read their draft programme of study and agree who co-ordinates a response."},
-    {"text": "Progress 8 would change: English, maths and science plus four other subjects from at least two of four areas.", "action": ""},
-    {"text": "Draft guidance on adapting the curriculum for pupils with SEND in mainstream settings came out alongside.", "action": ""}
+    {"text": "Ofqual figures published yesterday, 1 December: 13.9% of GCSE, AS and A level students in England had at least one special consideration request approved in summer 2026, up from 12.2% in 2025.", "action": "Ask your exams officer how your school's summer 2026 requests compare with earlier years."},
+    {"text": "Tes reported yesterday, 1 December, that school standards minister Georgia Gould has committed to examining gaps in schools' staffing before vocational GCSEs are introduced.", "action": ""},
+    {"text": "Reminder: the school workforce census deadline is this Friday, 4 December.", "action": ""}
   ],
   "diary": [
     {"date": "4 Dec 2026", "color": "grey", "text": "School workforce census 2026: deadline for submitting data."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools to publish their 2026 to 2027 inclusion strategy statement (inclusive mainstream fund)."},
+    {"date": "31 Jan 2027", "color": "amber", "text": "Sheffield sixth-form applications for 2027 entry close."},
     {"date": "7 Feb 2027", "color": "purple", "text": "DfE national curriculum consultation closes at 11:59pm."},
-    {"date": "8 Feb 2027", "color": "indigo", "text": "Ofqual consultation 'Changes to GCSEs from 2029', opened 30 November, closes at 11:45pm."}
+    {"date": "8 Feb 2027", "color": "indigo", "text": "Ofqual consultation 'Changes to GCSEs from 2029' closes at 11:45pm."}
   ],
   "sections": [
     {
-      "heading": "National policy",
-      "color": "purple",
-      "items": [
-        {"lede": "Draft curriculum out for consultation.", "body": "Published yesterday, 30 November, DfE's consultation covers draft programmes of study, first-phase GCSE content, Progress 8 and draft RE content. The final curriculum is due in summer 2027. The Year 8 reading check will be statutory from 2029/30, after a pilot in 2028/29.", "source": "DfE, 30 Nov", "url": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child"}
-      ]
-    },
-    {
-      "heading": "Accountability and exams",
+      "heading": "Exams",
       "color": "indigo",
       "items": [
-        {"lede": "Progress 8 redesign.", "body": "DfE's 29 November proposal went to consultation yesterday, 30 November. The four areas are humanities and social sciences, creative subjects, languages, and technical and vocational learning. It would apply to pupils starting key stage 4 in September 2028.", "source": "DfE, 29 Nov", "url": "https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh", "action": "Check how your options blocks sit against the four areas before responding."},
-        {"lede": "Less exam time.", "body": "DfE said yesterday, 30 November, that it is working with Ofqual to cut around three hours, about 10%, from pupils' average GCSE exam time. It will consult on making the Year 6 grammar, punctuation and spelling test non-statutory from 2027/28.", "source": "DfE, 30 Nov", "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed"},
-        {"lede": "Vocational GCSEs.", "body": "Tes reported yesterday, 30 November, that DfE has listed 11 indicative areas, including engineering and robotics. ASCL warned of \"significant practical implications\"; Lucy Powell has said she does not expect every school to offer all vocational subjects.", "source": "Tes, 30 Nov", "url": "https://www.tes.com/magazine/news/general/vocational-gcse-subject-plan-revealed-curriculum-reforms"}
+        {"lede": "Special consideration requests up.", "body": "Ofqual's official statistics for England, published yesterday, 1 December, show 784,860 special consideration requests for GCSE, AS and A level in summer 2026, up about 8% from 723,445 in 2025. 95.8% were approved, and 96.2% of approvals were mark adjustments. 196,195 students had at least one request approved.", "source": "Ofqual, 1 Dec", "url": "https://www.gov.uk/government/statistics/special-consideration-in-gcse-as-and-a-level-summer-2026-exam-series", "action": "Ask your exams officer how your school's summer 2026 requests compare with earlier years."}
       ]
     },
     {
-      "heading": "Inclusion and SEND",
-      "color": "teal",
+      "heading": "Curriculum and workforce",
+      "color": "purple",
       "items": [
-        {"lede": "Draft SEND curriculum guidance.", "body": "Published with the consultation yesterday, 30 November: draft guidance on curriculum adaptations for pupils with SEND in mainstream settings. DfE says it will update it in due course to support specialist settings too.", "source": "DfE consultation document, 30 Nov", "url": "https://assets.publishing.service.gov.uk/media/6b0aa0c31467fac8f01bd88e/Consultation_document_-_Education_for_all_-_a_national_curriculum_with_ambition_for_every_child_accessible.pdf", "action": "Ask your SENCO to review the draft and feed into the school's response."}
+        {"lede": "Staffing check before vocational GCSEs.", "body": "Tes reported yesterday, 1 December, that school standards minister Georgia Gould has committed to examining gaps in schools' staffing ahead of the introduction of vocational GCSEs. Tes adds that a union leader warned the new courses will need a significant change in how teacher workload is handled.", "source": "Tes, 1 Dec (headline and summary)", "url": "https://www.tes.com/magazine/news"}
+      ]
+    },
+    {
+      "heading": "Teaching and technology",
+      "color": "magenta",
+      "items": [
+        {"lede": "AI maths tutor weaker on feedback.", "body": "Tes reported yesterday, 1 December, on Cambridge University Press & Assessment research into a Socratic-style AI maths tutor. Its own responses were mathematically accurate 93% of the time, but its feedback to students was accurate 88% of the time. Co-author Dr Xinyue Li said human teacher oversight \"remains essential\".", "source": "Tes, 1 Dec", "url": "https://www.tes.com/magazine/news/general/ai-tutors-less-effective-humans-teaching-maths", "action": "If staff are trying AI tutoring tools, ask how the feedback pupils receive is being checked."}
       ]
     },
     {
       "heading": "Sheffield",
       "color": "amber",
       "items": [
-        {"lede": "Sixth-form applications open today.", "body": "Sheffield City Council's guidance says applications for 2027 entry open today, 1 December. The closing date is 31 January 2027.", "source": "Sheffield City Council", "url": "https://www.sheffield.gov.uk/sites/default/files/2026-09/sixth-form-application-info-entry-2027.pdf"}
+        {"lede": "Ecclesfield Primary reopens.", "body": "The Star reported yesterday, 1 December, that the school reopened at 10am that day on a generator, after an electrical fault closed it on Monday 30 November. Executive headteacher Louise Chadwick said the school hoped to be reconnected to the mains this week.", "source": "The Star, 1 Dec", "url": "https://www.thestar.co.uk/news/ecclesfield-primary-school-gives-update-on-power-outage-9386515"}
       ]
     }
   ],
-  "box": {"type": "datapoint", "big": "3 hours", "text": "The cut to pupils' average GCSE exam time that DfE says it is working on with Ofqual - around a ten per cent reduction.", "attribution": "DfE press release, 30 November 2026"}
+  "box": {"type": "datapoint", "big": "13.9%", "text": "The share of GCSE, AS and A level students in England with results in summer 2026 who had at least one special consideration request approved - up from 12.2% in 2025.", "attribution": "Ofqual official statistics, published 1 December 2026"}
 }
