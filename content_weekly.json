@@ -1,103 +1,140 @@
 {
-  "edition": "Issue 11",
-  "date": "week ending Friday 27 November 2026",
+  "edition": "Issue 13",
+  "date": "week ending Friday 4 December 2026",
   "topline": [
     {
-      "text": "The dominant story for schools this fortnight is the Milburn review of youth unemployment, published 17 November: a 277-page final report commissioned by the Work and Pensions Secretary that sets a headline target of cutting the NEET rate from 13% to around 5% by 2036, and explicitly blames schools being judged on qualifications rather than destinations as part of the problem.",
-      "action": "Expect post-16 destination data and careers provision to move up the accountability agenda — worth reviewing your own destinations tracking now, ahead of any formal policy response."
+      "text": "DfE opened its consultation on a draft national curriculum on Monday 30 November. It closes on 7 February 2027; the final curriculum is due in summer 2027, for first teaching from September 2028.",
+      "action": "Ask each subject lead to read their draft programme of study and agree who co-ordinates your school's response."
     },
     {
-      "text": "DfE's own autumn term 2025/26 suspensions and exclusions statistics, published 19 November, show both measures falling — suspensions down 7% to around 312,000 and permanent exclusions down 12% to around 3,300 — which cuts against some of the 'record high' framing that's circulated this year, most of it referring to older or full-year data rather than this release.",
-      "action": "If you're using national exclusion data in a governors' report or benchmarking exercise, check you're citing this autumn-term release and not an older or misremembered figure."
+      "text": "Ofsted's annual report, published on Thursday 3 December, says 61% of London schools inspected were graded 'strong standard' or 'exceptional' for inclusion, compared with 32% across the rest of England.",
+      "action": "Look at how your own evidence on inclusion would read against Ofsted's 'strong standard' descriptors."
     },
     {
-      "text": "Two safeguarding threads landed close together: DfE quietly clarified on 17 November that most work-experience placements don't need a DBS check, while separately two multi-academy trusts (Oasis, 59 schools; GLF, 43 schools) withdrew David Walliams's books from library shelves pending unproven misconduct allegations, with ASCL now asking DfE for national guidance rather than leaving individual schools to decide.",
-      "action": "Hold off changing library stock unilaterally — worth waiting for ASCL/DfE guidance given the allegations are contested and the trust decisions are precautionary, not findings of fact."
+      "text": "Draft DfE guidance on adapting the curriculum for pupils with SEND, primarily for mainstream settings, was published on 30 November alongside the curriculum consultation.",
+      "action": "Ask your SENCO to read the draft and feed into the school's consultation response."
     },
     {
-      "text": "Locally, Sheffield had two live threads this week: a mass student walkout on 20 November over defence spending that drew in High Storrs, King Edward VII and Dronfield Henry Fanshawe pupils, and the continuing NEU strike at Talbot Specialist School, the council-maintained SEND school in Norton Lees, where further strike days are running through the rest of November.",
-      "action": "If your catchment overlaps with the schools named in the walkout coverage, it's worth checking how your own attendance and safeguarding response compared on the day."
+      "text": "DfE's teacher training funding for 2027/28, published on 3 December, sets postgraduate bursaries of £18,000 in chemistry, computing, maths and physics; Schools Week reports the rate was £29,000.",
+      "action": "If you take trainees, ask your ITT partner how the new rates may affect recruitment for September 2027."
     }
   ],
   "diary": [
     {
       "date": "4 Dec 2026",
-      "color": "amber",
-      "text": "Free breakfast clubs attendance monitoring form (covering the 9-13 November census week) closes."
+      "color": "grey",
+      "text": "School workforce census 2026: deadline (today) for returns to reach DfE."
     },
     {
-      "date": "15 Dec 2026",
-      "color": "indigo",
-      "text": "NEU's formal strike ballot of teachers and support staff over pay, funding and workload closes."
-    },
-    {
-      "date": "Dec 2026 (exact day tbc)",
+      "date": "16 Dec 2026",
       "color": "amber",
-      "text": "DfE's adult skills fund performance management review for 2026."
+      "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."
     },
     {
       "date": "31 Dec 2026",
+      "color": "teal",
+      "text": "Deadline for schools to publish their inclusion strategy (inclusive mainstream fund)."
+    },
+    {
+      "date": "31 Jan 2027",
       "color": "grey",
-      "text": "Deadline for further education college financial statements, per DfE Update 4 November."
+      "text": "Sheffield sixth-form applications for 2027 entry close."
+    },
+    {
+      "date": "7 Feb 2027",
+      "color": "purple",
+      "text": "DfE national curriculum consultation, which includes Progress 8, closes at 11:59pm."
+    },
+    {
+      "date": "8 Feb 2027",
+      "color": "magenta",
+      "text": "Ofqual consultation 'Changes to GCSEs from 2029' closes at 11:45pm."
     }
   ],
   "sections": [
     {
-      "heading": "National policy & accountability",
+      "heading": "Curriculum & assessment",
       "color": "purple",
       "items": [
         {
-          "lede": "Milburn's final NEET report lands with a steep target and a direct critique of school accountability.",
-          "body": "The Department for Work and Pensions published Alan Milburn's final report, 'From a welfare state to a working state', on 17 November — following his interim report in May — setting a target of cutting England's NEET rate from 13% to around 5% by 2036. Among its schools-facing recommendations: primary schools identifying pupils at risk of becoming NEET far earlier, work experience becoming a statutory duty rather than, as the review puts it, 'a statutory duty without enforcement', and schools held accountable for what happens to pupils after they leave rather than just the qualifications they leave with. Early commentary from the IFS and the Institute for Government is sceptical about deliverability — the recommendations span several government departments and tiers of government, and nothing here is funded or legislated yet.",
+          "lede": "Draft national curriculum out for consultation until 7 February.",
+          "body": "DfE launched 'Education for all: a national curriculum with ambition for every child' on Monday 30 November, after press releases on 28 and 29 November trailing parts of the plan. The consultation seeks views on draft programmes of study, the curriculum framework, the first phase of GCSE subject content, Progress 8 and a draft religious education curriculum. DfE intends to publish the final curriculum in summer 2027 for first teaching from September 2028, with the first new GCSEs taught from September 2029. It also sets a goal to halve the disadvantage gap in key stage 2 reading by 2035 and plans a new statutory year 8 reading check. This is the frame for most of this week's other stories: the SEND guidance, the exam changes and the Progress 8 debate all sit inside it.",
           "source": "GOV.UK",
-          "url": "https://www.gov.uk/government/publications/from-a-welfare-state-to-a-working-state-a-new-settlement-for-the-next-generation",
-          "action": "Nothing to action immediately since this is a recommendations document, not policy — but post-16 destinations tracking and careers provision are likely to get more scrutiny, so it's worth knowing where your own data stands."
+          "url": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
+          "action": "Ask each subject lead to read their draft programme of study and agree who co-ordinates your school's response before 7 February."
+        },
+        {
+          "lede": "Less GCSE exam time, and changes to primary tests.",
+          "body": "DfE's press release of 30 November says it is working with Ofqual to cut pupils' average GCSE exam time by around three hours, about 10%. Ofqual opened its own consultation, 'Changes to GCSEs from 2029', the same day; it covers subjects for first teaching in September 2029 and closes on 8 February 2027. For primary schools, DfE proposes making the key stage 2 grammar, punctuation and spelling test non-statutory and adding a year 6 teacher assessment of oracy. Secondary leaders should read this alongside the Progress 8 proposals below, since both would reshape key stage 4.",
+          "source": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
+          "action": "Share the Ofqual consultation with heads of department in the first-phase GCSE subjects."
+        },
+        {
+          "lede": "Minister says Progress 8 reform will be 'carefully monitored'.",
+          "body": "Schools Week reported on Wednesday 2 December that schools minister Georgia Gould said DfE will \"carefully monitor\" its planned Progress 8 reforms so that all pupils keep access to a broad curriculum, amid concern that humanities could take a hit. Under the revised proposal now out for consultation, Schools Week reports, the four 'breadth' buckets would be filled from at least two of four subject categories. The proposal is part of the curriculum consultation that closes on 7 February 2027.",
+          "source": "Schools Week",
+          "url": "https://schoolsweek.co.uk/dfe-to-carefully-monitor-progress-8-reforms-minister-says/",
+          "action": "Ask your curriculum lead to map current options blocks against the proposed categories before responding."
         }
       ]
     },
     {
-      "heading": "Behaviour & attendance",
+      "heading": "Inclusion & SEND",
       "color": "teal",
       "items": [
         {
-          "lede": "Official exclusions data shows suspensions and permanent exclusions both falling, not rising.",
-          "body": "DfE's autumn term 2025/26 release, published 19 November, shows the suspension rate falling to 3.77 per 10,000 pupils from 4.02 a year earlier — around 312,000 suspensions, a 7% drop from roughly 336,000. Permanent exclusions fell further, down 12% to around 3,300 from about 3,700, with the rate holding at 0.04. Persistent disruptive behaviour remains by far the most common reason cited for suspension. This is worth flagging because some sector commentary this year has described suspensions as being at a 'record' or 'six-year high' — that framing appears to trace back to a different (likely full academic year 2024/25) dataset rather than this autumn-term release, so treat any such claim with caution until you've checked which release it's citing.",
-          "source": "GOV.UK / Explore Education Statistics",
-          "url": "https://www.gov.uk/government/statistics/suspensions-and-permanent-exclusions-in-england-autumn-term-2025-to-2026",
-          "action": "Worth double-checking which release any 'record high' claim you see is based on before using it in a governors' paper — this one shows the opposite direction."
+          "lede": "Draft guidance on adapting the curriculum for pupils with SEND.",
+          "body": "Published on 30 November alongside the curriculum consultation, DfE's draft non-statutory guidance is primarily for mainstream settings. It is aimed at children and young people who still face significant barriers to learning after high-quality inclusive teaching, reasonable adjustments, targeted support and specialist advice. It says a pupil does not need a formal diagnosis or an EHC plan to be entitled to reasonable adjustments, and that a diagnosis should not, by itself, determine the curriculum response. DfE says it will keep working with the sector during 2027 to shape the final version. Tes reports that ASCL wants the content embedded in the national curriculum itself rather than in a separate document. It arrived in the same week that Ofsted reported that more than 57,000 children with an EHC plan are not being educated in a registered provider.",
+          "source": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/curriculum-offer-adaptations-for-children-and-young-people-with-send-draft-guidance",
+          "action": "Ask your SENCO to compare the draft with how curriculum adaptations are decided in your school now, and feed into the consultation response."
         }
       ]
     },
     {
-      "heading": "Funding",
+      "heading": "Ofsted & accountability",
+      "color": "indigo",
+      "items": [
+        {
+          "lede": "Ofsted's annual report points to regional gaps in inclusion and standards.",
+          "body": "Published on Thursday 3 December, Ofsted's annual report for 2025/26 sets out three challenges: regional inequalities, disengagement from education, and illegal and unsafe provision. In London, 61% of schools inspected were graded 'strong standard' or 'exceptional' for inclusion, compared with 32% across the rest of England. In the North East, Yorkshire and Humber, nearly one in four schools were graded below 'expected standard' for curriculum and teaching, around three times the London rate. Chief inspector Sir Martyn Oliver said \"we do not yet have equality of opportunity in our country\", Schools Week reports. Ofsted also says placements in unregistered alternative provision, which it cannot directly inspect, have almost doubled in four years to 40,100. Schools Week adds that 44% of schools with above-average free school meal eligibility were rated 'needs attention' or 'urgent improvement' for achievement, against 15% of those below average.",
+          "source": "Ofsted / GOV.UK",
+          "url": "https://www.gov.uk/government/news/ofsted-annual-report-inequality-of-opportunity-disengagement-and-illegal-provision-holding-some-children-back",
+          "action": "If you commission alternative provision, review each provider's registration status and how you quality-assure placements."
+        },
+        {
+          "lede": "Schools Week: lowest-attaining schools will not be compelled to join RISE.",
+          "body": "Schools Week reported late this week (3 to 4 December) that ministers have rowed back on plans to require England's lowest-attaining schools to take part in the RISE improvement programme; schools will instead be able to choose whether to take part. ASCL general secretary Pepe Di'Iasio said the change \"makes this feel more like a collaborative exercise\". No DfE publication setting out the detail had been found when this brief was compiled, so treat this as Schools Week's report for now.",
+          "source": "Schools Week",
+          "url": "https://schoolsweek.co.uk/low-attaining-schools-wont-be-forced-into-rise-scheme/",
+          "action": "If RISE support could apply to your school, ask your trust or local authority what offer to expect and when."
+        }
+      ]
+    },
+    {
+      "heading": "Exams",
+      "color": "magenta",
+      "items": [
+        {
+          "lede": "Special consideration requests up in summer 2026.",
+          "body": "Ofqual's official statistics, published on Tuesday 1 December, show 784,860 special consideration requests for GCSE, AS and A level in summer 2026, up about 8% from 723,445 in 2025. Of these, 95.8% were approved, and 196,195 students (13.9% of those with results) had at least one request approved, up from 12.2% in 2025. Special consideration is an adjustment for a student temporarily affected by illness, injury or another event outside their control at the time of an assessment. Ofqual's GCSE consultation, opened the day before, also proposes requiring awarding organisations to show how they meet its accessibility rules.",
+          "source": "Ofqual / GOV.UK",
+          "url": "https://www.gov.uk/government/statistics/special-consideration-in-gcse-as-and-a-level-summer-2026-exam-series",
+          "action": "Ask your exams officer how your own summer 2026 requests compare with earlier years."
+        }
+      ]
+    },
+    {
+      "heading": "Workforce",
       "color": "amber",
       "items": [
         {
-          "lede": "Schools operational guide update folds the schools budget support grant into the national funding formula from 2027/28.",
-          "body": "DfE's Schools Operational Guide for 2027 to 2028, updated 19 November, confirms the schools budget support grant (SBSG) — introduced as a top-up in 2026/27 — is being rolled into the national funding formula rather than continuing as a separate grant. That's a technical change rather than a funding cut or boost in itself, but it will affect how individual schools see their allocation presented from 2027/28, and finance teams will want to understand the mechanics before the next budget-setting cycle rather than after allocations land. It sits alongside the IFS's broader forecast of a roughly 9% real-terms rise in per-pupil spending between 2025/26 and 2028/29, which is the most optimistic funding outlook the sector has had in some years.",
+          "lede": "Teacher training bursaries for 2027/28 published, with lower rates.",
+          "body": "DfE published its initial teacher training funding for 2027/28 on Thursday 3 December, about two months after applications opened, Schools Week reports. The GOV.UK guidance sets postgraduate bursaries of £18,000 for chemistry, computing, design and technology, maths and physics for trainees with a relevant degree, £10,000 for languages and £5,000 for citizenship, music and religious education. Schools Week reports that the chemistry, computing, maths and physics rate was £29,000, that biology and geography no longer attract a bursary, and that DfE says it is reducing bursaries because of progress on recruitment this year. Emma Hollis of NASBTT called the approach \"short-sighted\". Issue 12 noted that applications were down 19% while the rates were still awaited.",
           "source": "GOV.UK",
-          "url": "https://www.gov.uk/government/publications/pre-16-schools-funding-local-authority-guidance-for-2027-to-2028/schools-operational-guide-2027-to-2028",
-          "action": "Finance leads should read the updated operational guide now rather than wait for the 2027/28 allocation letters, since the SBSG-into-NFF change affects how your budget line will be presented."
-        }
-      ]
-    },
-    {
-      "heading": "Safeguarding & wellbeing",
-      "color": "coral",
-      "items": [
-        {
-          "lede": "DfE clarifies that most work-experience placements don't need a DBS check.",
-          "body": "Guidance published on GOV.UK on 17 November confirms that employers don't need a DBS check — including an enhanced certificate — to offer work experience to pupils aged 16 and over under normal supervision, and that family members supervising a placement don't need one either. The position for under-16 placements is less clean: barred list checks may still be required where a child under 16 is being supervised, and legal commentary (Browne Jacobson, The Key) notes the guidance doesn't say much about how schools should evidence that the exemption conditions are actually met. Tes reports school leaders remain concerned this ambiguity could discourage smaller employers from offering placements at all.",
-          "source": "GOV.UK",
-          "url": "https://www.gov.uk/government/publications/work-experience-placements-for-under-16s-dbs-checks-and-regulated-activity/work-experience-placements-for-under-16s-dbs-checks-and-regulated-activity--2",
-          "action": "Safeguarding leads reviewing work-experience policy this term should check it against this guidance directly, particularly for any under-16 placements, rather than relying on last year's position."
-        },
-        {
-          "lede": "Trusts pull David Walliams's books from library shelves as ASCL seeks DfE guidance.",
-          "body": "Oasis Community Learning (59 schools) and GLF Schools (43 schools) have temporarily withdrawn David Walliams's books from their school libraries following misconduct allegations the author denies. ASCL has asked DfE for national guidance rather than leaving the decision to individual schools, and the response elsewhere is inconsistent — Kent County Council has made no change to its public libraries, while Camden has moved copies into storage. It's worth being clear that these are precautionary decisions by individual institutions, not findings against Walliams, and no formal process has concluded.",
-          "source": "NationalWorld",
-          "url": "https://www.nationalworld.com/news/david-walliams-books-school-library-ban-allegations-9346820",
-          "action": "If you're being asked by staff or parents what your school's position is, it's reasonable to say you're waiting for ASCL/DfE guidance rather than making a unilateral call on unproven allegations."
+          "url": "https://www.gov.uk/government/publications/funding-initial-teacher-training-itt/funding-initial-teacher-training-itt-2027-to-2028-academic-year",
+          "action": "If you host or employ trainees, ask your ITT partner how the new rates may affect recruitment for September 2027."
         }
       ]
     },
@@ -106,26 +143,25 @@
       "color": "grey",
       "items": [
         {
-          "lede": "Mass student walkout over defence spending draws in several Sheffield secondaries.",
-          "body": "Students at High Storrs School, King Edward VII School and Dronfield Henry Fanshawe School were among those expected to join a Socialist Students-organised walkout in Sheffield city centre on Friday 20 November, opposing the government's defence budget increase; Sheffield College and both city universities were also involved. High Storrs wrote to parents beforehand saying it would 'strongly prefer' pupils to stay in lessons, citing safety concerns, while South Yorkshire Police said they were planning an increased city-centre presence for the day. We haven't seen confirmed turnout figures or reports of disruption from the day itself.",
-          "source": "The Star",
-          "url": "https://www.thestar.co.uk/news/politics/sheffield-students-mass-walkout-oppose-defence-spending-9352489",
-          "action": "Worth checking with pastoral staff how your own attendance and any parental correspondence around the 20th compared with neighbouring schools named in the coverage."
+          "lede": "Sixth-form applications for 2027 entry are open.",
+          "body": "Sheffield City Council's guidance says applications for sixth-form entry in 2027 opened on Tuesday 1 December; the closing date is 31 January 2027. That gives year 11 tutors and careers leads two months to support applications.",
+          "source": "Sheffield City Council",
+          "url": "https://www.sheffield.gov.uk/sites/default/files/2026-09/sixth-form-application-info-entry-2027.pdf",
+          "action": "Check that every year 11 pupil knows the 31 January closing date."
         },
         {
-          "lede": "Strike action continues at Talbot Specialist School.",
-          "body": "NEU members at Talbot Specialist School, the council-maintained SEND school in Norton Lees, walked out on 5 November in a dispute over workload, safety and staffing levels, with the union citing a failure by the school to engage in meaningful talks. Five further strike days were planned across the rest of November, which means the action is continuing through this week; we haven't seen reporting confirming the dispute has been resolved. Unlike most Sheffield secondaries, Talbot sits under direct council control rather than an academy trust, which keeps the dispute squarely with the council rather than a trust.",
+          "lede": "Ecclesfield Primary reopens after power outage.",
+          "body": "The Star reported on 1 December that Ecclesfield Primary School, closed on Monday 30 November after a power cut and heating outage, reopened to pupils on Tuesday 1 December using a generator while it remained disconnected from mains power.",
           "source": "The Star",
-          "url": "https://www.thestar.co.uk/education/talbot-specialist-school-nov-6-2026-9334061",
-          "action": "Worth watching if your trust has SEND provision staffed similarly, since workload and safety — not pay — are the specific grounds cited."
+          "url": "https://www.thestar.co.uk/news/ecclesfield-primary-school-gives-update-on-power-outage-9386515"
         }
       ]
     }
   ],
   "box": {
     "type": "datapoint",
-    "big": "13% → 5%",
-    "text": "The Milburn review's headline target: cutting England's NEET rate from around 13% now to roughly 5% by 2036. It's an ambition, not a funded commitment — nothing in the report is yet legislated or budgeted, and the IFS and Institute for Government have both flagged deliverability as the open question.",
-    "attribution": "DWP / Alan Milburn review, published 17 November 2026"
+    "big": "61% v 32%",
+    "text": "The share of schools inspected that Ofsted graded 'strong standard' or 'exceptional' for inclusion: London, compared with the rest of England.",
+    "attribution": "Ofsted annual report 2025/26, published 3 December 2026"
   }
 }
