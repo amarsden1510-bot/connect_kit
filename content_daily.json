@@ -1,11 +1,11 @@
 {
   "edition": "",
-  "date": "Thursday 3 December 2026",
+  "date": "Friday 4 December 2026",
   "topline": [
-    {"text": "Schools Week reported yesterday, 2 December, that schools minister Georgia Gould says the government will \"carefully monitor\" its Progress 8 reforms, amid concern that humanities could take a hit.", "action": "Ask your curriculum lead to check current options against the proposed buckets before the consultation closes on 7 February 2027."},
-    {"text": "The DfE announced yesterday, 2 December, a CCTV pilot in early years settings, backed by more than £570,000, with new guidance on nursery staff's use of personal devices.", "action": ""},
-    {"text": "Tes reported yesterday, 2 December, that Andy Burnham defended the national curriculum reforms at Prime Minister's Questions after Kemi Badenoch called them \"evil\".", "action": ""},
-    {"text": "Reminder: the school workforce census deadline is tomorrow, Friday 4 December.", "action": ""}
+    {"text": "Ofsted's annual report, published yesterday, 3 December, says 57,300 children with an EHC plan are not being educated in a registered provider, and placements in unregistered alternative provision have almost doubled in four years to 40,100.", "action": "If you commission alternative provision, check each provider's registration status and how you quality-assure placements."},
+    {"text": "The same report says nearly 1 in 4 schools in the North East, Yorkshire and Humber were graded below 'expected standard' for curriculum and teaching, around three times the rate in London.", "action": ""},
+    {"text": "Schools Week reported yesterday, 3 December, that the DfE has cut most teacher training bursaries for 2027, and that low-attaining schools will not be forced into the RISE programme.", "action": ""},
+    {"text": "Reminder: the school workforce census deadline is today, 4 December.", "action": ""}
   ],
   "diary": [
     {"date": "4 Dec 2026", "color": "grey", "text": "School workforce census 2026: deadline for submitting data."},
@@ -17,27 +17,36 @@
   ],
   "sections": [
     {
-      "heading": "Accountability and curriculum",
-      "color": "purple",
+      "heading": "Ofsted annual report",
+      "color": "indigo",
       "items": [
-        {"lede": "Progress 8 to be 'carefully monitored'.", "body": "Schools Week reported yesterday, 2 December, that schools minister Georgia Gould said the government will \"carefully monitor\" its planned Progress 8 reforms to ensure all students have access to a broad curriculum, amid concern that humanities could take a hit. Under the revised proposal, the four 'breadth' buckets would be filled from at least two of four categories: humanities and social sciences, creative, languages, and technical and vocational. She said the DfE will look at what extra support schools need for vocational GCSEs, but did not confirm additional funding.", "source": "Schools Week, 2 Dec", "url": "https://schoolsweek.co.uk/dfe-to-carefully-monitor-progress-8-reforms-minister-says/", "action": "Ask your curriculum lead to check current options against the proposed buckets before the consultation closes on 7 February 2027."},
-        {"lede": "Curriculum row reaches PMQs.", "body": "Tes reported yesterday, 2 December, that prime minister Andy Burnham told Prime Minister's Questions he \"passionately\" believes in the national curriculum reforms and wants schools to be \"more than exam factories\". Conservative leader Kemi Badenoch called the reforms \"evil\" and said they would \"destroy educational outcomes for a generation\".", "source": "Tes, 2 Dec", "url": "https://www.tes.com/magazine/news/general/andy-burnham-defends-curriculum-reforms-branded-evil-tories"}
+        {"lede": "More children outside registered provision.", "body": "Ofsted's annual report for 2025/26, published yesterday, 3 December, says 57,300 children with an EHC plan are not being educated in a registered provider, 81% more than in 2022/23. Placements in unregistered alternative provision, which Ofsted cannot directly inspect, have almost doubled in four years to 40,100. The report names three challenges: regional inequalities, disengagement from education, and illegal and unsafe provision.", "source": "Ofsted press release, 3 Dec", "url": "https://www.gov.uk/government/news/ofsted-annual-report-inequality-of-opportunity-disengagement-and-illegal-provision-holding-some-children-back", "action": "If you commission alternative provision, check each provider's registration status and how you quality-assure placements."},
+        {"lede": "Regional gaps in inspection grades.", "body": "The same press release, 3 December, says that in the North East, Yorkshire and Humber nearly 1 in 4 schools were graded below 'expected standard' for curriculum and teaching, around three times the rate in London. For inclusion, 61% of London schools inspected were graded 'strong standard' or 'exceptional', compared with 32% across the rest of England.", "source": "Ofsted press release, 3 Dec", "url": "https://www.gov.uk/government/news/ofsted-annual-report-inequality-of-opportunity-disengagement-and-illegal-provision-holding-some-children-back"},
+        {"lede": "Inspectors report a heavier burden.", "body": "Schools Week reported yesterday, 3 December, on an FDA union survey of 115 HMI carried out in October: 61% said the burden of inspection had increased under the new framework, while around half said the overall quality of inspections had improved.", "source": "Schools Week, 3 Dec", "url": "https://schoolsweek.co.uk/new-ofsted-framework-has-increased-our-workload-say-inspectors/"}
       ]
     },
     {
-      "heading": "Safeguarding",
-      "color": "coral",
-      "items": [
-        {"lede": "CCTV pilot for nurseries.", "body": "A DfE press release dated yesterday, 2 December, announced a CCTV pilot and guidance for nurseries. LBC reports that the pilot is backed by more than £570,000: it will first assess nurseries already using CCTV, then test it in up to 90 early years settings from September 2027. New DfE guidance will tell nursery staff not to use personal phones and tablets while caring for children, and the government plans to consult next year on making it statutory for nurseries, childminders and other early years settings.", "source": "DfE, 2 Dec (details from LBC's report)", "url": "https://www.lbc.co.uk/article/pilot-scheme-cctv-nurseries-child-abuse-5HjdnwP_2/", "action": "If your school or trust runs nursery provision, ask the early years lead to look out for the new device guidance."}
-      ]
-    },
-    {
-      "heading": "Funding and admin",
+      "heading": "Inclusion and SEND",
       "color": "teal",
       "items": [
-        {"lede": "DfE Update: Erasmus+ window open.", "body": "The DfE Update published yesterday, 2 December, lists for academies an information item that the Erasmus+ funding window is open, and a feedback item on improving the view of universal infant free school meals and pupil premium funding information. The local authorities edition lists an update to the high needs benchmarking tool.", "source": "DfE Update, 2 Dec (item headings)", "url": "https://www.gov.uk/government/publications/dfe-update-2-december-2026"}
+        {"lede": "Draft guidance on adapting the curriculum.", "body": "Schools Week reported yesterday, 3 December, on the DfE's draft guidance for mainstream schools on adapting the curriculum for pupils with SEND. It sets out nine prerequisites to inform decisions and says a diagnosis \"should not by itself determine the curriculum response\". School leaders' union NAHT said adapting the curriculum alone is not enough.", "source": "Schools Week, 3 Dec", "url": "https://schoolsweek.co.uk/specialist-advice-on-curriculum-not-sufficient-on-its-own/", "action": "Ask your SENCO and curriculum lead to read the draft together."}
+      ]
+    },
+    {
+      "heading": "Workforce",
+      "color": "amber",
+      "items": [
+        {"lede": "Most teacher training bursaries cut.", "body": "Schools Week reported yesterday, 3 December, that the DfE has cut most teacher training bursaries for 2027. Chemistry, computing, maths and physics fall from £29,000 to £18,000 (GOV.UK's guidance gives £18,000 for trainees with a relevant degree), languages from £20,000 to £10,000, and geography and biology lose theirs. Teacher training body NASBTT called it a \"short-sighted approach\"; the DfE said it must stay focused on areas where shortages remain.", "source": "Schools Week, 3 Dec", "url": "https://schoolsweek.co.uk/dfe-slashes-most-teacher-training-bursaries-again/"},
+        {"lede": "Union raises pension payment delays.", "body": "Schools Week reported yesterday, 3 December, that NASUWT general secretary Matt Wrack has written to education secretary Lucy Powell about a \"widespread breakdown of TPS administration\" since TCS took over the Teachers' Pension Service from Capita on 1 November. The union says some teachers who applied to retire on 1 September have not been paid. Most payments are understood to have been made correctly; TCS said it recognises some members have experienced delays and is prioritising urgent cases.", "source": "Schools Week, 3 Dec", "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/", "action": "Colleagues who retired recently and have not been paid may want to contact Teachers' Pensions and their union."}
+      ]
+    },
+    {
+      "heading": "School improvement",
+      "color": "purple",
+      "items": [
+        {"lede": "RISE will not be forced on low attainers.", "body": "Schools Week reported yesterday, 3 December, that ministers have rowed back on plans to force England's lowest-attaining schools into the RISE improvement programme: schools will be able to choose whether to take part. ASCL general secretary Pepe Di'Iasio said the change \"makes this feel more like a collaborative exercise\".", "source": "Schools Week, 3 Dec", "url": "https://schoolsweek.co.uk/low-attaining-schools-wont-be-forced-into-rise-scheme/"}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - Progress 8 'buckets'", "intro": "From today's Schools Week item.", "text": "Progress 8 counts a pupil's results across eight qualification slots, known as buckets. Under the proposal now out for consultation, as Schools Week reports it, English and maths remain the first two buckets, two are for science qualifications, and the four 'breadth' buckets would be filled from at least two of four subject categories."}
+  "box": {"type": "datapoint", "big": "57,300", "text": "children with an EHC plan are not being educated in a registered provider, 81% more than in 2022/23.", "attribution": "Ofsted annual report 2025/26 press release, published 3 December 2026"}
 }
