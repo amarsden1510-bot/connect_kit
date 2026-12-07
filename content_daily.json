@@ -1,43 +1,47 @@
 {
   "edition": "",
-  "date": "Thursday 3 December 2026",
+  "date": "Monday 7 December 2026",
   "topline": [
-    {"text": "Schools Week reported yesterday, 2 December, that schools minister Georgia Gould says the government will \"carefully monitor\" its Progress 8 reforms, amid concern that humanities could take a hit.", "action": "Ask your curriculum lead to check current options against the proposed buckets before the consultation closes on 7 February 2027."},
-    {"text": "The DfE announced yesterday, 2 December, a CCTV pilot in early years settings, backed by more than £570,000, with new guidance on nursery staff's use of personal devices.", "action": ""},
-    {"text": "Tes reported yesterday, 2 December, that Andy Burnham defended the national curriculum reforms at Prime Minister's Questions after Kemi Badenoch called them \"evil\".", "action": ""},
-    {"text": "Reminder: the school workforce census deadline is tomorrow, Friday 4 December.", "action": ""}
+    {"text": "Special school leaders say the Treasury's £2.6 billion clawback of teacher pension savings will leave them with large shortfalls, Schools Week reported on Friday 4 December.", "action": "If your trust includes special schools, ask your finance lead to compare the per-place adjustment with your actual pension saving."},
+    {"text": "Tes reported on 4 December that DfE modelling puts the cost of a new duty on schools to stock and replace allergy pens at up to £16.2 million a year.", "action": ""},
+    {"text": "The Morning Star reported on 4 December that five education unions have asked the School Teachers' Review Body for a \"major pay correction\".", "action": ""}
   ],
   "diary": [
-    {"date": "4 Dec 2026", "color": "grey", "text": "School workforce census 2026: deadline for submitting data."},
+    {"date": "14 Dec 2026", "color": "coral", "text": "MHRA consultation on schools holding spare adrenaline nasal sprays closes at 11:59pm."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
-    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools to publish their 2026 to 2027 inclusion strategy statement (inclusive mainstream fund)."},
-    {"date": "31 Jan 2027", "color": "amber", "text": "Sheffield sixth-form applications for 2027 entry close."},
-    {"date": "7 Feb 2027", "color": "purple", "text": "DfE national curriculum consultation, which includes Progress 8, closes at 11:59pm."},
-    {"date": "8 Feb 2027", "color": "indigo", "text": "Ofqual consultation 'Changes to GCSEs from 2029' closes at 11:45pm."}
+    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
+    {"date": "31 Jan 2027", "color": "amber", "text": "Sheffield sixth-form applications for 2027 entry close."}
   ],
   "sections": [
     {
-      "heading": "Accountability and curriculum",
-      "color": "purple",
-      "items": [
-        {"lede": "Progress 8 to be 'carefully monitored'.", "body": "Schools Week reported yesterday, 2 December, that schools minister Georgia Gould said the government will \"carefully monitor\" its planned Progress 8 reforms to ensure all students have access to a broad curriculum, amid concern that humanities could take a hit. Under the revised proposal, the four 'breadth' buckets would be filled from at least two of four categories: humanities and social sciences, creative, languages, and technical and vocational. She said the DfE will look at what extra support schools need for vocational GCSEs, but did not confirm additional funding.", "source": "Schools Week, 2 Dec", "url": "https://schoolsweek.co.uk/dfe-to-carefully-monitor-progress-8-reforms-minister-says/", "action": "Ask your curriculum lead to check current options against the proposed buckets before the consultation closes on 7 February 2027."},
-        {"lede": "Curriculum row reaches PMQs.", "body": "Tes reported yesterday, 2 December, that prime minister Andy Burnham told Prime Minister's Questions he \"passionately\" believes in the national curriculum reforms and wants schools to be \"more than exam factories\". Conservative leader Kemi Badenoch called the reforms \"evil\" and said they would \"destroy educational outcomes for a generation\".", "source": "Tes, 2 Dec", "url": "https://www.tes.com/magazine/news/general/andy-burnham-defends-curriculum-reforms-branded-evil-tories"}
-      ]
-    },
-    {
-      "heading": "Safeguarding",
-      "color": "coral",
-      "items": [
-        {"lede": "CCTV pilot for nurseries.", "body": "A DfE press release dated yesterday, 2 December, announced a CCTV pilot and guidance for nurseries. LBC reports that the pilot is backed by more than £570,000: it will first assess nurseries already using CCTV, then test it in up to 90 early years settings from September 2027. New DfE guidance will tell nursery staff not to use personal phones and tablets while caring for children, and the government plans to consult next year on making it statutory for nurseries, childminders and other early years settings.", "source": "DfE, 2 Dec (details from LBC's report)", "url": "https://www.lbc.co.uk/article/pilot-scheme-cctv-nurseries-child-abuse-5HjdnwP_2/", "action": "If your school or trust runs nursery provision, ask the early years lead to look out for the new device guidance."}
-      ]
-    },
-    {
-      "heading": "Funding and admin",
+      "heading": "Funding and pay",
       "color": "teal",
       "items": [
-        {"lede": "DfE Update: Erasmus+ window open.", "body": "The DfE Update published yesterday, 2 December, lists for academies an information item that the Erasmus+ funding window is open, and a feedback item on improving the view of universal infant free school meals and pupil premium funding information. The local authorities edition lists an update to the high needs benchmarking tool.", "source": "DfE Update, 2 Dec (item headings)", "url": "https://www.gov.uk/government/publications/dfe-update-2-december-2026"}
+        {"lede": "Special schools fear pension shortfalls.", "body": "Schools Week reported on Friday 4 December that special school leaders expect to lose more than they save when employer contributions to the Teachers' Pension Scheme fall by 11 percentage points in April 2027. They say DfE's flat per-place adjustment overlooks the many support staff outside the scheme; the chief executive of Nexus multi-academy trust put its loss at £2 million next year. The government says schools will still have £1.7 billion more to spend nationally next year.", "source": "Schools Week, 4 Dec", "url": "https://schoolsweek.co.uk/special-schools-warn-of-huge-shortfalls-after-pensions-clawback/", "action": "If your trust includes special schools, ask your finance lead to compare the per-place adjustment with your actual pension saving."},
+        {"lede": "Unions press pay review body.", "body": "The Morning Star reported on 4 December that ASCL, Community, NAHT, NASUWT and the NEU have issued a joint statement to the School Teachers' Review Body. They say projected inflation outstrips the 3% rise planned for September 2027, which follows 3.5% in September 2026, and want real-terms pay cuts since 2010 reversed.", "source": "Morning Star, 4 Dec", "url": "https://morningstaronline.co.uk/article/teachers-unions-pay-inflation-call"}
+      ]
+    },
+    {
+      "heading": "Inclusion and SEND",
+      "color": "purple",
+      "items": [
+        {"lede": "RISE inclusion guidance page dated 4 December.", "body": "GOV.UK's list of the latest DfE publications shows the guidance 'RISE support for inclusive mainstream education' with the date 4 December. The page covers the universal RISE resources designed to help mainstream schools strengthen inclusive teaching and leadership.", "source": "DfE, GOV.UK, 4 Dec", "url": "https://www.gov.uk/government/publications/rise-support-for-inclusive-mainstream-education", "action": "Ask your SENCO to check the page for anything new before your inclusion strategy statement is finalised."}
+      ]
+    },
+    {
+      "heading": "Safeguarding and health",
+      "color": "coral",
+      "items": [
+        {"lede": "Allergy pens: the bill for schools.", "body": "Tes reported on 4 December that DfE financial modelling, obtained under freedom of information, prices allergy pens at around £150 a pair and notes they generally last 12 to 18 months. DfE told Tes the pens are currently funded from core budgets and that it is exploring business partnerships. GOV.UK's DfE list also shows the statutory guidance 'Allergy safety in schools' with the date 4 December.", "source": "Tes, 4 Dec", "url": "https://www.tes.com/magazine/news/general/schools-face-ps16m-bill-allergy-pens", "action": "Ask your business manager to check expiry dates on spare pens and budget for replacements."}
+      ]
+    },
+    {
+      "heading": "Sheffield",
+      "color": "grey",
+      "items": [
+        {"lede": "Four city schools in northern top five.", "body": "The Star reported on 6 December that four Sheffield schools are in the top five for State Comprehensive School of the Year in the North in the Sunday Times Parent Power guide: Mercia, which won the award, Tapton (second), Silverdale (fourth) and High Storrs (fifth). King Ecgbert is tenth. Mercia also won two other northern awards, The Star reports.", "source": "The Star, 6 Dec", "url": "https://www.thestar.co.uk/education/sheffield-schools-shine-in-the-sunday-times-parent-power-guide-2026-9437777"}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - Progress 8 'buckets'", "intro": "From today's Schools Week item.", "text": "Progress 8 counts a pupil's results across eight qualification slots, known as buckets. Under the proposal now out for consultation, as Schools Week reports it, English and maths remain the first two buckets, two are for science qualifications, and the four 'breadth' buckets would be filled from at least two of four subject categories."}
+  "box": {"type": "datapoint", "big": "£16.2m", "text": "The upper estimate, in DfE modelling obtained by Tes, of the yearly cost to schools of stocking and replacing allergy pens.", "attribution": "Tes, 4 December 2026"}
 }
