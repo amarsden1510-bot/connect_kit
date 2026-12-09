@@ -1,40 +1,48 @@
 {
   "edition": "",
-  "date": "Tuesday 8 December 2026",
+  "date": "Wednesday 9 December 2026",
   "topline": [
-    {"text": "Schools Week reported yesterday, 7 December, that DfE has called teacher pension delays \"not acceptable\" and is monitoring the new administrator's improvement plans daily.", "action": "Ask your HR lead to check that staff who retired this term have had their pension payments confirmed."},
-    {"text": "DfE announced a five-year education partnership with China on 7 December, along with an extension of the Mandarin Excellence Programme.", "action": ""},
-    {"text": "Two Commons select committees take evidence on children and young people's mental health this morning, 8 December.", "action": ""}
+    {"text": "Ofsted announced yesterday, 8 December, that it will no longer carry out routine school inspections in the last week before Christmas or the summer break, or during SATs week.", "action": "Share the inspection changes with your senior team and governors before the end of term."},
+    {"text": "Schools Week reported on 8 December that schools in the RISE programme will no longer face an automatic change of responsible body if they do not improve within a fixed timescale.", "action": ""},
+    {"text": "Ofqual today, 9 December, fined Pearson £420,000 over a fault in a moderation check that went undetected for about 14 years.", "action": ""}
   ],
   "diary": [
-    {"date": "8 Dec 2026", "color": "coral", "text": "Education Committee and Health and Social Care Committee joint evidence session on children and young people's mental health."},
+    {"date": "10 Dec 2026", "color": "purple", "text": "Ofsted publishes its monthly management information on state-funded school inspections, as at 30 November."},
     {"date": "14 Dec 2026", "color": "coral", "text": "MHRA consultation on schools holding spare adrenaline nasal sprays closes at 11:59pm."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
-    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy."}
+    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."}
   ],
   "sections": [
     {
-      "heading": "Workforce",
+      "heading": "Ofsted and accountability",
+      "color": "purple",
+      "items": [
+        {"lede": "Inspection timing, grading and monitoring change.", "body": "Ofsted's press release of 8 December also says report cards will carry 'not before' and 'no later than' dates, and grading will move from 'secure fit' to 'secure judgement'. Monitoring will be voluntary for 'needs attention' schools whose leadership and governance is at least expected standard. The commitments initially apply to state-funded schools; Tes reports the timing change has immediate effect.", "source": "Ofsted, GOV.UK, 8 Dec", "url": "https://www.gov.uk/government/news/ofsted-announces-changes-to-school-inspections-to-alleviate-pressure-and-publishes-new-5-year-strategy"},
+        {"lede": "DfE: 'too much emphasis' on national data.", "body": "The joint DfE and Ofsted press release of 8 December says some changes in the new inspection framework 'placed too much emphasis on nationally compared data'. Inspectors will focus more on data comparing schools with similar schools, and Ofsted's board will oversee complaints and publicly report a new 'trust' metric.", "source": "DfE, GOV.UK, 8 Dec", "url": "https://www.gov.uk/government/news/government-and-ofsted-turn-page-to-new-era-of-school-accountability-and-improvement"},
+        {"lede": "National-average wording to go by January 2027.", "body": "Schools Week reported on 8 December that chief inspector Sir Martyn Oliver has written that toolkit wording about being broadly in line with national averages will be replaced by January 2027 in the achievement section. Attendance will be judged against similar schools, with toolkits updated from summer 2027.", "source": "Schools Week, 8 Dec", "url": "https://schoolsweek.co.uk/education-secretary-confirms-raft-of-ofsted-inspection-changes/"}
+      ]
+    },
+    {
+      "heading": "School improvement",
       "color": "teal",
       "items": [
-        {"lede": "DfE: pension delays 'not acceptable'.", "body": "Schools Week reported yesterday, 7 December, that DfE is reviewing improvement plans from Tata Consultancy Services (TCS), which took over administration of the Teachers' Pension Scheme from Capita on 1 November, and is escalating urgent cases to the firm. DfE said 99.9% of pension payments were made in the first 24 days after the handover; NASUWT says members who retired on 1 September have still not received their pension, and TCS says it has added helpline staff.", "source": "Schools Week, 7 Dec", "url": "https://schoolsweek.co.uk/teacher-pension-delays-not-acceptable-says-dfe/", "action": "Ask your HR lead to check that staff who retired this term have had their pension payments confirmed."}
+        {"lede": "RISE exit routes and deadlines eased.", "body": "Schools Week reported on 8 December that DfE says schools 'will no longer be subject to an automatic change of responsible body' for missing a fixed timescale. Stuck schools, and those rated 'requires significant improvement', can leave RISE if leadership and governance is judged expected standard or better on re-inspection. A voluntary 'proactive support offer' will go to schools at greatest risk of becoming stuck.", "source": "Schools Week, 8 Dec", "url": "https://schoolsweek.co.uk/rise-deadlines-and-exit-routes-eased-after-accountability-rethink/", "action": "If your school is in RISE, ask your RISE adviser how the new exit route applies."}
       ]
     },
     {
-      "heading": "National policy",
+      "heading": "Qualifications",
       "color": "indigo",
       "items": [
-        {"lede": "UK-China education deal; Mandarin programme extended.", "body": "DfE's press release of 7 December says Education Secretary Lucy Powell and China's education minister, Huai Jinpeng, signed a five-year framework at the UK-China Education Summit in Beijing, covering schools, vocational education, higher education, language learning, and digital and AI education. Powell also announced an extension of the Mandarin Excellence Programme, and DfE will invite bids for a new contract to deliver Mandarin teaching in state schools.", "source": "DfE, GOV.UK, 7 Dec", "url": "https://www.gov.uk/government/news/uk-and-china-agree-new-5-year-education-partnership", "action": "If your school teaches Mandarin, watch GOV.UK for details of the new contract."},
-        {"lede": "Erasmus+ now listed as available support.", "body": "DfE updated the resources page of its non-statutory enrichment framework yesterday, 7 December, moving Erasmus+ from 'Future support from the government' to 'What support is available?'. DfE Update of 2 December said the Erasmus+ funding window for schools, further education providers, academy trusts and local authorities had opened.", "source": "DfE, GOV.UK, 7 Dec", "url": "https://www.gov.uk/government/publications/the-enrichment-framework-for-schools-and-colleges", "action": "Ask your languages or enrichment lead whether an Erasmus+ bid is worth exploring."}
+        {"lede": "Pearson fined £420,000.", "body": "Ofqual's press release of 9 December says a moderation control removed temporarily in 2011 was never restored, which could have affected GCSE, GCE, EPQ and Technical Award moderation. Pearson could not determine whether any learner outcomes were affected; it accepted responsibility and has strengthened its controls.", "source": "Ofqual, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check"}
       ]
     },
     {
-      "heading": "Wellbeing",
+      "heading": "Children's social care",
       "color": "coral",
       "items": [
-        {"lede": "MPs hear evidence on young people's mental health today.", "body": "The Education Committee and the Health and Social Care Committee hold a public evidence session this morning, 8 December, in their joint inquiry into children and young people's mental health. The inquiry is examining mental health support and services in education and community settings for children and young people up to the age of 25.", "source": "UK Parliament, 8 Dec", "url": "https://committees.parliament.uk/work/9627/children-and-young-peoples-mental-health/"}
+        {"lede": "Children's homes review accepted.", "body": "DfE's press release of 9 December says the government has accepted all seven headline recommendations of an expert-led review of children's homes. It concerns residential care rather than schools directly.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/news/government-to-reform-childrens-homes-to-improve-standards"}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - Erasmus+", "intro": "From today's enrichment framework item.", "text": "The EU's education exchange and partnerships programme. GOV.UK says the UK will join in 2027, covering the 2027 to 2028 academic year. Pupils and staff cannot apply directly: a school applies, on its own or through a consortium of schools."}
+  "box": {"type": "jargon", "label": "Jargon-buster - Secure fit", "intro": "From today's Ofsted item.", "text": "Under Ofsted's 2025 framework, every standard within a grade must be met before that grade can be awarded, Schools Week explains. Ofsted says it will move to 'secure judgement', resting grades more explicitly on professional judgement and a school's wider context."}
 }
