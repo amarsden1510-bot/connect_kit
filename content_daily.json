@@ -1,48 +1,40 @@
 {
   "edition": "",
-  "date": "Wednesday 9 December 2026",
+  "date": "Thursday 10 December 2026",
   "topline": [
-    {"text": "Ofsted announced yesterday, 8 December, that it will no longer carry out routine school inspections in the last week before Christmas or the summer break, or during SATs week.", "action": "Share the inspection changes with your senior team and governors before the end of term."},
-    {"text": "Schools Week reported on 8 December that schools in the RISE programme will no longer face an automatic change of responsible body if they do not improve within a fixed timescale.", "action": ""},
-    {"text": "Ofqual today, 9 December, fined Pearson £420,000 over a fault in a moderation check that went undetected for about 14 years.", "action": ""}
+    {"text": "DfE published its evidence to the School Teachers' Review Body on teachers' working conditions for 2027 yesterday, 9 December.", "action": ""},
+    {"text": "Schools Week reported on 9 December that Teach First will consult staff on proposals for 'a smaller organisation' as its trainee numbers are cut.", "action": ""},
+    {"text": "The DfE Update of 9 December reminds eligible schools and FE providers to complete the questionnaire on portable air-conditioning for summer 2027 exams by 8 January 2027.", "action": "Ask your exams officer and site manager whether to complete the questionnaire before term ends."}
   ],
   "diary": [
-    {"date": "10 Dec 2026", "color": "purple", "text": "Ofsted publishes its monthly management information on state-funded school inspections, as at 30 November."},
+    {"date": "10 Dec 2026", "color": "purple", "text": "Ofsted's monthly management information on state-funded school inspections, as at 30 November, is due today."},
     {"date": "14 Dec 2026", "color": "coral", "text": "MHRA consultation on schools holding spare adrenaline nasal sprays closes at 11:59pm."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."}
   ],
   "sections": [
     {
-      "heading": "Ofsted and accountability",
-      "color": "purple",
-      "items": [
-        {"lede": "Inspection timing, grading and monitoring change.", "body": "Ofsted's press release of 8 December also says report cards will carry 'not before' and 'no later than' dates, and grading will move from 'secure fit' to 'secure judgement'. Monitoring will be voluntary for 'needs attention' schools whose leadership and governance is at least expected standard. The commitments initially apply to state-funded schools; Tes reports the timing change has immediate effect.", "source": "Ofsted, GOV.UK, 8 Dec", "url": "https://www.gov.uk/government/news/ofsted-announces-changes-to-school-inspections-to-alleviate-pressure-and-publishes-new-5-year-strategy"},
-        {"lede": "DfE: 'too much emphasis' on national data.", "body": "The joint DfE and Ofsted press release of 8 December says some changes in the new inspection framework 'placed too much emphasis on nationally compared data'. Inspectors will focus more on data comparing schools with similar schools, and Ofsted's board will oversee complaints and publicly report a new 'trust' metric.", "source": "DfE, GOV.UK, 8 Dec", "url": "https://www.gov.uk/government/news/government-and-ofsted-turn-page-to-new-era-of-school-accountability-and-improvement"},
-        {"lede": "National-average wording to go by January 2027.", "body": "Schools Week reported on 8 December that chief inspector Sir Martyn Oliver has written that toolkit wording about being broadly in line with national averages will be replaced by January 2027 in the achievement section. Attendance will be judged against similar schools, with toolkits updated from summer 2027.", "source": "Schools Week, 8 Dec", "url": "https://schoolsweek.co.uk/education-secretary-confirms-raft-of-ofsted-inspection-changes/"}
-      ]
-    },
-    {
-      "heading": "School improvement",
+      "heading": "Workforce",
       "color": "teal",
       "items": [
-        {"lede": "RISE exit routes and deadlines eased.", "body": "Schools Week reported on 8 December that DfE says schools 'will no longer be subject to an automatic change of responsible body' for missing a fixed timescale. Stuck schools, and those rated 'requires significant improvement', can leave RISE if leadership and governance is judged expected standard or better on re-inspection. A voluntary 'proactive support offer' will go to schools at greatest risk of becoming stuck.", "source": "Schools Week, 8 Dec", "url": "https://schoolsweek.co.uk/rise-deadlines-and-exit-routes-eased-after-accountability-rethink/", "action": "If your school is in RISE, ask your RISE adviser how the new exit route applies."}
+        {"lede": "Working conditions evidence published.", "body": "DfE's policy paper 'Evidence to the STRB: working conditions for 2027' appeared on GOV.UK yesterday, 9 December. It follows the Education Secretary's remit letter of 22 October 2026, which asked the review body for recommendations on teachers' working conditions for 2027 to 2028.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/collections/school-teachers-review-body-strb-reports"},
+        {"lede": "Teach First signals redundancies.", "body": "Schools Week reported on 9 December that Teach First will soon launch a formal staff consultation. Its new £89 million government contract, to run as Teach Lead Change, expects roughly 1,000 recruits per cohort, almost a third fewer than recent years. The charity declined to confirm the scale of redundancies and said delivery of its programmes will not be affected.", "source": "Schools Week, 9 Dec", "url": "https://schoolsweek.co.uk/teach-first-signals-redundancies-as-it-prepares-for-trainee-numbers-cut/", "action": "If you host Teach First trainees, ask your contact whether support for current placements will change."}
       ]
     },
     {
-      "heading": "Qualifications",
+      "heading": "Funding and finance",
+      "color": "amber",
+      "items": [
+        {"lede": "Pupil premium update and trust deadlines.", "body": "The DfE Update of 9 December lists a quarter 3 update to pupil premium allocations for 2026 to 2027, a guide to special severance payments for academy trusts and colleges, and academies' financial return deadlines in December 2026 and January 2027. It also repeats the portable air-conditioning offer listed in the DfE Update of 25 November: units are for eligible schools and FE providers delivering regulated qualifications, for use in exam spaces.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/publications/dfe-update-9-december-2026", "action": "Check your updated pupil premium allocation against your budget forecast."}
+      ]
+    },
+    {
+      "heading": "Politics",
       "color": "indigo",
       "items": [
-        {"lede": "Pearson fined £420,000.", "body": "Ofqual's press release of 9 December says a moderation control removed temporarily in 2011 was never restored, which could have affected GCSE, GCE, EPQ and Technical Award moderation. Pearson could not determine whether any learner outcomes were affected; it accepted responsibility and has strengthened its controls.", "source": "Ofqual, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check"}
-      ]
-    },
-    {
-      "heading": "Children's social care",
-      "color": "coral",
-      "items": [
-        {"lede": "Children's homes review accepted.", "body": "DfE's press release of 9 December says the government has accepted all seven headline recommendations of an expert-led review of children's homes. It concerns residential care rather than schools directly.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/news/government-to-reform-childrens-homes-to-improve-standards"}
+        {"lede": "Unions reject PM's BBC remark.", "body": "At Prime Minister's Questions yesterday, 9 December, Andy Burnham said 'it was the BBC' that educated children when schools were shut in the pandemic, Schools Week reports. NASUWT general secretary Matt Wrack said that was 'simply wrong'; the NEU's Daniel Kebede said it does teachers and support staff 'a disservice'.", "source": "Schools Week, 9 Dec", "url": "https://schoolsweek.co.uk/pm-it-was-the-bbc-that-educated-kids-during-the-pandemic/"}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - Secure fit", "intro": "From today's Ofsted item.", "text": "Under Ofsted's 2025 framework, every standard within a grade must be met before that grade can be awarded, Schools Week explains. Ofsted says it will move to 'secure judgement', resting grades more explicitly on professional judgement and a school's wider context."}
+  "box": {"type": "datapoint", "big": "1,000", "text": "Recruits per cohort expected under Teach First's new contract, Schools Week reports, against 1,434 trainees in its 2025 cohort.", "attribution": "Schools Week, 9 December 2026"}
 }
