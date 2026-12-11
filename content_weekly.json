@@ -1,30 +1,25 @@
 {
-  "edition": "Issue 13",
-  "date": "week ending Friday 4 December 2026",
+  "edition": "Issue 14",
+  "date": "week ending Friday 11 December 2026",
   "topline": [
     {
-      "text": "DfE opened its consultation on a draft national curriculum on Monday 30 November. It closes on 7 February 2027; the final curriculum is due in summer 2027, for first teaching from September 2028.",
-      "action": "Ask each subject lead to read their draft programme of study and agree who co-ordinates your school's response."
+      "text": "Ofsted announced on Tuesday 8 December that routine school inspections will no longer take place in the last week before Christmas or the summer break, or during SATs week.",
+      "action": "Share the changes with your senior team and governors before the end of term."
     },
     {
-      "text": "Ofsted's annual report, published on Thursday 3 December, says 61% of London schools inspected were graded 'strong standard' or 'exceptional' for inclusion, compared with 32% across the rest of England.",
-      "action": "Look at how your own evidence on inclusion would read against Ofsted's 'strong standard' descriptors."
+      "text": "Ofsted's toolkit wording on achievement being 'broadly in line with the national average' will be replaced by January 2027 with wording that draws on similar-schools comparisons.",
+      "action": "Ask your data lead how your achievement and attendance compare with similar schools."
     },
     {
-      "text": "Draft DfE guidance on adapting the curriculum for pupils with SEND, primarily for mainstream settings, was published on 30 November alongside the curriculum consultation.",
-      "action": "Ask your SENCO to read the draft and feed into the school's consultation response."
+      "text": "Alongside the Ofsted changes of 8 December, schools in the RISE programme will no longer face an automatic change of responsible body for missing a fixed improvement timescale, Schools Week reports.",
+      "action": "If your school is in RISE, ask your RISE adviser how the new exit route applies."
     },
     {
-      "text": "DfE's teacher training funding for 2027/28, published on 3 December, sets postgraduate bursaries of £18,000 in chemistry, computing, maths and physics; Schools Week reports the rate was £29,000.",
-      "action": "If you take trainees, ask your ITT partner how the new rates may affect recruitment for September 2027."
+      "text": "DfE has called delays in the Teachers' Pension Scheme 'not acceptable', Schools Week reported on Monday 7 December.",
+      "action": "Ask your HR lead to check in with staff who have retired since September or are about to."
     }
   ],
   "diary": [
-    {
-      "date": "4 Dec 2026",
-      "color": "grey",
-      "text": "School workforce census 2026: deadline (today) for returns to reach DfE."
-    },
     {
       "date": "16 Dec 2026",
       "color": "amber",
@@ -33,7 +28,12 @@
     {
       "date": "31 Dec 2026",
       "color": "teal",
-      "text": "Deadline for schools to publish their inclusion strategy (inclusive mainstream fund)."
+      "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."
+    },
+    {
+      "date": "8 Jan 2027",
+      "color": "magenta",
+      "text": "DfE deadline to check eligibility for portable air-conditioning for summer 2027 exams."
     },
     {
       "date": "31 Jan 2027",
@@ -43,7 +43,7 @@
     {
       "date": "7 Feb 2027",
       "color": "purple",
-      "text": "DfE national curriculum consultation, which includes Progress 8, closes at 11:59pm."
+      "text": "DfE national curriculum consultation closes at 11:59pm."
     },
     {
       "date": "8 Feb 2027",
@@ -53,29 +53,35 @@
   ],
   "sections": [
     {
-      "heading": "Curriculum & assessment",
+      "heading": "Ofsted & accountability",
+      "color": "indigo",
+      "items": [
+        {
+          "lede": "Ofsted eases inspection timing, grading and monitoring.",
+          "body": "Ofsted's press release of Tuesday 8 December, issued with its new strategy for 2026 to 2031, says routine school inspections will not take place in the last week before Christmas or the summer break, or during SATs week. Report cards will carry 'not before' and 'no later than' dates for the next inspection. Grading will move from 'secure fit' to 'secure judgement', and monitoring becomes voluntary for 'needs attention' schools where leadership and governance is at expected standard or above. The commitments initially apply to state-funded schools. Tes reports that the timing change has immediate effect, and that NAHT general secretary Paul Whiteman said the changes \"represent progress towards a much better balance\".",
+          "source": "Ofsted / GOV.UK",
+          "url": "https://www.gov.uk/government/news/ofsted-announces-changes-to-school-inspections-to-alleviate-pressure-and-publishes-new-5-year-strategy",
+          "action": "Share the changes with your senior team and governors before the end of term."
+        },
+        {
+          "lede": "Similar-schools data to replace national-average wording.",
+          "body": "In the Commons on 8 December, Education Secretary Lucy Powell said it sometimes feels like \"single data points have been driving judgements\". The joint DfE and Ofsted press release the same day says inspectors will give more weight to how a school performs against similar schools, and leaders will get a new online dashboard making the same comparison. Chief inspector Sir Martyn Oliver's letter to Powell says the achievement standards in inspection toolkits will be updated by January 2027, replacing the 'broadly in line with the national average' wording with wording that draws on similar-schools comparators. Schools Week reports that the equivalent change for attendance comes from summer 2027. Tes reports that Ofsted will decide in the new year whether attendance and behaviour stay as one evaluation area.",
+          "source": "DfE / GOV.UK",
+          "url": "https://www.gov.uk/government/news/government-and-ofsted-turn-page-to-new-era-of-school-accountability-and-improvement",
+          "action": "Ask your data lead how your achievement and attendance compare with similar schools."
+        }
+      ]
+    },
+    {
+      "heading": "School improvement",
       "color": "purple",
       "items": [
         {
-          "lede": "Draft national curriculum out for consultation until 7 February.",
-          "body": "DfE launched 'Education for all: a national curriculum with ambition for every child' on Monday 30 November, after press releases on 28 and 29 November trailing parts of the plan. The consultation seeks views on draft programmes of study, the curriculum framework, the first phase of GCSE subject content, Progress 8 and a draft religious education curriculum. DfE intends to publish the final curriculum in summer 2027 for first teaching from September 2028, with the first new GCSEs taught from September 2029. It also sets a goal to halve the disadvantage gap in key stage 2 reading by 2035 and plans a new statutory year 8 reading check. This is the frame for most of this week's other stories: the SEND guidance, the exam changes and the Progress 8 debate all sit inside it.",
-          "source": "GOV.UK",
-          "url": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
-          "action": "Ask each subject lead to read their draft programme of study and agree who co-ordinates your school's response before 7 February."
-        },
-        {
-          "lede": "Less GCSE exam time, and changes to primary tests.",
-          "body": "DfE's press release of 30 November says it is working with Ofqual to cut pupils' average GCSE exam time by around three hours, about 10%. Ofqual opened its own consultation, 'Changes to GCSEs from 2029', the same day; it covers subjects for first teaching in September 2029 and closes on 8 February 2027. For primary schools, DfE proposes making the key stage 2 grammar, punctuation and spelling test non-statutory and adding a year 6 teacher assessment of oracy. Secondary leaders should read this alongside the Progress 8 proposals below, since both would reshape key stage 4.",
-          "source": "GOV.UK",
-          "url": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
-          "action": "Share the Ofqual consultation with heads of department in the first-phase GCSE subjects."
-        },
-        {
-          "lede": "Minister says Progress 8 reform will be 'carefully monitored'.",
-          "body": "Schools Week reported on Wednesday 2 December that schools minister Georgia Gould said DfE will \"carefully monitor\" its planned Progress 8 reforms so that all pupils keep access to a broad curriculum, amid concern that humanities could take a hit. Under the revised proposal now out for consultation, Schools Week reports, the four 'breadth' buckets would be filled from at least two of four subject categories. The proposal is part of the curriculum consultation that closes on 7 February 2027.",
+          "lede": "RISE timescales and exit routes eased.",
+          "body": "Alongside the Ofsted changes announced on 8 December, DfE has eased the rules of the RISE improvement programme, Schools Week reports: schools will no longer face an automatic change of responsible body if they do not improve within a fixed timescale. Stuck schools, and those rated 'requires significant improvement', will be able to leave the programme if leadership and governance is judged expected standard or better on re-inspection. A voluntary 'proactive support offer' will go to the responsible bodies of schools at greatest risk of becoming stuck. Schools Week adds that RISE support for the lowest-attaining schools, covered in Issue 13, will be optional. Read it with the Ofsted changes above: both came out of the same accountability announcement.",
           "source": "Schools Week",
-          "url": "https://schoolsweek.co.uk/dfe-to-carefully-monitor-progress-8-reforms-minister-says/",
-          "action": "Ask your curriculum lead to map current options blocks against the proposed categories before responding."
+          "url": "https://schoolsweek.co.uk/rise-deadlines-and-exit-routes-eased-after-accountability-rethink/",
+          "action": "If your school is in RISE, ask your RISE adviser how the new exit route applies."
         }
       ]
     },
@@ -84,44 +90,11 @@
       "color": "teal",
       "items": [
         {
-          "lede": "Draft guidance on adapting the curriculum for pupils with SEND.",
-          "body": "Published on 30 November alongside the curriculum consultation, DfE's draft non-statutory guidance is primarily for mainstream settings. It is aimed at children and young people who still face significant barriers to learning after high-quality inclusive teaching, reasonable adjustments, targeted support and specialist advice. It says a pupil does not need a formal diagnosis or an EHC plan to be entitled to reasonable adjustments, and that a diagnosis should not, by itself, determine the curriculum response. DfE says it will keep working with the sector during 2027 to shape the final version. Tes reports that ASCL wants the content embedded in the national curriculum itself rather than in a separate document. It arrived in the same week that Ofsted reported that more than 57,000 children with an EHC plan are not being educated in a registered provider.",
-          "source": "GOV.UK",
-          "url": "https://www.gov.uk/government/publications/curriculum-offer-adaptations-for-children-and-young-people-with-send-draft-guidance",
-          "action": "Ask your SENCO to compare the draft with how curriculum adaptations are decided in your school now, and feed into the consultation response."
-        }
-      ]
-    },
-    {
-      "heading": "Ofsted & accountability",
-      "color": "indigo",
-      "items": [
-        {
-          "lede": "Ofsted's annual report points to regional gaps in inclusion and standards.",
-          "body": "Published on Thursday 3 December, Ofsted's annual report for 2025/26 sets out three challenges: regional inequalities, disengagement from education, and illegal and unsafe provision. In London, 61% of schools inspected were graded 'strong standard' or 'exceptional' for inclusion, compared with 32% across the rest of England. In the North East, Yorkshire and Humber, nearly one in four schools were graded below 'expected standard' for curriculum and teaching, around three times the London rate. Chief inspector Sir Martyn Oliver said \"we do not yet have equality of opportunity in our country\", Schools Week reports. Ofsted also says placements in unregistered alternative provision, which it cannot directly inspect, have almost doubled in four years to 40,100. Schools Week adds that 44% of schools with above-average free school meal eligibility were rated 'needs attention' or 'urgent improvement' for achievement, against 15% of those below average.",
-          "source": "Ofsted / GOV.UK",
-          "url": "https://www.gov.uk/government/news/ofsted-annual-report-inequality-of-opportunity-disengagement-and-illegal-provision-holding-some-children-back",
-          "action": "If you commission alternative provision, review each provider's registration status and how you quality-assure placements."
-        },
-        {
-          "lede": "Schools Week: lowest-attaining schools will not be compelled to join RISE.",
-          "body": "Schools Week reported late this week (3 to 4 December) that ministers have rowed back on plans to require England's lowest-attaining schools to take part in the RISE improvement programme; schools will instead be able to choose whether to take part. ASCL general secretary Pepe Di'Iasio said the change \"makes this feel more like a collaborative exercise\". No DfE publication setting out the detail had been found when this brief was compiled, so treat this as Schools Week's report for now.",
+          "lede": "Special schools warn of shortfalls from pensions clawback.",
+          "body": "Schools Week reported last Friday, 4 December, that special school leaders expect to lose more than they save when employer contributions to the Teachers' Pension Scheme fall by 11 percentage points in April 2027. The Treasury will claw back the £2.6 billion it believes schools will save, and DfE has applied a flat per-place adjustment; leaders say special schools employ many support staff who are outside the scheme. Warren Carratt, chief executive of Nexus multi-academy trust, put its cut at £2 million next year. The government says schools will still have £1.7 billion more to spend nationally next year.",
           "source": "Schools Week",
-          "url": "https://schoolsweek.co.uk/low-attaining-schools-wont-be-forced-into-rise-scheme/",
-          "action": "If RISE support could apply to your school, ask your trust or local authority what offer to expect and when."
-        }
-      ]
-    },
-    {
-      "heading": "Exams",
-      "color": "magenta",
-      "items": [
-        {
-          "lede": "Special consideration requests up in summer 2026.",
-          "body": "Ofqual's official statistics, published on Tuesday 1 December, show 784,860 special consideration requests for GCSE, AS and A level in summer 2026, up about 8% from 723,445 in 2025. Of these, 95.8% were approved, and 196,195 students (13.9% of those with results) had at least one request approved, up from 12.2% in 2025. Special consideration is an adjustment for a student temporarily affected by illness, injury or another event outside their control at the time of an assessment. Ofqual's GCSE consultation, opened the day before, also proposes requiring awarding organisations to show how they meet its accessibility rules.",
-          "source": "Ofqual / GOV.UK",
-          "url": "https://www.gov.uk/government/statistics/special-consideration-in-gcse-as-and-a-level-summer-2026-exam-series",
-          "action": "Ask your exams officer how your own summer 2026 requests compare with earlier years."
+          "url": "https://schoolsweek.co.uk/special-schools-warn-of-huge-shortfalls-after-pensions-clawback/",
+          "action": "If your trust includes special schools, ask your finance lead to compare the per-place adjustment with your actual pension saving."
         }
       ]
     },
@@ -130,11 +103,30 @@
       "color": "amber",
       "items": [
         {
-          "lede": "Teacher training bursaries for 2027/28 published, with lower rates.",
-          "body": "DfE published its initial teacher training funding for 2027/28 on Thursday 3 December, about two months after applications opened, Schools Week reports. The GOV.UK guidance sets postgraduate bursaries of £18,000 for chemistry, computing, design and technology, maths and physics for trainees with a relevant degree, £10,000 for languages and £5,000 for citizenship, music and religious education. Schools Week reports that the chemistry, computing, maths and physics rate was £29,000, that biology and geography no longer attract a bursary, and that DfE says it is reducing bursaries because of progress on recruitment this year. Emma Hollis of NASBTT called the approach \"short-sighted\". Issue 12 noted that applications were down 19% while the rates were still awaited.",
-          "source": "GOV.UK",
-          "url": "https://www.gov.uk/government/publications/funding-initial-teacher-training-itt/funding-initial-teacher-training-itt-2027-to-2028-academic-year",
-          "action": "If you host or employ trainees, ask your ITT partner how the new rates may affect recruitment for September 2027."
+          "lede": "DfE: teacher pension delays 'not acceptable'.",
+          "body": "Schools Week reported on Monday 7 December that DfE has called continuing problems with the Teachers' Pension Scheme \"not acceptable\" and is reviewing improvement plans from Tata Consultancy Services (TCS), which took over administration from Capita on 1 November. DfE said 99.9% of pension payments were made successfully in the first 24 days after the handover. NASUWT general secretary Matt Wrack has written to Lucy Powell describing a \"widespread breakdown of TPS administration\" and saying members who retired on 1 September have still not received their pension. TCS says it recognises that some members have faced delays and has added helpline staff.",
+          "source": "Schools Week",
+          "url": "https://schoolsweek.co.uk/teacher-pension-delays-not-acceptable-says-dfe/",
+          "action": "Ask your HR lead to check in with staff who have retired since September or are about to."
+        }
+      ]
+    },
+    {
+      "heading": "Exams",
+      "color": "magenta",
+      "items": [
+        {
+          "lede": "AI-related coursework malpractice cases double.",
+          "body": "Schools Week reported on Thursday 10 December on Ofqual's malpractice statistics for the summer 2026 GCSE, AS and A level series in England. They show 200 proven cases of plagiarism involving AI misuse, up from 100 in 2025, within 5,265 student malpractice cases, up 4.8%. Mobile phones and other communication devices remain the most common type, at 46.5% of cases, and staff malpractice cases rose from 465 to 530. Ofqual cautions that trends may reflect changes in detection, particularly for AI.",
+          "source": "Schools Week",
+          "url": "https://schoolsweek.co.uk/coursework-ai-cheating-cases-double-ofqual-reports/",
+          "action": "Ask your exams officer and heads of department to revisit how coursework is authenticated and how phones are handled in exam rooms."
+        },
+        {
+          "lede": "Pearson fined £420,000 over moderation check.",
+          "body": "Ofqual's press release of Wednesday 9 December says Pearson failed to restore a quality control on moderation that was removed temporarily in 2011. The issue could have affected moderation for GCSE, GCE, EPQ and Technical Award qualifications taken between June 2011 and April 2025; Pearson could not determine whether any learner outcomes were affected. Pearson accepted responsibility and agreed the fine as part of a voluntary settlement.",
+          "source": "Ofqual / GOV.UK",
+          "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check"
         }
       ]
     },
@@ -143,25 +135,19 @@
       "color": "grey",
       "items": [
         {
-          "lede": "Sixth-form applications for 2027 entry are open.",
-          "body": "Sheffield City Council's guidance says applications for sixth-form entry in 2027 opened on Tuesday 1 December; the closing date is 31 January 2027. That gives year 11 tutors and careers leads two months to support applications.",
-          "source": "Sheffield City Council",
-          "url": "https://www.sheffield.gov.uk/sites/default/files/2026-09/sixth-form-application-info-entry-2027.pdf",
-          "action": "Check that every year 11 pupil knows the 31 January closing date."
-        },
-        {
-          "lede": "Ecclesfield Primary reopens after power outage.",
-          "body": "The Star reported on 1 December that Ecclesfield Primary School, closed on Monday 30 November after a power cut and heating outage, reopened to pupils on Tuesday 1 December using a generator while it remained disconnected from mains power.",
+          "lede": "Attendance a recurring theme in Sheffield Ofsted reports.",
+          "body": "The Star published a round-up on Thursday 10 December of nine Ofsted reports on Sheffield schools issued over the last six weeks. It says the reports almost universally describe schools as 'happy', 'welcoming' and 'ambitious', and that attendance continues to be a problem in many schools. That connects with this week's national changes, under which Ofsted will evaluate attendance against similar schools.",
           "source": "The Star",
-          "url": "https://www.thestar.co.uk/news/ecclesfield-primary-school-gives-update-on-power-outage-9386515"
+          "url": "https://www.thestar.co.uk/education/ofsted-round-up-dec-10-2026-9497297",
+          "action": "Compare your attendance with similar schools before your next governors' meeting."
         }
       ]
     }
   ],
   "box": {
-    "type": "datapoint",
-    "big": "61% v 32%",
-    "text": "The share of schools inspected that Ofsted graded 'strong standard' or 'exceptional' for inclusion: London, compared with the rest of England.",
-    "attribution": "Ofsted annual report 2025/26, published 3 December 2026"
+    "type": "jargon",
+    "label": "Jargon-buster - Secure fit",
+    "intro": "From this week's Ofsted item.",
+    "text": "Under Ofsted's current framework, every standard within a grade must be met before that grade can be awarded, Schools Week explains. Ofsted says it will move to 'secure judgement', putting more weight on inspectors' judgement and a school's wider context. Schools Week reports that the change starts in January."
   }
 }
