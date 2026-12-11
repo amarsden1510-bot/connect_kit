@@ -1,40 +1,54 @@
 {
   "edition": "",
-  "date": "Thursday 10 December 2026",
+  "date": "Friday 11 December 2026",
   "topline": [
-    {"text": "DfE published its evidence to the School Teachers' Review Body on teachers' working conditions for 2027 yesterday, 9 December.", "action": ""},
-    {"text": "Schools Week reported on 9 December that Teach First will consult staff on proposals for 'a smaller organisation' as its trainee numbers are cut.", "action": ""},
-    {"text": "The DfE Update of 9 December reminds eligible schools and FE providers to complete the questionnaire on portable air-conditioning for summer 2027 exams by 8 January 2027.", "action": "Ask your exams officer and site manager whether to complete the questionnaire before term ends."}
+    {"text": "DfE confirmed on 10 December that most school business leaders will come under the new School Support Staff Negotiating Body, Schools Week reports.", "action": "Ask your HR lead which business and operations roles the DfE guidance places in scope."},
+    {"text": "DfE's evidence to the School Teachers' Review Body, published on 9 December, proposes an academy teacher pay floor at the bottom of the main pay range, Schools Week reports.", "action": ""},
+    {"text": "Ofqual statistics published on 10 December record 200 proven cases of plagiarism involving AI misuse in summer 2026 GCSEs, AS and A levels in England, up from 100, Schools Week reports.", "action": ""}
   ],
   "diary": [
-    {"date": "10 Dec 2026", "color": "purple", "text": "Ofsted's monthly management information on state-funded school inspections, as at 30 November, is due today."},
     {"date": "14 Dec 2026", "color": "coral", "text": "MHRA consultation on schools holding spare adrenaline nasal sprays closes at 11:59pm."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
-    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."}
+    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
+    {"date": "8 Jan 2027", "color": "indigo", "text": "Deadline for DfE's eligibility questionnaire on portable air-conditioning for summer 2027 exams."}
   ],
   "sections": [
     {
       "heading": "Workforce",
       "color": "teal",
       "items": [
-        {"lede": "Working conditions evidence published.", "body": "DfE's policy paper 'Evidence to the STRB: working conditions for 2027' appeared on GOV.UK yesterday, 9 December. It follows the Education Secretary's remit letter of 22 October 2026, which asked the review body for recommendations on teachers' working conditions for 2027 to 2028.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/collections/school-teachers-review-body-strb-reports"},
-        {"lede": "Teach First signals redundancies.", "body": "Schools Week reported on 9 December that Teach First will soon launch a formal staff consultation. Its new £89 million government contract, to run as Teach Lead Change, expects roughly 1,000 recruits per cohort, almost a third fewer than recent years. The charity declined to confirm the scale of redundancies and said delivery of its programmes will not be affected.", "source": "Schools Week, 9 Dec", "url": "https://schoolsweek.co.uk/teach-first-signals-redundancies-as-it-prepares-for-trainee-numbers-cut/", "action": "If you host Teach First trainees, ask your contact whether support for current placements will change."}
+        {"lede": "Support staff body: who is in scope.", "body": "DfE said on 10 December that 'most non-teaching staff' will be covered, with only a limited number of senior strategic roles excluded, Schools Week reports. ASCL said it was 'extremely disappointed' and wants business leaders brought under teachers' pay and conditions.", "source": "Schools Week; DfE guidance, 10 Dec", "url": "https://schoolsweek.co.uk/disappointed-most-business-leaders-fall-under-support-staff-pay-rules/"},
+        {"lede": "How the academy pay floor would work.", "body": "Schools Week's report on the DfE evidence of 9 December gives the current bottom of the main pay range as £34,069 outside London. DfE proposes no separate floor for unqualified teachers or the upper pay range, and asks the review body whether a floor for leaders would help.", "source": "Schools Week, on DfE evidence of 9 Dec", "url": "https://schoolsweek.co.uk/revealed-how-dfe-thinks-minimum-teacher-pay-in-academies-will-work/", "action": "Trust leaders: check your lowest qualified-teacher salary point against the main pay range minimum."}
       ]
     },
     {
-      "heading": "Funding and finance",
-      "color": "amber",
-      "items": [
-        {"lede": "Pupil premium update and trust deadlines.", "body": "The DfE Update of 9 December lists a quarter 3 update to pupil premium allocations for 2026 to 2027, a guide to special severance payments for academy trusts and colleges, and academies' financial return deadlines in December 2026 and January 2027. It also repeats the portable air-conditioning offer listed in the DfE Update of 25 November: units are for eligible schools and FE providers delivering regulated qualifications, for use in exam spaces.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/publications/dfe-update-9-december-2026", "action": "Check your updated pupil premium allocation against your budget forecast."}
-      ]
-    },
-    {
-      "heading": "Politics",
+      "heading": "Qualifications",
       "color": "indigo",
       "items": [
-        {"lede": "Unions reject PM's BBC remark.", "body": "At Prime Minister's Questions yesterday, 9 December, Andy Burnham said 'it was the BBC' that educated children when schools were shut in the pandemic, Schools Week reports. NASUWT general secretary Matt Wrack said that was 'simply wrong'; the NEU's Daniel Kebede said it does teachers and support staff 'a disservice'.", "source": "Schools Week, 9 Dec", "url": "https://schoolsweek.co.uk/pm-it-was-the-bbc-that-educated-kids-during-the-pandemic/"}
+        {"lede": "AI plagiarism cases double.", "body": "Schools Week reported on 10 December that AI misuse now features in 84.9% of proven plagiarism cases, up from 75%. Such cases made up 3.8% of all student malpractice cases, and Ofqual says trends may be affected by changes in detection practices.", "source": "Schools Week, 10 Dec", "url": "https://schoolsweek.co.uk/coursework-ai-cheating-cases-double-ofqual-reports/", "action": "Ask your exams officer to re-brief students and invigilators on phones, smart devices and declaring AI use."}
+      ]
+    },
+    {
+      "heading": "Ofsted and accountability",
+      "color": "purple",
+      "items": [
+        {"lede": "Inspection changes extended beyond state schools.", "body": "Ofsted said on 10 December that further education and skills providers and independent schools will have no routine inspections in the last week of the autumn term, starting from the week of 14 December 2026. Grading in further education and initial teacher education moves from 'secure fit' to 'secure judgement' from January 2027.", "source": "Ofsted, GOV.UK, 10 Dec", "url": "https://www.gov.uk/government/news/changes-to-early-years-further-education-and-skills-independent-schools-and-initial-teacher-education-inspections"}
+      ]
+    },
+    {
+      "heading": "Attendance",
+      "color": "coral",
+      "items": [
+        {"lede": "Universal primary free meals: small attendance gain.", "body": "Schools Week reported today, 11 December, on an evaluation of London's universal free school meals for primary pupils, commissioned by the Education Endowment Foundation. It found 'a small increase in pupil attendance', about two-thirds of an extra day per pupil each year, and no measurable difference in key stage 2 results on average.", "source": "Schools Week, 11 Dec", "url": "https://schoolsweek.co.uk/free-school-meals-for-all-primary-pupils-could-boost-attendance-report/"}
+      ]
+    },
+    {
+      "heading": "Sheffield",
+      "color": "magenta",
+      "items": [
+        {"lede": "Nine Sheffield Ofsted reports rounded up.", "body": "The Star published a round-up on 10 December of nine Ofsted reports on Sheffield schools from the last six weeks. It says attendance was the most consistent criticism across most of the reports.", "source": "The Star, 10 Dec", "url": "https://www.thestar.co.uk/education/ofsted-round-up-dec-10-2026-9497297"}
       ]
     }
   ],
-  "box": {"type": "datapoint", "big": "1,000", "text": "Recruits per cohort expected under Teach First's new contract, Schools Week reports, against 1,434 trainees in its 2025 cohort.", "attribution": "Schools Week, 9 December 2026"}
+  "box": {"type": "datapoint", "big": "5,265", "text": "Student malpractice cases in summer 2026 GCSEs, AS and A levels in England, up 4.8% on summer 2025. Phones and smart devices accounted for 46.5%.", "attribution": "Ofqual statistics of 10 December 2026, as reported by Schools Week"}
 }
