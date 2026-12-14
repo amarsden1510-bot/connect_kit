@@ -1,40 +1,46 @@
 {
   "edition": "",
-  "date": "Thursday 10 December 2026",
+  "date": "Monday 14 December 2026",
   "topline": [
-    {"text": "DfE published its evidence to the School Teachers' Review Body on teachers' working conditions for 2027 yesterday, 9 December.", "action": ""},
-    {"text": "Schools Week reported on 9 December that Teach First will consult staff on proposals for 'a smaller organisation' as its trainee numbers are cut.", "action": ""},
-    {"text": "The DfE Update of 9 December reminds eligible schools and FE providers to complete the questionnaire on portable air-conditioning for summer 2027 exams by 8 January 2027.", "action": "Ask your exams officer and site manager whether to complete the questionnaire before term ends."}
+    {"text": "Academy trusts are urging MPs to intervene over a funding deduction of £1,568 per funded place in special schools and alternative provision from April 2027, Tes reported on 11 December.", "action": ""},
+    {"text": "The Information Commissioner's Office has received breach reports from schools after MIS provider Bromcom confirmed that school email addresses were exposed, Schools Week reported on 11 December.", "action": "Remind staff to be wary of emails asking them to click links or share log-ins."},
+    {"text": "Ofqual research published on 11 December found examiners saw room for more multiple-choice-style questions in GCSEs and A levels, within a mix of question types.", "action": ""}
   ],
   "diary": [
-    {"date": "10 Dec 2026", "color": "purple", "text": "Ofsted's monthly management information on state-funded school inspections, as at 30 November, is due today."},
     {"date": "14 Dec 2026", "color": "coral", "text": "MHRA consultation on schools holding spare adrenaline nasal sprays closes at 11:59pm."},
+    {"date": "15 Dec 2026", "color": "grey", "text": "Sheffield City Council's Education, Children and Families Policy Committee meets, 2pm, Town Hall."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."}
   ],
   "sections": [
     {
-      "heading": "Workforce",
+      "heading": "Inclusion & SEND",
       "color": "teal",
       "items": [
-        {"lede": "Working conditions evidence published.", "body": "DfE's policy paper 'Evidence to the STRB: working conditions for 2027' appeared on GOV.UK yesterday, 9 December. It follows the Education Secretary's remit letter of 22 October 2026, which asked the review body for recommendations on teachers' working conditions for 2027 to 2028.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/collections/school-teachers-review-body-strb-reports"},
-        {"lede": "Teach First signals redundancies.", "body": "Schools Week reported on 9 December that Teach First will soon launch a formal staff consultation. Its new £89 million government contract, to run as Teach Lead Change, expects roughly 1,000 recruits per cohort, almost a third fewer than recent years. The charity declined to confirm the scale of redundancies and said delivery of its programmes will not be affected.", "source": "Schools Week, 9 Dec", "url": "https://schoolsweek.co.uk/teach-first-signals-redundancies-as-it-prepares-for-trainee-numbers-cut/", "action": "If you host Teach First trainees, ask your contact whether support for current placements will change."}
+        {"lede": "Trusts ask MPs to act on pensions clawback.", "body": "Tes reported on 11 December that Wellspring Academy Trust has written to local MPs about the clawback of savings from lower employer contributions to the Teachers' Pension Scheme. DfE's high needs funding guide for 2027 to 2028 sets a deduction of £1,568 per funded place in special schools and alternative provision. Wellspring estimates a £160 million shortfall for those settings nationally; the Confederation of School Trusts has told members it expects the guidance to be updated.", "source": "Tes, 11 Dec", "url": "https://www.tes.com/magazine/news/specialist-sector/special-schools-face-funding-cuts-pension-costs", "action": "If your trust has special or alternative provision places, ask your finance lead to compare the per-place deduction with your actual pension saving."}
       ]
     },
     {
-      "heading": "Funding and finance",
-      "color": "amber",
+      "heading": "Attendance",
+      "color": "coral",
       "items": [
-        {"lede": "Pupil premium update and trust deadlines.", "body": "The DfE Update of 9 December lists a quarter 3 update to pupil premium allocations for 2026 to 2027, a guide to special severance payments for academy trusts and colleges, and academies' financial return deadlines in December 2026 and January 2027. It also repeats the portable air-conditioning offer listed in the DfE Update of 25 November: units are for eligible schools and FE providers delivering regulated qualifications, for use in exam spaces.", "source": "DfE, GOV.UK, 9 Dec", "url": "https://www.gov.uk/government/publications/dfe-update-9-december-2026", "action": "Check your updated pupil premium allocation against your budget forecast."}
+        {"lede": "Free meals for all linked to small attendance gain.", "body": "An Education Endowment Foundation evaluation of free school meals for all London primary pupils, published on 11 December, found a small increase in attendance, around two-thirds of an extra day per pupil each year, Schools Week reports. It found no measurable difference in key stage 2 results on average. The study covers primary schools only.", "source": "EEF / Schools Week, 11 Dec", "url": "https://schoolsweek.co.uk/free-school-meals-for-all-primary-pupils-could-boost-attendance-report/"}
       ]
     },
     {
-      "heading": "Politics",
+      "heading": "Data protection",
       "color": "indigo",
       "items": [
-        {"lede": "Unions reject PM's BBC remark.", "body": "At Prime Minister's Questions yesterday, 9 December, Andy Burnham said 'it was the BBC' that educated children when schools were shut in the pandemic, Schools Week reports. NASUWT general secretary Matt Wrack said that was 'simply wrong'; the NEU's Daniel Kebede said it does teachers and support staff 'a disservice'.", "source": "Schools Week, 9 Dec", "url": "https://schoolsweek.co.uk/pm-it-was-the-bbc-that-educated-kids-during-the-pandemic/"}
+        {"lede": "Watchdog receives reports after Bromcom breach.", "body": "Schools Week reported on 11 December that MIS provider Bromcom has confirmed school email addresses were exposed when an unauthorised third party accessed part of its network, separate from the MIS, in early September. The Information Commissioner's Office said it had received breach reports from different schools. Bromcom's chief executive said he had received no reports of misuse.", "source": "Schools Week, 11 Dec", "url": "https://schoolsweek.co.uk/information-watchdog-called-after-mis-firm-data-breach/", "action": "If your school uses Bromcom, ask your data protection lead what the firm has told you."}
+      ]
+    },
+    {
+      "heading": "Exams",
+      "color": "magenta",
+      "items": [
+        {"lede": "Ofqual tests multiple-choice questions in GCSEs.", "body": "Ofqual published research on 11 December in which examiners rewrote past GCSE, AS and A level questions in biology, business and psychology as selected-response questions, such as multiple choice. Every examiner saw room to use them more, but they found them poorly suited to assessing argument, and the report supports a mix of formats.", "source": "Ofqual, GOV.UK, 11 Dec", "url": "https://www.gov.uk/government/publications/the-use-of-selected-response-items-in-general-qualifications"}
       ]
     }
   ],
-  "box": {"type": "datapoint", "big": "1,000", "text": "Recruits per cohort expected under Teach First's new contract, Schools Week reports, against 1,434 trainees in its 2025 cohort.", "attribution": "Schools Week, 9 December 2026"}
+  "box": {"type": "datapoint", "big": "£1,568", "text": "Deduction per funded place in special schools and alternative provision from April 2027, as employer contributions to the Teachers' Pension Scheme fall from 28.6% to 17.6%.", "attribution": "DfE, High needs funding: 2027 to 2028 operational guide, GOV.UK; reported by Tes, 11 December 2026"}
 }
