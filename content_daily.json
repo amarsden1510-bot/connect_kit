@@ -1,46 +1,47 @@
 {
   "edition": "",
-  "date": "Monday 14 December 2026",
+  "date": "Tuesday 15 December 2026",
   "topline": [
-    {"text": "Academy trusts are urging MPs to intervene over a funding deduction of £1,568 per funded place in special schools and alternative provision from April 2027, Tes reported on 11 December.", "action": ""},
-    {"text": "The Information Commissioner's Office has received breach reports from schools after MIS provider Bromcom confirmed that school email addresses were exposed, Schools Week reported on 11 December.", "action": "Remind staff to be wary of emails asking them to click links or share log-ins."},
-    {"text": "Ofqual research published on 11 December found examiners saw room for more multiple-choice-style questions in GCSEs and A levels, within a mix of question types.", "action": ""}
+    {"text": "Ofsted's chief inspector, Sir Martyn Oliver, is due to give evidence to the Commons Education Committee at 9:30am today on the work of Ofsted.", "action": ""},
+    {"text": "Education Secretary Lucy Powell wrote in Schools Week on 14 December that trusts will be brought into the accountability regime.", "action": ""},
+    {"text": "Colleges must publish plans for moving to V Levels, including risks to delivery, FE Week reported on 14 December.", "action": ""}
   ],
   "diary": [
-    {"date": "14 Dec 2026", "color": "coral", "text": "MHRA consultation on schools holding spare adrenaline nasal sprays closes at 11:59pm."},
-    {"date": "15 Dec 2026", "color": "grey", "text": "Sheffield City Council's Education, Children and Families Policy Committee meets, 2pm, Town Hall."},
+    {"date": "15 Dec 2026", "color": "purple", "text": "Commons Education Committee takes oral evidence on the work of Ofsted, 9:30am."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
+    {"date": "18 Dec 2026", "color": "grey", "text": "Autumn term ends for Sheffield community and voluntary controlled schools."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."}
   ],
   "sections": [
     {
-      "heading": "Inclusion & SEND",
-      "color": "teal",
+      "heading": "Ofsted & accountability",
+      "color": "purple",
       "items": [
-        {"lede": "Trusts ask MPs to act on pensions clawback.", "body": "Tes reported on 11 December that Wellspring Academy Trust has written to local MPs about the clawback of savings from lower employer contributions to the Teachers' Pension Scheme. DfE's high needs funding guide for 2027 to 2028 sets a deduction of £1,568 per funded place in special schools and alternative provision. Wellspring estimates a £160 million shortfall for those settings nationally; the Confederation of School Trusts has told members it expects the guidance to be updated.", "source": "Tes, 11 Dec", "url": "https://www.tes.com/magazine/news/specialist-sector/special-schools-face-funding-cuts-pension-costs", "action": "If your trust has special or alternative provision places, ask your finance lead to compare the per-place deduction with your actual pension saving."}
+        {"lede": "Ofsted chief faces MPs this morning.", "body": "The Commons Education Committee's page lists a public oral evidence session on the work of Ofsted for 9:30am today, 15 December, with Sir Martyn Oliver, His Majesty's Chief Inspector. The committee says it will look at the inspection framework reforms and Ofsted's expanding statutory responsibilities.", "source": "UK Parliament, Education Committee, 15 Dec", "url": "https://committees.parliament.uk/work/8725/the-work-of-the-office-for-standards-in-education-childrens-services-and-skills-ofsted", "action": "If you expect an inspection next term, note anything said about the changes due from January."},
+        {"lede": "Powell: trusts to join the accountability regime.", "body": "Writing in Schools Week on 14 December, Education Secretary Lucy Powell said trusts will be brought into the accountability regime so that they do their part to raise standards. She said Ofsted will give heads a clearer window for routine visits and clearer guidance on how requests to postpone an inspection are handled.", "source": "Schools Week, 14 Dec", "url": "https://schoolsweek.co.uk/school-accountability-is-critical-our-ofsted-reforms-will-make-it-fairer/"}
       ]
     },
     {
-      "heading": "Attendance",
-      "color": "coral",
-      "items": [
-        {"lede": "Free meals for all linked to small attendance gain.", "body": "An Education Endowment Foundation evaluation of free school meals for all London primary pupils, published on 11 December, found a small increase in attendance, around two-thirds of an extra day per pupil each year, Schools Week reports. It found no measurable difference in key stage 2 results on average. The study covers primary schools only.", "source": "EEF / Schools Week, 11 Dec", "url": "https://schoolsweek.co.uk/free-school-meals-for-all-primary-pupils-could-boost-attendance-report/"}
-      ]
-    },
-    {
-      "heading": "Data protection",
+      "heading": "Post-16",
       "color": "indigo",
       "items": [
-        {"lede": "Watchdog receives reports after Bromcom breach.", "body": "Schools Week reported on 11 December that MIS provider Bromcom has confirmed school email addresses were exposed when an unauthorised third party accessed part of its network, separate from the MIS, in early September. The Information Commissioner's Office said it had received breach reports from different schools. Bromcom's chief executive said he had received no reports of misuse.", "source": "Schools Week, 11 Dec", "url": "https://schoolsweek.co.uk/information-watchdog-called-after-mis-firm-data-breach/", "action": "If your school uses Bromcom, ask your data protection lead what the firm has told you."}
+        {"lede": "Colleges must set out V Level risks.", "body": "FE Week reported on 14 December that guidance on 2027 to 2028 accountability statements asks colleges to publish a roadmap for moving to reformed vocational qualifications, including risks to delivery. Statements must be published by 1 December 2027, FE Week says; the requirement falls on colleges and local authorities that produce them.", "source": "FE Week, 14 Dec", "url": "https://feweek.co.uk/college-must-set-out-risks-to-qualifications-reform-rollout/", "action": "If you have a sixth form, ask partner colleges which V Levels they plan to offer from September 2027, so that Year 11 options advice is accurate."}
       ]
     },
     {
-      "heading": "Exams",
-      "color": "magenta",
+      "heading": "Sheffield",
+      "color": "teal",
       "items": [
-        {"lede": "Ofqual tests multiple-choice questions in GCSEs.", "body": "Ofqual published research on 11 December in which examiners rewrote past GCSE, AS and A level questions in biology, business and psychology as selected-response questions, such as multiple choice. Every examiner saw room to use them more, but they found them poorly suited to assessing argument, and the report supports a mix of formats.", "source": "Ofqual, GOV.UK, 11 Dec", "url": "https://www.gov.uk/government/publications/the-use-of-selected-response-items-in-general-qualifications"}
+        {"lede": "Youth justice plan goes to councillors today.", "body": "Sheffield's Youth Justice Plan for 2026 to 2029 is due before the council's Education, Children and Families Policy Committee today, The Star reported on 14 December. It centres on earlier intervention, prevention and coordinated partnership support, and the council report says it can be delivered within existing budgets.", "source": "The Star, 14 Dec", "url": "https://www.thestar.co.uk/news/politics/council/council-plan-youth-offending-sheffield-9502885", "action": "If you lead on exclusions or alternative provision, ask the council how schools fit into the plan's early intervention work."}
+      ]
+    },
+    {
+      "heading": "Estates",
+      "color": "grey",
+      "items": [
+        {"lede": "DfE lists flood resilience guidance.", "body": "The Department for Education's GOV.UK page lists guidance titled \"Support for flood resilience: schools water strategy\", dated 14 December.", "source": "DfE, GOV.UK, 14 Dec", "url": "https://www.gov.uk/government/organisations/department-for-education"}
       ]
     }
   ],
-  "box": {"type": "datapoint", "big": "£1,568", "text": "Deduction per funded place in special schools and alternative provision from April 2027, as employer contributions to the Teachers' Pension Scheme fall from 28.6% to 17.6%.", "attribution": "DfE, High needs funding: 2027 to 2028 operational guide, GOV.UK; reported by Tes, 11 December 2026"}
+  "box": {"type": "jargon", "label": "Jargon-buster - V Levels", "intro": "The new vocational qualifications behind today's post-16 item.", "text": "V Levels are level 3 vocational qualifications that will sit alongside A levels and T Levels. DfE says each is 360 guided learning hours, the same size as an A level, so students can combine them with A levels or other V Levels. The first, in digital systems and data, accounting and finance, and education, are available for teaching from September 2027, with further subjects in three tranches up to September 2030."}
 }

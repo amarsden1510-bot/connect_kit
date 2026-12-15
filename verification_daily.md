@@ -1,62 +1,72 @@
-# Verification - Connect Daily, Monday 14 December 2026
+# Verification - Connect Daily, Tuesday 15 December 2026
 
-Window: 06:00 Friday 11 December 2026 to 06:03 Monday 14 December 2026 (Friday 11, Saturday 12, Sunday 13, early Monday 14). Date and weekday from node: "Mon, 14 Dec 2026 06:03:12 GMT".
+Window: 06:00 Monday 14 December 2026 to 06:03 Tuesday 15 December 2026 (Monday 14, early Tuesday 15). Date and weekday from node: "Tue, 15 Dec 2026 06:03:22 GMT".
 
-Last saved edition: Thursday 10 December 2026 (Friday's daily is not saved). watchlist.md as checked on Friday 11 December 2026 was read and used.
+Last saved edition: Monday 14 December 2026. watchlist.md as checked on Friday 11 December 2026 was read and used.
 
-Final word count (step 4A(j)): 542 (Monday limit 700).
+Final word count (step 4A(j)): 551 (limit 600).
 
 Web fetch was not on the allow list, so every check below was made with web search.
 
 ## Step 1(c) searches and in-window results
 
-- gov.uk "Department for Education press release 11 December 2026": no press release; 3 DfE guidance items listed for 11 December (Academies revenue funding allocations; Get Information About Pupils; Early years and childcare: guidance for providers) - contents not returned, not used.
-- gov.uk "Department for Education press release 12 December 2026": 0 in window.
-- gov.uk "Department for Education press release 13 December 2026": 0 in window.
-- schoolsweek.co.uk "schools news 11 December 2026": 1 in window (Bromcom data breach, 11 December). Other results dated 10 December or earlier.
-- schoolsweek.co.uk "schools news 12 December 2026": 0 in window.
-- schoolsweek.co.uk "schools news 13 December 2026": 0 in window.
-- tes.com "education news 11 December 2026": 0 on first pass; later Tes searches gave 3 items dated 11 December (special schools and AP funding; universal free school meals evaluation; multiple-choice questions in GCSEs).
-- tes.com "education news 12 December 2026": 0 in window.
-- tes.com "education news 13 December 2026": 0 dated 12 or 13 December; latest items 11 December.
+- gov.uk "Department for Education press release 14 December 2026": no press release (latest DfE press release listed is 9 December); 3 DfE guidance items listed for 14 December (lifelong learning entitlement modular funding expression of interest; recruiting trainee teachers: recruitment cycle dates; Support for flood resilience: schools water strategy) and 1 Skills England press release. 1 used (flood resilience, title and date only).
+- gov.uk "Department for Education press release 15 December 2026": 0 in window.
+- schoolsweek.co.uk "schools news 14 December 2026": 1 in window (Lucy Powell's article on Ofsted reforms, 14 December, 11:35am). Other results dated 11 December or earlier.
+- schoolsweek.co.uk "schools news 15 December 2026": 0 in window.
+- tes.com "education news 14 December 2026": 0 article pages. Tes listing pages show headlines dated 14 December (MIS framework and a supplier's warning; Conservatives and teacher pensions; analysis pieces on vocational subjects and on teacher neurodiversity data) but no article page or text was returned for any of them.
+- tes.com "education news 15 December 2026": 0 in window.
 - gov.uk "guidance updated December 2026 schools": 0 confirmed in window.
-- gov.uk "Ofsted December 2026": 0 in window (latest 10 December).
-- gov.uk "Ofqual December 2026": 1 in window (selected response research, 11 December).
-- gov.uk "DfE Update 9 December 2026": edition of 9 December, already covered on 10 December; 0 new.
+- gov.uk "Ofsted December 2026": 0 in window (latest 10 and 11 December).
+- gov.uk "Ofqual December 2026": 0 in window (latest 10 December).
+- gov.uk "DfE Update 9 December 2026": edition of 9 December, already covered; 0 new.
 - explore-education-statistics "published December 2026": 0 in window (latest 10 December, apprenticeships).
-- explore-education-statistics "pupil attendance in schools December 2026": 0 in window (latest release found is week 47, published 3 December).
-- thestar.co.uk "Sheffield school December 2026": 1 dated in window (MP's visit to a school, 11 December - not used, no wider point); 2 council stories with no date line (youth justice plan; children in care plan).
-- sheffield.gov.uk "schools December 2026": 0 new; diary dates confirmed.
-- Beat searches (schoolsweek.co.uk / tes.com, six beats) and extra sweeps for 12, 13 and 14 December on gov.uk, Schools Week and Tes: nothing dated 12, 13 or 14 December found. theguardian.com could not be searched (domain refused by the search tool). BBC open search returned nothing in the window.
+- explore-education-statistics "pupil attendance in schools December 2026": 0 in window; next release listed as December 2026 with no day given. Search summaries of the 3 December release disagreed about which period the 94.09% figure covers, so no attendance figure is used.
+- thestar.co.uk "Sheffield school December 2026": 0 on first pass; a second Star search gave the Youth Justice Plan story (14 December, 05:15) and an undated children in care story.
+- sheffield.gov.uk "schools December 2026": 0 new; diary dates confirmed (Funding Forum 16 December; term ends 18 December).
+- Beat searches (schoolsweek.co.uk and tes.com, six beats), extra sweeps of Schools Week and Tes for 14 December, parliament.uk, feweek.co.uk, Education Hub, unions, think tanks and SYMCA: 2 more in-window items (Education Committee hearing listed for 15 December; FE Week on accountability statements, 14 December). bbc.co.uk and bbc.com could not be searched (domains refused by the search tool). An open search for the Guardian returned nothing in the window.
 
-Candidates found: 11. Used: 4 items, plus 4 diary lines.
+Candidates found: 14. Used: 5 items, plus 4 diary lines and the box.
 
 ## Claims
 
-- Trusts urging MPs to intervene over special school and AP funding; Wellspring Academy Trust wrote to local MPs - https://www.tes.com/magazine/news/specialist-sector/special-schools-face-funding-cuts-pension-costs - Tes, 11 December 2026 - confirmed (two Tes site searches).
-- Deduction of £1,568 per funded place in special schools and AP, from April 2027 - Tes article above, and https://www.gov.uk/government/publications/high-needs-funding-arrangements-2027-to-2028/high-needs-funding-2027-to-2028-operational-guide ("per-place teachers' pension reduction rate (£1,568 per place)") - confirmed.
-- Wellspring estimates a £160 million shortfall for special and AP schools nationally - Tes, 11 December 2026 - confirmed (two Tes site searches; attributed to Wellspring).
-- Confederation of School Trusts has told members it expects the guidance to be updated - Tes, 11 December 2026 - confirmed; wording corrected from "says DfE will amend" to what the source supports.
-- Employer contributions to the Teachers' Pension Scheme fall from 28.6% to 17.6% from April 2027 (box) - GOV.UK methodology page https://www.gov.uk/government/publications/teachers-pension-employer-contributions-funding-adjustment/teachers-pension-employer-contributions-funding-adjustment-methodology and Tes, 11 December - confirmed.
-- Bromcom confirmed school email addresses were exposed; unauthorised third party; part of network separate from the MIS; early September - https://schoolsweek.co.uk/information-watchdog-called-after-mis-firm-data-breach/ - Schools Week, 11 December 2026 - confirmed (three searches).
-- ICO "received a number of breach reports from different schools relating to Bromcom" - same Schools Week article - confirmed.
-- Bromcom's chief executive had received no reports of misuse - same Schools Week article - confirmed.
-- Ofqual research "The use of selected response items in general qualifications" published 11 December 2026; biology, business and psychology; GCSE, AS and A level questions rewritten - https://www.gov.uk/government/publications/the-use-of-selected-response-items-in-general-qualifications - confirmed; Ofqual blog dated 11 December 2026 (https://ofqual.blog.gov.uk/2026/12/11/could-more-multiple-choice-questions-work-in-gcses-and-a-levels-what-our-research-found/).
-- Every examiner saw room to use selected-response questions more; poorly suited to assessing argument; report supports a mixed-format approach - Ofqual report and blog, 11 December 2026 - confirmed.
-- EEF evaluation of universal free school meals for London primary pupils: small attendance increase of around two-thirds of an extra day per pupil each year; no measurable difference in key stage 2 results on average - https://schoolsweek.co.uk/free-school-meals-for-all-primary-pupils-could-boost-attendance-report/ - confirmed. Date: EEF press release listing shows 11 December 2026 and Tes pages show 11 December; one Tes search summary gave 10 December. Dated 11 December on the EEF's own listing.
-- Diary, 14 December: MHRA consultation closes at 11:59pm on 14 December 2026 - https://www.gov.uk/government/consultations/consultation-on-schools-holding-adrenaline-nasal-sprays-for-anaphylaxis - confirmed.
-- Diary, 15 December: Education, Children and Families Policy Committee, 2pm, Town Hall - Sheffield council calendar (https://democracy.sheffield.gov.uk/mgCalendarAgendaView.aspx?useHighContrastCss=true, "2.00 pm ... 15/12 - Town Hall") and The Star ("Tuesday, December 15") - confirmed. Agenda not returned by search, so no agenda items are stated.
+- Sir Martyn Oliver due to give evidence to the Commons Education Committee, 9:30am, 15 December 2026, on the work of Ofsted; public session - https://committees.parliament.uk/work/8725/the-work-of-the-office-for-standards-in-education-childrens-services-and-skills-ofsted - committee page, session listed for 15 December 2026 - confirmed (three searches).
+- Other witnesses (Lee Owston, Yvette Stanley) - one search listed them, a later search found the December listing names only Sir Martyn Oliver - cut; item corrected to name him alone.
+- Committee will look at the inspection framework reforms and Ofsted's expanding statutory responsibilities - same committee page - confirmed (two searches).
+- Sir Martyn Oliver is His Majesty's Chief Inspector - committee page - confirmed.
+- Lucy Powell article "School accountability is critical. Our Ofsted reforms will make it fairer", Schools Week - https://schoolsweek.co.uk/school-accountability-is-critical-our-ofsted-reforms-will-make-it-fairer/ - 14 December 2026, 11:35am; byline "Lucy Powell, Guest Contributor, Education secretary" - confirmed. An early search summary attributed it to Ofsted's chief inspector; corrected to Lucy Powell before drafting.
+- Trusts will be brought into the accountability regime so they do their part to raise standards - same article - confirmed (three searches).
+- Ofsted will give heads a clearer window for routine visits and clearer guidance on handling requests to postpone an inspection - same article - confirmed.
+- Lucy Powell is Education Secretary - https://www.gov.uk/government/ministers/secretary-of-state-for-education - appointed 20 July 2026 - confirmed.
+- FE Week: guidance on 2027 to 2028 accountability statements asks colleges to publish roadmaps for moving to reformed vocational qualifications, including risks to delivery - https://feweek.co.uk/college-must-set-out-risks-to-qualifications-reform-rollout/ - 14 December 2026 - confirmed (three searches). The DfE guidance page itself was searched for on gov.uk; the item is attributed to FE Week.
+- Statements to be published by 1 December 2027 - same FE Week article - confirmed (two searches).
+- Requirement falls on colleges and local authorities - same FE Week article ("colleges and councils", "colleges and local authorities") - confirmed.
+- Sheffield Youth Justice Plan 2026 to 2029 due before the Education, Children and Families Policy Committee on 15 December 2026 - https://www.thestar.co.uk/news/politics/council/council-plan-youth-offending-sheffield-9502885 - "Published 14th Dec 2026, 05:15 GMT" - confirmed (two searches). Published 45 minutes before the window opened and not covered on Monday (it was cut then as undated); included because the meeting is today.
+- Plan centres on earlier intervention, prevention and coordinated partnership support; deliverable within existing council budgets - same Star article - confirmed (two searches).
+- "Child-first, trauma-informed approach" and "restorative practice" - in one search summary, not found in the second - cut.
+- Committee's name, Education, Children and Families Policy Committee - https://democracy.sheffield.gov.uk/mgCommitteeDetails.aspx?ID=643 - confirmed.
+- DfE guidance "Support for flood resilience: schools water strategy" listed with the date 14 December 2026 - https://www.gov.uk/government/organisations/department-for-education - confirmed (three searches). Contents not returned, so only the title and date are given.
+- Box: V Levels are level 3 vocational qualifications alongside A levels and T Levels; 360 guided learning hours, the same size as an A level; first tranche in digital systems and data, accounting and finance, and education from September 2027; three further tranches up to September 2030 - https://www.gov.uk/government/publications/post-16-pathways-implementation-plan/post-16-pathways-implementation-plan and https://educationhub.blog.gov.uk/2026/03/new-v-levels-and-post-16-qualifications-explained/ - Education Hub post March 2026; implementation plan updated November 2026 - confirmed (two searches).
+- Action line, Ofsted changes due from January (move to "secure judgement" from January 2027) - https://www.gov.uk/government/news/ofsted-announces-changes-to-school-inspections-to-alleviate-pressure-and-publishes-new-5-year-strategy - 8 December 2026 - confirmed.
+- Diary, 15 December: Education Committee oral evidence on the work of Ofsted, 9:30am - committee page above - confirmed.
 - Diary, 16 December: Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield - https://www.sheffield.gov.uk/schools-childcare/sheffield-education-funding-forum - confirmed.
+- Diary, 18 December: autumn term ends for Sheffield community and voluntary controlled schools - https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates - confirmed.
 - Diary, 31 December: inclusion strategy statement deadline for schools receiving the inclusive mainstream fund - https://www.gov.uk/government/publications/inclusive-mainstream-fund-2026-to-2027/inclusive-mainstream-fund-for-schools-conditions-of-grant-2026-to-2027 - confirmed.
+- Diary, Sheffield Education, Children and Families Policy Committee, 2pm, Town Hall, 15 December - the council's own calendar did not return the date or time in this run - cut from the diary (the date is given in the Star item, attributed to The Star).
 
 ## Cut
 
-- Schools Week, "Teachers' pensions chaos: 'I can't even buy a Christmas tree'" - no date line returned (search gave only "about 11 December"); the joint union letter it reports is dated 8 December, before the window - cut as undated.
-- The Star, Sheffield Youth Justice Plan 2026 to 2029 going to committee on 15 December (https://www.thestar.co.uk/news/politics/council/council-plan-youth-offending-sheffield-9502885) - no date line returned - cut as an item; the committee meeting is in the diary.
-- The Star, Sheffield plan for children in care - no date line returned - cut.
-- Schools Week, record demand for supply teachers - dated 10 December, before the window - cut.
-- Schools Week, minimum teacher pay in academies - dated 10 December, before the window - cut.
-- DfE guidance items listed for 11 December (academies revenue funding allocations; GIAP; early years guidance) - contents not returned by search and outside the categories that must be noted - not used.
-- CST claim that DfE "will amend the guidance to give councils more flexibility" - softened source wording used instead (see above).
+- Tes, "MIS framework risks 'stifling innovation', warns major supplier" (listed 14 December) - no article page or text returned - cut.
+- Tes, "Tories demand answers over teacher pension 'chaos'" (listed 14 December) - no article page or text returned - cut.
+- Tes analysis pieces listed 14 December (vocational subjects and the humanities; teacher neurodiversity data) - opinion and analysis, no article text returned - cut.
+- Commons education questions on 14 December - one search said the Order Paper listed them, another said the day opened with Housing, Communities and Local Government questions; no Hansard record returned - cut.
+- The Star, Sheffield plan for children in care 2026 to 2029 (https://www.thestar.co.uk/news/politics/council/sheffield-council-children-in-care-9502948) - no date line returned - cut.
+- DfE guidance listed 14 December: recruiting trainee teachers: recruitment cycle dates; lifelong learning entitlement modular funding - contents not returned and outside the categories that must be noted - not used.
+- Skills England press release, 14 December - not schools - not used.
+- Tes, DfE edtech safety certification consultation - published 10 November 2026, before the window - cut.
+- Schools Week, "No reinspections despite new context measure, says Ofsted" and "Powell's changes to Ofsted inspections divide school sector" - before the window - cut.
+- Pupil attendance figures (release of 3 December) - before the window and search summaries disagreed on the period - not used.
 
-Totals: 15 claims confirmed, 1 corrected, 7 cut.
+Watch-list re-checks: no NEU ballot relaunch found; no new Talbot Specialist School report found; DSG allocations for 2027 to 2028 not returned as published; nothing new dated in the window on teachers' pensions beyond the Tes headline above.
+
+Totals: 20 claims confirmed, 2 corrected, 4 cut (plus 10 candidates cut above).
