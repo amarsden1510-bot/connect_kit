@@ -1,47 +1,47 @@
 {
   "edition": "",
-  "date": "Tuesday 15 December 2026",
+  "date": "Wednesday 16 December 2026",
   "topline": [
-    {"text": "Ofsted's chief inspector, Sir Martyn Oliver, is due to give evidence to the Commons Education Committee at 9:30am today on the work of Ofsted.", "action": ""},
-    {"text": "Education Secretary Lucy Powell wrote in Schools Week on 14 December that trusts will be brought into the accountability regime.", "action": ""},
-    {"text": "Colleges must publish plans for moving to V Levels, including risks to delivery, FE Week reported on 14 December.", "action": ""}
+    {"text": "Pearson's systems and processes were not ready for this summer's key stage 2 tests, Dame Christine Gilbert's review, published by DfE on 15 December, found.", "action": "If you use key stage 2 scores for Year 7 baselines, read the two assessment items below."},
+    {"text": "Ofsted's chief inspector told MPs on 15 December that Ofsted must inspect schools \"without fear or favour\".", "action": ""},
+    {"text": "ASCL members at Catholic schools in Preston and Fleetwood have voted to strike over a planned 80-school trust, Schools Week reported on 15 December.", "action": ""}
   ],
   "diary": [
-    {"date": "15 Dec 2026", "color": "purple", "text": "Commons Education Committee takes oral evidence on the work of Ofsted, 9:30am."},
     {"date": "16 Dec 2026", "color": "amber", "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."},
     {"date": "18 Dec 2026", "color": "grey", "text": "Autumn term ends for Sheffield community and voluntary controlled schools."},
-    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."}
+    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
+    {"date": "31 Jan 2027", "color": "indigo", "text": "Sheffield sixth-form applications for 2027 entry close."}
   ],
   "sections": [
+    {
+      "heading": "Assessment",
+      "color": "indigo",
+      "items": [
+        {"lede": "SATs delay: Pearson's systems \"not ready\".", "body": "Dame Christine Gilbert's review of key stage 2 test delivery, published by DfE on 15 December, says results due on 7 July reached schools on 16 July because Pearson's systems and processes were not ready, not because of the tests or the accuracy of marking. Most of Pearson's set-up milestones were two to seven months late, it says. The review makes 18 recommendations.", "source": "DfE, GOV.UK, 15 Dec", "url": "https://assets.publishing.service.gov.uk/media/6b1c18bf03ce23c9c0f8b453/Review_of_key_stage_2_national_curriculum_test_operations_delivery.pdf"},
+        {"lede": "Ofqual: 2027 tests still at \"heightened risk\".", "body": "Schools Week reported on 15 December that Ofqual's annual report on national assessments says key stage 2 delivery in 2027 will remain an area of \"heightened risk\". DfE confirmed Pearson will continue to deliver the tests in 2027, Schools Week says.", "source": "Schools Week, 15 Dec", "url": "https://schoolsweek.co.uk/ofqual-sats-delivery-remains-at-heightened-risk-in-2027/", "action": "If you use key stage 2 scores for Year 7 baselines or setting, plan what you would do if results were late in July 2027."}
+      ]
+    },
     {
       "heading": "Ofsted & accountability",
       "color": "purple",
       "items": [
-        {"lede": "Ofsted chief faces MPs this morning.", "body": "The Commons Education Committee's page lists a public oral evidence session on the work of Ofsted for 9:30am today, 15 December, with Sir Martyn Oliver, His Majesty's Chief Inspector. The committee says it will look at the inspection framework reforms and Ofsted's expanding statutory responsibilities.", "source": "UK Parliament, Education Committee, 15 Dec", "url": "https://committees.parliament.uk/work/8725/the-work-of-the-office-for-standards-in-education-childrens-services-and-skills-ofsted", "action": "If you expect an inspection next term, note anything said about the changes due from January."},
-        {"lede": "Powell: trusts to join the accountability regime.", "body": "Writing in Schools Week on 14 December, Education Secretary Lucy Powell said trusts will be brought into the accountability regime so that they do their part to raise standards. She said Ofsted will give heads a clearer window for routine visits and clearer guidance on how requests to postpone an inspection are handled.", "source": "Schools Week, 14 Dec", "url": "https://schoolsweek.co.uk/school-accountability-is-critical-our-ofsted-reforms-will-make-it-fairer/"}
+        {"lede": "Oliver: inspect \"without fear or favour\".", "body": "Sir Martyn Oliver told the Commons Education Committee on 15 December that Ofsted must inspect schools \"without fear or favour\", and said the new report cards are more nuanced, according to a report carried by Yahoo News. The report says NAHT called Ofsted's recent changes a \"positive start\" but said report cards had not reduced pressure on head teachers.", "source": "Yahoo News, 15 Dec", "url": "https://www.yahoo.com/news/us/articles/ofsted-chief-says-must-inspect-164947866.html"}
       ]
     },
     {
-      "heading": "Post-16",
-      "color": "indigo",
+      "heading": "Trusts & workforce",
+      "color": "amber",
       "items": [
-        {"lede": "Colleges must set out V Level risks.", "body": "FE Week reported on 14 December that guidance on 2027 to 2028 accountability statements asks colleges to publish a roadmap for moving to reformed vocational qualifications, including risks to delivery. Statements must be published by 1 December 2027, FE Week says; the requirement falls on colleges and local authorities that produce them.", "source": "FE Week, 14 Dec", "url": "https://feweek.co.uk/college-must-set-out-risks-to-qualifications-reform-rollout/", "action": "If you have a sixth form, ask partner colleges which V Levels they plan to offer from September 2027, so that Year 11 options advice is accurate."}
+        {"lede": "Leaders vote to strike over 80-school Catholic trust.", "body": "Schools Week reported on 15 December that ASCL members at schools in Preston and Fleetwood have voted to strike over the Diocese of Lancaster's plan to move its schools into one 80-school trust; no dates have been set. ASCL's dispute is over consultation with school leaders and the non-renewal of foundation governors. A diocese spokesperson said the plans are needed to guarantee high-quality Catholic education.", "source": "Schools Week, 15 Dec", "url": "https://schoolsweek.co.uk/highly-unusual-leaders-union-to-strike-over-catholic-mega-mat/"}
       ]
     },
     {
-      "heading": "Sheffield",
+      "heading": "Inclusion & SEND",
       "color": "teal",
       "items": [
-        {"lede": "Youth justice plan goes to councillors today.", "body": "Sheffield's Youth Justice Plan for 2026 to 2029 is due before the council's Education, Children and Families Policy Committee today, The Star reported on 14 December. It centres on earlier intervention, prevention and coordinated partnership support, and the council report says it can be delivered within existing budgets.", "source": "The Star, 14 Dec", "url": "https://www.thestar.co.uk/news/politics/council/council-plan-youth-offending-sheffield-9502885", "action": "If you lead on exclusions or alternative provision, ask the council how schools fit into the plan's early intervention work."}
-      ]
-    },
-    {
-      "heading": "Estates",
-      "color": "grey",
-      "items": [
-        {"lede": "DfE lists flood resilience guidance.", "body": "The Department for Education's GOV.UK page lists guidance titled \"Support for flood resilience: schools water strategy\", dated 14 December.", "source": "DfE, GOV.UK, 14 Dec", "url": "https://www.gov.uk/government/organisations/department-for-education"}
+        {"lede": "DfE lists PINS evaluation reports.", "body": "DfE's GOV.UK page lists \"Partnerships for Inclusion of Neurodiversity in Schools (PINS): evaluation reports\", dated 15 December. PINS is a national programme that brings health and education specialists into mainstream primary schools.", "source": "DfE, GOV.UK, 15 Dec", "url": "https://www.gov.uk/government/organisations/department-for-education", "action": "If you work with feeder primaries on transition, ask whether they took part in PINS and what they found useful."}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - V Levels", "intro": "The new vocational qualifications behind today's post-16 item.", "text": "V Levels are level 3 vocational qualifications that will sit alongside A levels and T Levels. DfE says each is 360 guided learning hours, the same size as an A level, so students can combine them with A levels or other V Levels. The first, in digital systems and data, accounting and finance, and education, are available for teaching from September 2027, with further subjects in three tranches up to September 2030."}
+  "box": {"type": "datapoint", "big": "9 days", "text": "How late this summer's key stage 2 results reached schools: due on 7 July 2026, they arrived on 16 July.", "attribution": "Review of key stage 2 national curriculum test operations delivery, DfE, published 15 December 2026"}
 }
