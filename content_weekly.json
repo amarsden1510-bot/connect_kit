@@ -1,30 +1,25 @@
 {
-  "edition": "Issue 14",
-  "date": "week ending Friday 11 December 2026",
+  "edition": "Issue 15",
+  "date": "week ending Friday 18 December 2026",
   "topline": [
     {
-      "text": "Ofsted announced on Tuesday 8 December that routine school inspections will no longer take place in the last week before Christmas or the summer break, or during SATs week.",
-      "action": "Share the changes with your senior team and governors before the end of term."
+      "text": "All local authorities with a dedicated schools grant deficit will be eligible for a further grant in 2027-28 covering 95% of the deficit arising in 2026-27, the provisional local government finance settlement of Thursday 17 December says.",
+      "action": "Ask your Schools Forum representative what the grant means for local high needs budgets."
     },
     {
-      "text": "Ofsted's toolkit wording on achievement being 'broadly in line with the national average' will be replaced by January 2027 with wording that draws on similar-schools comparisons.",
-      "action": "Ask your data lead how your achievement and attendance compare with similar schools."
+      "text": "The government's ten-year plan, published on Thursday 17 December, says it will consult on guidance that children of primary school age or younger should not have smartphones, and that schools should be phone-free by default.",
+      "action": "Check your mobile phone policy against 'phone-free by default'."
     },
     {
-      "text": "Alongside the Ofsted changes of 8 December, schools in the RISE programme will no longer face an automatic change of responsible body for missing a fixed improvement timescale, Schools Week reports.",
-      "action": "If your school is in RISE, ask your RISE adviser how the new exit route applies."
+      "text": "Ofsted's chief inspector told MPs on Tuesday 15 December that the achievement grade is too often treated as the 'proxy overall effectiveness grade', Tes reports.",
+      "action": "When you share a report card with parents and governors, present every evaluation area, not the achievement grade alone."
     },
     {
-      "text": "DfE has called delays in the Teachers' Pension Scheme 'not acceptable', Schools Week reported on Monday 7 December.",
-      "action": "Ask your HR lead to check in with staff who have retired since September or are about to."
+      "text": "Pearson's systems and processes were not ready for this summer's key stage 2 tests, a review published on Tuesday 15 December found, and Ofqual says 2027 delivery remains at 'heightened risk', Schools Week reports.",
+      "action": "If you use key stage 2 scores for Year 7 baselines, plan for late results in July 2027."
     }
   ],
   "diary": [
-    {
-      "date": "16 Dec 2026",
-      "color": "amber",
-      "text": "Sheffield Education Funding Forum, 3pm to 5pm, Learn Sheffield."
-    },
     {
       "date": "31 Dec 2026",
       "color": "teal",
@@ -34,6 +29,11 @@
       "date": "8 Jan 2027",
       "color": "magenta",
       "text": "DfE deadline to check eligibility for portable air-conditioning for summer 2027 exams."
+    },
+    {
+      "date": "14 Jan 2027",
+      "color": "amber",
+      "text": "Consultation on the provisional local government finance settlement for 2027 to 2028 closes."
     },
     {
       "date": "31 Jan 2027",
@@ -53,35 +53,15 @@
   ],
   "sections": [
     {
-      "heading": "Ofsted & accountability",
-      "color": "indigo",
-      "items": [
-        {
-          "lede": "Ofsted eases inspection timing, grading and monitoring.",
-          "body": "Ofsted's press release of Tuesday 8 December, issued with its new strategy for 2026 to 2031, says routine school inspections will not take place in the last week before Christmas or the summer break, or during SATs week. Report cards will carry 'not before' and 'no later than' dates for the next inspection. Grading will move from 'secure fit' to 'secure judgement', and monitoring becomes voluntary for 'needs attention' schools where leadership and governance is at expected standard or above. The commitments initially apply to state-funded schools. Tes reports that the timing change has immediate effect, and that NAHT general secretary Paul Whiteman said the changes \"represent progress towards a much better balance\".",
-          "source": "Ofsted / GOV.UK",
-          "url": "https://www.gov.uk/government/news/ofsted-announces-changes-to-school-inspections-to-alleviate-pressure-and-publishes-new-5-year-strategy",
-          "action": "Share the changes with your senior team and governors before the end of term."
-        },
-        {
-          "lede": "Similar-schools data to replace national-average wording.",
-          "body": "In the Commons on 8 December, Education Secretary Lucy Powell said it sometimes feels like \"single data points have been driving judgements\". The joint DfE and Ofsted press release the same day says inspectors will give more weight to how a school performs against similar schools, and leaders will get a new online dashboard making the same comparison. Chief inspector Sir Martyn Oliver's letter to Powell says the achievement standards in inspection toolkits will be updated by January 2027, replacing the 'broadly in line with the national average' wording with wording that draws on similar-schools comparators. Schools Week reports that the equivalent change for attendance comes from summer 2027. Tes reports that Ofsted will decide in the new year whether attendance and behaviour stay as one evaluation area.",
-          "source": "DfE / GOV.UK",
-          "url": "https://www.gov.uk/government/news/government-and-ofsted-turn-page-to-new-era-of-school-accountability-and-improvement",
-          "action": "Ask your data lead how your achievement and attendance compare with similar schools."
-        }
-      ]
-    },
-    {
-      "heading": "School improvement",
+      "heading": "National policy",
       "color": "purple",
       "items": [
         {
-          "lede": "RISE timescales and exit routes eased.",
-          "body": "Alongside the Ofsted changes announced on 8 December, DfE has eased the rules of the RISE improvement programme, Schools Week reports: schools will no longer face an automatic change of responsible body if they do not improve within a fixed timescale. Stuck schools, and those rated 'requires significant improvement', will be able to leave the programme if leadership and governance is judged expected standard or better on re-inspection. A voluntary 'proactive support offer' will go to the responsible bodies of schools at greatest risk of becoming stuck. Schools Week adds that RISE support for the lowest-attaining schools, covered in Issue 13, will be optional. Read it with the Ofsted changes above: both came out of the same accountability announcement.",
-          "source": "Schools Week",
-          "url": "https://schoolsweek.co.uk/rise-deadlines-and-exit-routes-eased-after-accountability-rethink/",
-          "action": "If your school is in RISE, ask your RISE adviser how the new exit route applies."
+          "lede": "Ten-year plan: smartphones, screens and phone-free schools.",
+          "body": "Prime Minister Andy Burnham launched Hope for Britain, the government's ten-year plan, on Thursday 17 December. The plan says the government will consult on new guidance advising that children of primary school age or younger should not have smartphones, and will set up an expert panel on the impact of screens, edtech and AI in schools. Schools Week reports that the consultation is due by the end of next year and that the panel will report in 2027. New screen-use guidance for parents is due in January 2027. The plan says schools should be phone-free by default, and proposes a new measure of life satisfaction to give local leaders and schools evidence. It also confirms free bus travel across England for 16 and 17-year-olds from April 2028.",
+          "source": "Prime Minister's Office, GOV.UK; Schools Week",
+          "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
+          "action": "Check your mobile phone policy against 'phone-free by default', and look out for the January screen-use guidance to share with parents."
         }
       ]
     },
@@ -90,64 +70,66 @@
       "color": "teal",
       "items": [
         {
-          "lede": "Special schools warn of shortfalls from pensions clawback.",
-          "body": "Schools Week reported last Friday, 4 December, that special school leaders expect to lose more than they save when employer contributions to the Teachers' Pension Scheme fall by 11 percentage points in April 2027. The Treasury will claw back the £2.6 billion it believes schools will save, and DfE has applied a flat per-place adjustment; leaders say special schools employ many support staff who are outside the scheme. Warren Carratt, chief executive of Nexus multi-academy trust, put its cut at £2 million next year. The government says schools will still have £1.7 billion more to spend nationally next year.",
-          "source": "Schools Week",
-          "url": "https://schoolsweek.co.uk/special-schools-warn-of-huge-shortfalls-after-pensions-clawback/",
-          "action": "If your trust includes special schools, ask your finance lead to compare the per-place adjustment with your actual pension saving."
+          "lede": "Further grant to cover 95% of councils' 2026-27 DSG deficits.",
+          "body": "The provisional local government finance settlement for 2027 to 2028, published for consultation on Thursday 17 December, says all local authorities with a dedicated schools grant (DSG) deficit will be eligible for a further High Needs Stability Grant in 2027-28, covering 95% of the deficit arising in 2026-27. Schools Week puts its value at more than £4 billion. The earlier grant covered 90% of deficits accrued up to the end of 2025-26. Payment arrangements and grant conditions will be set out at the final settlement, and the consultation closes on 14 January 2027. From 2028-29, the government says, SEND spending will be covered within its own budget.",
+          "source": "GOV.UK; Schools Week",
+          "url": "https://www.gov.uk/government/consultations/provisional-local-government-finance-settlement-2027-to-2028-consultation/provisional-local-government-finance-settlement-2027-to-2028-consultation",
+          "action": "Ask your Schools Forum representative what the grant means for local high needs budgets."
+        },
+        {
+          "lede": "Trusts ask MPs to act on special school pensions clawback.",
+          "body": "Tes reported last Friday, 11 December, that academy trusts are urging MPs to intervene over the funding clawback that follows the fall in employer contributions to the Teachers' Pension Scheme from 28.6% to 17.6% in April 2027. Funding for special schools and alternative provision will be reduced by £1,568 per place. Wellspring Academy Trust estimates a £1.58 million loss across its schools and a possible £160 million shortfall nationally. The Confederation of School Trusts says it understands that the 2027-28 high needs guidance will be amended to give councils more flexibility. DfE says the pension changes are cost-neutral nationally. Read it with the deficit grant above: both shape 2027-28 high needs budgets.",
+          "source": "Tes",
+          "url": "https://www.tes.com/magazine/news/specialist-sector/special-schools-face-funding-cuts-pension-costs",
+          "action": "If your trust has special or alternative provision places, ask your finance lead to compare the per-place deduction with your actual pension saving."
         }
       ]
     },
     {
-      "heading": "Workforce",
-      "color": "amber",
+      "heading": "Ofsted & accountability",
+      "color": "indigo",
       "items": [
         {
-          "lede": "DfE: teacher pension delays 'not acceptable'.",
-          "body": "Schools Week reported on Monday 7 December that DfE has called continuing problems with the Teachers' Pension Scheme \"not acceptable\" and is reviewing improvement plans from Tata Consultancy Services (TCS), which took over administration from Capita on 1 November. DfE said 99.9% of pension payments were made successfully in the first 24 days after the handover. NASUWT general secretary Matt Wrack has written to Lucy Powell describing a \"widespread breakdown of TPS administration\" and saying members who retired on 1 September have still not received their pension. TCS says it recognises that some members have faced delays and has added helpline staff.",
-          "source": "Schools Week",
-          "url": "https://schoolsweek.co.uk/teacher-pension-delays-not-acceptable-says-dfe/",
-          "action": "Ask your HR lead to check in with staff who have retired since September or are about to."
+          "lede": "Oliver: achievement grade is not an overall verdict.",
+          "body": "Sir Martyn Oliver, Ofsted's chief inspector, gave evidence to the Commons Education Committee on Tuesday 15 December, a week after the inspection changes covered in Issue 14. Tes reports that he warned against schools' achievement rating being treated as a 'proxy overall effectiveness grade', and said the report card is meant to give a nuanced picture of a school. He told MPs that inspection is not a 'data-driven, desktop-based exercise'. He also said it would be 'shameful' if anyone changed their roll to improve inspection results.",
+          "source": "Tes",
+          "url": "https://www.tes.com/magazine/news/general/martyn-oliver-warns-against-achievement-becoming-proxy-overall-effectiveness-grade",
+          "action": "When you share a report card with parents and governors, present every evaluation area, not the achievement grade alone."
         }
       ]
     },
     {
-      "heading": "Exams",
+      "heading": "Assessment",
       "color": "magenta",
       "items": [
         {
-          "lede": "AI-related coursework malpractice cases double.",
-          "body": "Schools Week reported on Thursday 10 December on Ofqual's malpractice statistics for the summer 2026 GCSE, AS and A level series in England. They show 200 proven cases of plagiarism involving AI misuse, up from 100 in 2025, within 5,265 student malpractice cases, up 4.8%. Mobile phones and other communication devices remain the most common type, at 46.5% of cases, and staff malpractice cases rose from 465 to 530. Ofqual cautions that trends may reflect changes in detection, particularly for AI.",
+          "lede": "SATs review: Pearson 'not ready'; 2027 still at risk.",
+          "body": "Dame Christine Gilbert's review of this summer's key stage 2 test delivery, published on Tuesday 15 December, concluded that Pearson's systems and processes were not ready, Schools Week reports. The nine-day delay to results was not caused by the tests themselves or by concerns about the accuracy of marking. A backlog of more than 57,000 exception cases, missing scripts and data mismatches built up. Pearson has apologised, and DfE says the firm will continue to deliver the tests in 2027. Ofqual's annual report on national assessments, published the same day, says 2027 delivery remains at 'heightened risk', Schools Week reports.",
           "source": "Schools Week",
-          "url": "https://schoolsweek.co.uk/coursework-ai-cheating-cases-double-ofqual-reports/",
-          "action": "Ask your exams officer and heads of department to revisit how coursework is authenticated and how phones are handled in exam rooms."
-        },
-        {
-          "lede": "Pearson fined £420,000 over moderation check.",
-          "body": "Ofqual's press release of Wednesday 9 December says Pearson failed to restore a quality control on moderation that was removed temporarily in 2011. The issue could have affected moderation for GCSE, GCE, EPQ and Technical Award qualifications taken between June 2011 and April 2025; Pearson could not determine whether any learner outcomes were affected. Pearson accepted responsibility and agreed the fine as part of a voluntary settlement.",
-          "source": "Ofqual / GOV.UK",
-          "url": "https://www.gov.uk/government/news/ofqual-fines-pearson-420000-over-a-14-year-failure-of-automated-moderation-quality-check"
+          "url": "https://schoolsweek.co.uk/pearson-wasnt-ready-to-deliver-sats-results-delay-review-finds/",
+          "action": "If you use key stage 2 scores for Year 7 baselines or setting, plan what you would do if results were late in July 2027."
         }
       ]
     },
     {
-      "heading": "Sheffield & South Yorkshire",
-      "color": "grey",
+      "heading": "Data protection",
+      "color": "amber",
       "items": [
         {
-          "lede": "Attendance a recurring theme in Sheffield Ofsted reports.",
-          "body": "The Star published a round-up on Thursday 10 December of nine Ofsted reports on Sheffield schools issued over the last six weeks. It says the reports almost universally describe schools as 'happy', 'welcoming' and 'ambitious', and that attendance continues to be a problem in many schools. That connects with this week's national changes, under which Ofsted will evaluate attendance against similar schools.",
-          "source": "The Star",
-          "url": "https://www.thestar.co.uk/education/ofsted-round-up-dec-10-2026-9497297",
-          "action": "Compare your attendance with similar schools before your next governors' meeting."
+          "lede": "Watchdog receives breach reports after Bromcom attack.",
+          "body": "Schools Week reported last Friday, 11 December, that MIS provider Bromcom has confirmed school email addresses were exposed after an unauthorised third party accessed a limited part of its network, separate from the MIS, in early September. The Information Commissioner's Office said it had 'received a number of breach reports from different schools'. Bromcom's chief executive, Ali Guryel, said he had received no reports of misuse, and the firm has urged schools to watch for suspicious messages.",
+          "source": "Schools Week",
+          "url": "https://schoolsweek.co.uk/information-watchdog-called-after-mis-firm-data-breach/",
+          "action": "If your school uses Bromcom, ask your data protection lead what the firm has told you, and remind staff to be wary of emails asking for log-ins."
         }
       ]
     }
   ],
   "box": {
-    "type": "jargon",
-    "label": "Jargon-buster - Secure fit",
-    "intro": "From this week's Ofsted item.",
-    "text": "Under Ofsted's current framework, every standard within a grade must be met before that grade can be awarded, Schools Week explains. Ofsted says it will move to 'secure judgement', putting more weight on inspectors' judgement and a school's wider context. Schools Week reports that the change starts in January."
+    "type": "datapoint",
+    "label": "Data point",
+    "big": "95%",
+    "text": "The share of a council's 2026-27 dedicated schools grant deficit that a further High Needs Stability Grant will cover in 2027-28. All local authorities with a deficit will be eligible; grant conditions will be set out at the final settlement.",
+    "attribution": "Provisional Local Government Finance Settlement 2027 to 2028: consultation, GOV.UK, 17 December 2026"
   }
 }
