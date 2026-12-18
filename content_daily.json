@@ -1,41 +1,35 @@
 {
   "edition": "",
-  "date": "Thursday 17 December 2026",
+  "date": "Friday 18 December 2026",
   "topline": [
-    {"text": "The PCS union's national civil service strike is today, 17 December, and its list of picket lines includes DfE's Sheffield office and Ofsted.", "action": "If you are waiting on a reply from DfE or Ofsted, allow for delays today."},
-    {"text": "A report warns that schools serving disadvantaged communities will be disproportionately affected by the plan to replace technical awards with vocational GCSEs, Tes reported on 16 December.", "action": ""},
-    {"text": "DfE is due to publish figures on the cost of providing additional school places at 9:30am today.", "action": ""}
+    {"text": "The government published its ten-year plan, Hope for Britain, yesterday, 17 December: it promises a consultation on guidance that primary-age children should not have smartphones, and an expert panel on screens, EdTech and AI in schools.", "action": ""},
+    {"text": "Councils with a dedicated schools grant deficit will be eligible for a further grant covering 95% of the deficit arising in 2026-27, the provisional local government finance settlement said on 17 December.", "action": ""},
+    {"text": "DfE's dedicated schools grant allocations for 2027 to 2028, published on 16 December, total £62.6 billion across the schools, high needs and central school services blocks.", "action": "Ask your business manager to check your 2027 to 2028 budget assumptions against them."}
   ],
   "diary": [
-    {"date": "17 Dec 2026", "color": "grey", "text": "DfE ad hoc statistics, \"Cost of providing additional school places: 2022 to 2025\", due at 9:30am."},
-    {"date": "18 Dec 2026", "color": "amber", "text": "Autumn term ends for Sheffield community and voluntary controlled schools."},
-    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
+    {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy."},
+    {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
+    {"date": "14 Jan 2027", "color": "grey", "text": "Consultation on the provisional local government finance settlement for 2027 to 2028 closes."},
     {"date": "31 Jan 2027", "color": "indigo", "text": "Sheffield sixth-form applications for 2027 entry close."}
   ],
   "sections": [
     {
-      "heading": "Workforce",
-      "color": "amber",
+      "heading": "Ten-year plan",
+      "color": "purple",
       "items": [
-        {"lede": "Civil service strike today.", "body": "PCS says more than 100,000 of its members will strike today, 17 December, in its national campaign over pay, jobs, pensions and conditions. An overtime ban and working to contracted hours follow from 18 December. Tes reported on 16 December that hundreds of DfE staff are set to strike.", "source": "PCS; Tes, 16 Dec", "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december"},
-        {"lede": "DfE's Sheffield office on the picket list.", "body": "PCS's A to Z of picket lines for today, 17 December, lists DfE offices in London, Manchester and Sheffield (St Paul's Place, 7am to 10am). It also has an entry for Ofsted.", "source": "PCS, picket lines for 17 Dec", "url": "https://www.pcs.org.uk/PicketLinesAZ"}
+        {"lede": "Smartphones and screens.", "body": "Hope for Britain, presented to Parliament on 17 December, says ministers will consult on new guidance advising that children of primary school age or younger should not have smartphones. An expert panel will examine the impact of screens, EdTech and AI in schools and report next year.", "source": "Prime Minister's Office, GOV.UK, 17 Dec", "url": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control", "action": "If you are reviewing your phone or device policy, note that the panel's findings are due in 2027."},
+        {"lede": "A life satisfaction measure.", "body": "The plan, dated 17 December, says the government will introduce a new measure of life satisfaction, to give local leaders and schools evidence to enhance children and young people's life experience. It also says a new curriculum will be introduced from September 2028, with access to triple science at GCSE for every child.", "source": "Hope for Britain, GOV.UK, 17 Dec", "url": "https://www.gov.uk/government/publications/hope-for-britain"},
+        {"lede": "Free bus travel and work placements.", "body": "Announced with the plan on 17 December: free bus travel for 16 and 17-year-olds across England from April 2028. A 45-day work placement will be offered to every 16 to 18-year-old who wants one, starting with 25,000 young people next year, with priority for those not in education, employment or training.", "source": "Prime Minister's Office, GOV.UK, 17 Dec", "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-free-bus-travel-for-16-and-17-year-olds-17-december-2026", "action": "Careers leads may want to note the placement offer when advising Year 11 pupils."}
       ]
     },
     {
-      "heading": "Curriculum & qualifications",
-      "color": "indigo",
+      "heading": "Funding & SEND",
+      "color": "teal",
       "items": [
-        {"lede": "Vocational GCSEs: £32m call for the poorest schools.", "body": "Tes reported on 16 December that a former DfE adviser says the poorest schools need £32m for the vocational shift. The report warns that schools serving disadvantaged communities will be disproportionately affected by the plan to replace technical awards with vocational GCSEs, Tes says.", "source": "Tes, 16 Dec", "url": "https://www.tes.com/magazine", "action": "If technical awards are a large part of your key stage 4 offer, note which ones you run and how many pupils take them."}
-      ]
-    },
-    {
-      "heading": "DfE publications",
-      "color": "grey",
-      "items": [
-        {"lede": "DfE Update for 16 December is listed.", "body": "DfE's GOV.UK page lists \"DfE Update 16 December 2026\", dated 16 December. DfE describes the update as its latest information and actions on funding, assurance and resource management for academies, local authorities and further education providers.", "source": "DfE, GOV.UK, 16 Dec", "url": "https://www.gov.uk/government/organisations/department-for-education", "action": "Ask your business manager to check this edition for deadlines that fall over the holiday."},
-        {"lede": "School place costs: figures due at 9:30am.", "body": "DfE's statistics page lists an ad hoc release, \"Cost of providing additional school places: 2022 to 2025\", for 9:30am today, 17 December.", "source": "DfE, GOV.UK", "url": "https://www.gov.uk/government/organisations/department-for-education/about/statistics"}
+        {"lede": "SEND deficits: a further 95% grant.", "body": "The provisional local government finance settlement, published yesterday, 17 December, says all local authorities with a dedicated schools grant (DSG) deficit will be eligible for a further High Needs Stability Grant covering 95% of the deficit arising in 2026-27. Schools Week reports it will be worth more than £4 billion; payment arrangements and grant conditions will be set out at the final settlement.", "source": "MHCLG, GOV.UK, 17 Dec; Schools Week", "url": "https://www.gov.uk/government/consultations/provisional-local-government-finance-settlement-2027-to-2028-consultation/provisional-local-government-finance-settlement-2027-to-2028-consultation"},
+        {"lede": "School and high needs allocations for 2027 to 2028.", "body": "The LGA's briefing on the 17 December settlement notes that DfE published local authorities' DSG allocations on 16 December. A written ministerial statement of 16 December says per-pupil funding for mainstream schools rises by 4.0% on 2026-27 after adjusting for pension changes. Early years allocations follow in January.", "source": "Written ministerial statement, 16 Dec; LGA", "url": "https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Lords-2026-12-16.pdf"}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - Technical awards", "intro": "The qualifications behind today's Tes story.", "text": "Technical awards are level 1 and level 2 qualifications in non-EBacc subjects, designed for 14 to 16-year-olds and reported in key stage 4 performance tables. DfE says vocational GCSEs are set to be available in some subjects from as early as September 2029 and will replace existing technical awards in corresponding subject areas, with no dual running in the same subject area."}
+  "box": {"type": "jargon", "label": "Jargon-buster - DSG deficit", "intro": "The term behind today's funding items.", "text": "The dedicated schools grant (DSG) is the ring-fenced grant that funds local authorities' schools, high needs, central school services and early years budgets. A deficit builds up when a council spends more than its grant. Under the statutory override, councils hold DSG deficits in a separate unusable reserve until 31 March 2028, when the override ends."}
 }
