@@ -1,41 +1,48 @@
 {
   "edition": "",
-  "date": "Thursday 17 December 2026",
+  "date": "Monday 21 December 2026",
   "topline": [
-    {"text": "The PCS union's national civil service strike is today, 17 December, and its list of picket lines includes DfE's Sheffield office and Ofsted.", "action": "If you are waiting on a reply from DfE or Ofsted, allow for delays today."},
-    {"text": "A report warns that schools serving disadvantaged communities will be disproportionately affected by the plan to replace technical awards with vocational GCSEs, Tes reported on 16 December.", "action": ""},
-    {"text": "DfE is due to publish figures on the cost of providing additional school places at 9:30am today.", "action": ""}
+    {"text": "The Competition and Markets Authority provisionally found on 18 December that 13 businesses rigged construction bids, with more than 800 of the affected tenders for school repairs.", "action": "Ask your business manager who holds the tender records for recent repair projects."},
+    {"text": "A DfE written statement on Teachers' Pension Scheme payments went to Parliament on 17 December; Tes's 18 December headline has Lucy Powell calling admin delays 'unacceptable'.", "action": ""},
+    {"text": "DfE's practitioner overview of the safeguarding Information Sharing Duty is dated 18 December on GOV.UK.", "action": ""}
   ],
   "diary": [
-    {"date": "17 Dec 2026", "color": "grey", "text": "DfE ad hoc statistics, \"Cost of providing additional school places: 2022 to 2025\", due at 9:30am."},
-    {"date": "18 Dec 2026", "color": "amber", "text": "Autumn term ends for Sheffield community and voluntary controlled schools."},
+    {"date": "22 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms go offline, returning on 30 December."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
+    {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
     {"date": "31 Jan 2027", "color": "indigo", "text": "Sheffield sixth-form applications for 2027 entry close."}
   ],
   "sections": [
     {
-      "heading": "Workforce",
+      "heading": "Buildings & procurement",
       "color": "amber",
       "items": [
-        {"lede": "Civil service strike today.", "body": "PCS says more than 100,000 of its members will strike today, 17 December, in its national campaign over pay, jobs, pensions and conditions. An overtime ban and working to contracted hours follow from 18 December. Tes reported on 16 December that hundreds of DfE staff are set to strike.", "source": "PCS; Tes, 16 Dec", "url": "https://www.pcs.org.uk/news-events/news/pcs-national-strike-17-december"},
-        {"lede": "DfE's Sheffield office on the picket list.", "body": "PCS's A to Z of picket lines for today, 17 December, lists DfE offices in London, Manchester and Sheffield (St Paul's Place, 7am to 10am). It also has an entry for Ofsted.", "source": "PCS, picket lines for 17 Dec", "url": "https://www.pcs.org.uk/PicketLinesAZ"}
+        {"lede": "School repair bids: suspected cartel.", "body": "The Competition and Markets Authority said on 18 December that it has provisionally found 13 contractors and building surveyors formed an illegal cartel. It estimates more than 1,100 tenders were affected, over 800 of them for school repairs paid for through the Condition Improvement Fund and school budgets. The findings are provisional and the firms can respond before a final decision. Schools Week reported the same day that the worst-hit areas are thought to be greater London, Buckinghamshire, the west Midlands and Bedfordshire.", "source": "CMA, GOV.UK, 18 Dec; Schools Week, 18 Dec", "url": "https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel"}
       ]
     },
     {
-      "heading": "Curriculum & qualifications",
+      "heading": "Workforce",
+      "color": "coral",
+      "items": [
+        {"lede": "Teachers' pensions: statement to Parliament.", "body": "Parliament's website lists a DfE written statement made on 17 December, \"Teachers' Pension Scheme: Administration and Member Payments\". Tes's headline on 18 December read: \"Teacher pension admin delays 'unacceptable', says Powell\". A Schools Week headline says the Education Secretary has ordered interim payments. Tata Consultancy Services took over the scheme's administration from Capita on 1 November.", "source": "UK Parliament, 17 Dec; Tes, 18 Dec; Schools Week", "url": "https://questions-statements.parliament.uk/written-statements", "action": "Check in with any colleague retiring this term about their pension paperwork."}
+      ]
+    },
+    {
+      "heading": "Safeguarding & belonging",
+      "color": "teal",
+      "items": [
+        {"lede": "Information sharing: overview for practitioners.", "body": "DfE's \"Practitioner overview: information sharing to safeguard children\" is dated 18 December on GOV.UK. It is an at-a-glance guide for practitioners covered by the Information Sharing Duty under section 16LA of the Children Act 2004, picking out the main aspects of the statutory guidance \"Information sharing to safeguard children and young people\". A one-page printable poster comes with it.", "source": "DfE, GOV.UK, 18 Dec", "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children", "action": "Ask your designated safeguarding lead to read the overview and consider the poster for staff areas."},
+        {"lede": "PISA: safety, belonging and bullying.", "body": "Schools Week reported on 18 December on volume 2 of the PISA 2025 national report for England, added to GOV.UK on 17 December. It found 15-year-olds in England were significantly less likely than pupils in other countries to say they felt safe and a sense of belonging, and reported more frequent bullying than the OECD average. They also reported using AI for schoolwork less often than the OECD average.", "source": "Schools Week, 18 Dec; DfE, GOV.UK, 17 Dec", "url": "https://schoolsweek.co.uk/pisa-englands-pupils-less-likely-to-use-ai-for-schoolwork-than-other-countries/", "action": "Set these findings beside your own pupil survey results on safety and belonging."}
+      ]
+    },
+    {
+      "heading": "Curriculum",
       "color": "indigo",
       "items": [
-        {"lede": "Vocational GCSEs: £32m call for the poorest schools.", "body": "Tes reported on 16 December that a former DfE adviser says the poorest schools need £32m for the vocational shift. The report warns that schools serving disadvantaged communities will be disproportionately affected by the plan to replace technical awards with vocational GCSEs, Tes says.", "source": "Tes, 16 Dec", "url": "https://www.tes.com/magazine", "action": "If technical awards are a large part of your key stage 4 offer, note which ones you run and how many pupils take them."}
-      ]
-    },
-    {
-      "heading": "DfE publications",
-      "color": "grey",
-      "items": [
-        {"lede": "DfE Update for 16 December is listed.", "body": "DfE's GOV.UK page lists \"DfE Update 16 December 2026\", dated 16 December. DfE describes the update as its latest information and actions on funding, assurance and resource management for academies, local authorities and further education providers.", "source": "DfE, GOV.UK, 16 Dec", "url": "https://www.gov.uk/government/organisations/department-for-education", "action": "Ask your business manager to check this edition for deadlines that fall over the holiday."},
-        {"lede": "School place costs: figures due at 9:30am.", "body": "DfE's statistics page lists an ad hoc release, \"Cost of providing additional school places: 2022 to 2025\", for 9:30am today, 17 December.", "source": "DfE, GOV.UK", "url": "https://www.gov.uk/government/organisations/department-for-education/about/statistics"}
+        {"lede": "Oak National Academy: remit and funding.", "body": "DfE's policy paper \"Oak National Academy: strategic remit and funding\" is dated 18 December on GOV.UK. Tes reported the same day that DfE says Oak's negative impacts are outweighed by its positives, and that Oak is set to receive £22.8 million this financial year, up from £17.4 million in 2025-26.", "source": "Tes, 18 Dec; DfE, GOV.UK, 18 Dec", "url": "https://www.tes.com/magazine/news/general/oak-national-academy-benefits-outweigh-negatives-dfe-states"},
+        {"lede": "New curriculum: warning on costs.", "body": "Tes reported on 18 December that experts warn of a series of unfunded budget risks to schools under the government's planned overhaul of the national curriculum.", "source": "Tes, 18 Dec", "url": "https://www.tes.com/magazine"}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - Technical awards", "intro": "The qualifications behind today's Tes story.", "text": "Technical awards are level 1 and level 2 qualifications in non-EBacc subjects, designed for 14 to 16-year-olds and reported in key stage 4 performance tables. DfE says vocational GCSEs are set to be available in some subjects from as early as September 2029 and will replace existing technical awards in corresponding subject areas, with no dual running in the same subject area."}
+  "box": {"type": "datapoint", "big": "800+", "text": "school repair tenders are among the more than 1,100 tenders the Competition and Markets Authority estimates were affected by suspected bid-rigging. Its findings are provisional.", "attribution": "Competition and Markets Authority, GOV.UK, 18 December 2026"}
 }
