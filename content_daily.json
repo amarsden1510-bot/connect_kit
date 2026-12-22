@@ -1,48 +1,39 @@
 {
   "edition": "",
-  "date": "Monday 21 December 2026",
+  "date": "Tuesday 22 December 2026",
   "topline": [
-    {"text": "The Competition and Markets Authority provisionally found on 18 December that 13 businesses rigged construction bids, with more than 800 of the affected tenders for school repairs.", "action": "Ask your business manager who holds the tender records for recent repair projects."},
-    {"text": "A DfE written statement on Teachers' Pension Scheme payments went to Parliament on 17 December; Tes's 18 December headline has Lucy Powell calling admin delays 'unacceptable'.", "action": ""},
-    {"text": "DfE's practitioner overview of the safeguarding Information Sharing Duty is dated 18 December on GOV.UK.", "action": ""}
+    {"text": "Tes analysis published on 21 December found one of 31 grammar schools inspected under Ofsted's report cards was graded 'needs attention' or lower, against 42.6% of 725 non-selective secondaries.", "action": ""},
+    {"text": "Schools Week reported on 21 December that DfE considered dissolving Oak National Academy before deciding to keep funding it.", "action": ""},
+    {"text": "GOV.UK lists DfE's page for the independent review into antisemitism in schools and colleges as updated on 21 December.", "action": "Ask your designated safeguarding lead to look at the page for anything added."}
   ],
   "diary": [
-    {"date": "22 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms go offline, returning on 30 December."},
+    {"date": "30 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms come back online, having gone offline on 22 December."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
     {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
-    {"date": "31 Jan 2027", "color": "indigo", "text": "Sheffield sixth-form applications for 2027 entry close."}
+    {"date": "8 Jan 2027", "color": "indigo", "text": "Deadline to complete DfE's questionnaire checking eligibility for portable air-conditioning units for summer 2027 exams."}
   ],
   "sections": [
     {
-      "heading": "Buildings & procurement",
-      "color": "amber",
+      "heading": "Ofsted & accountability",
+      "color": "indigo",
       "items": [
-        {"lede": "School repair bids: suspected cartel.", "body": "The Competition and Markets Authority said on 18 December that it has provisionally found 13 contractors and building surveyors formed an illegal cartel. It estimates more than 1,100 tenders were affected, over 800 of them for school repairs paid for through the Condition Improvement Fund and school budgets. The findings are provisional and the firms can respond before a final decision. Schools Week reported the same day that the worst-hit areas are thought to be greater London, Buckinghamshire, the west Midlands and Bedfordshire.", "source": "CMA, GOV.UK, 18 Dec; Schools Week, 18 Dec", "url": "https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel"}
-      ]
-    },
-    {
-      "heading": "Workforce",
-      "color": "coral",
-      "items": [
-        {"lede": "Teachers' pensions: statement to Parliament.", "body": "Parliament's website lists a DfE written statement made on 17 December, \"Teachers' Pension Scheme: Administration and Member Payments\". Tes's headline on 18 December read: \"Teacher pension admin delays 'unacceptable', says Powell\". A Schools Week headline says the Education Secretary has ordered interim payments. Tata Consultancy Services took over the scheme's administration from Capita on 1 November.", "source": "UK Parliament, 17 Dec; Tes, 18 Dec; Schools Week", "url": "https://questions-statements.parliament.uk/written-statements", "action": "Check in with any colleague retiring this term about their pension paperwork."}
-      ]
-    },
-    {
-      "heading": "Safeguarding & belonging",
-      "color": "teal",
-      "items": [
-        {"lede": "Information sharing: overview for practitioners.", "body": "DfE's \"Practitioner overview: information sharing to safeguard children\" is dated 18 December on GOV.UK. It is an at-a-glance guide for practitioners covered by the Information Sharing Duty under section 16LA of the Children Act 2004, picking out the main aspects of the statutory guidance \"Information sharing to safeguard children and young people\". A one-page printable poster comes with it.", "source": "DfE, GOV.UK, 18 Dec", "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children", "action": "Ask your designated safeguarding lead to read the overview and consider the poster for staff areas."},
-        {"lede": "PISA: safety, belonging and bullying.", "body": "Schools Week reported on 18 December on volume 2 of the PISA 2025 national report for England, added to GOV.UK on 17 December. It found 15-year-olds in England were significantly less likely than pupils in other countries to say they felt safe and a sense of belonging, and reported more frequent bullying than the OECD average. They also reported using AI for schoolwork less often than the OECD average.", "source": "Schools Week, 18 Dec; DfE, GOV.UK, 17 Dec", "url": "https://schoolsweek.co.uk/pisa-englands-pupils-less-likely-to-use-ai-for-schoolwork-than-other-countries/", "action": "Set these findings beside your own pupil survey results on safety and belonging."}
+        {"lede": "Report cards: grammar schools and the rest.", "body": "Tes reported on 21 December that one of the 31 grammar schools inspected under Ofsted's report card framework (3.2%) received a grade of 'needs attention' or lower, against 42.6% of the 725 non-selective secondaries inspected. The analysis uses SchoolDash data and covers reports published up to the start of November. Ofsted's response, as Tes reports it, was that it inspects all schools against the same standards and that strong achievement at selective schools is unsurprising.", "source": "Tes, 21 Dec", "url": "https://www.tes.com/magazine/news/general/grammar-schools-much-less-likely-be-marked-down-ofsted-inspection", "action": "Keep these figures to hand for governors who ask how report card grades compare across types of school."}
       ]
     },
     {
       "heading": "Curriculum",
-      "color": "indigo",
+      "color": "purple",
       "items": [
-        {"lede": "Oak National Academy: remit and funding.", "body": "DfE's policy paper \"Oak National Academy: strategic remit and funding\" is dated 18 December on GOV.UK. Tes reported the same day that DfE says Oak's negative impacts are outweighed by its positives, and that Oak is set to receive £22.8 million this financial year, up from £17.4 million in 2025-26.", "source": "Tes, 18 Dec; DfE, GOV.UK, 18 Dec", "url": "https://www.tes.com/magazine/news/general/oak-national-academy-benefits-outweigh-negatives-dfe-states"},
-        {"lede": "New curriculum: warning on costs.", "body": "Tes reported on 18 December that experts warn of a series of unfunded budget risks to schools under the government's planned overhaul of the national curriculum.", "source": "Tes, 18 Dec", "url": "https://www.tes.com/magazine"}
+        {"lede": "Oak National Academy: closure was an option.", "body": "Schools Week reported on 21 December that DfE's policy paper on Oak, published on 18 December, shows it considered dissolving Oak or funding only its existing resources. The paper says that would have removed an important source of support for teachers with the new curriculum. BESA, one of Oak's critics, said the money could go directly to schools. Schools Week adds that a High Court judgment on the judicial review brought by BESA, the Publishers Association and the Society of Authors is expected in the new year.", "source": "Schools Week, 21 Dec; DfE, GOV.UK, 18 Dec", "url": "https://schoolsweek.co.uk/dfe-considered-axing-oak-but-kept-it-for-new-curriculum-support/"}
+      ]
+    },
+    {
+      "heading": "Safeguarding",
+      "color": "teal",
+      "items": [
+        {"lede": "Antisemitism review: page updated.", "body": "GOV.UK lists DfE's page for the independent review into antisemitism in schools and colleges as updated on 21 December. The government's response, dated October 2026, accepted all 27 of Sir David Bell's recommendations and says Keeping children safe in education will be strengthened in 2027, subject to consultation, to mention antisemitism explicitly.", "source": "DfE, GOV.UK, 21 Dec", "url": "https://www.gov.uk/government/publications/independent-review-into-antisemitism-in-schools-and-colleges", "action": "Ask your designated safeguarding lead to look at the page for anything added."}
       ]
     }
   ],
-  "box": {"type": "datapoint", "big": "800+", "text": "school repair tenders are among the more than 1,100 tenders the Competition and Markets Authority estimates were affected by suspected bid-rigging. Its findings are provisional.", "attribution": "Competition and Markets Authority, GOV.UK, 18 December 2026"}
+  "box": {"type": "datapoint", "big": "42.6%", "text": "of the 725 non-selective secondaries inspected under Ofsted's report card framework received a grade of 'needs attention' or lower, against one of 31 grammar schools (3.2%). Reports published up to the start of November.", "attribution": "Tes analysis using SchoolDash data, 21 December 2026"}
 }
