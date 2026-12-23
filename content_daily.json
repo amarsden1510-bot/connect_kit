@@ -1,10 +1,10 @@
 {
   "edition": "",
-  "date": "Tuesday 22 December 2026",
+  "date": "Wednesday 23 December 2026",
   "topline": [
-    {"text": "Tes analysis published on 21 December found one of 31 grammar schools inspected under Ofsted's report cards was graded 'needs attention' or lower, against 42.6% of 725 non-selective secondaries.", "action": ""},
-    {"text": "Schools Week reported on 21 December that DfE considered dissolving Oak National Academy before deciding to keep funding it.", "action": ""},
-    {"text": "GOV.UK lists DfE's page for the independent review into antisemitism in schools and colleges as updated on 21 December.", "action": "Ask your designated safeguarding lead to look at the page for anything added."}
+    {"text": "Schools Week reported on 22 December that Claire Dorer, outgoing chief executive of the National Association of Special Schools, says government needs to \"understand in more detail\" what private special schools deliver.", "action": ""},
+    {"text": "Schools receiving the inclusive mainstream fund have until 31 December to publish their 2026 to 2027 inclusion strategy statement.", "action": "Check that your school's statement is live on its website."},
+    {"text": "Sheffield's community and voluntary controlled schools are on holiday until the spring term starts on 4 January 2027.", "action": ""}
   ],
   "diary": [
     {"date": "30 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms come back online, having gone offline on 22 December."},
@@ -14,26 +14,12 @@
   ],
   "sections": [
     {
-      "heading": "Ofsted & accountability",
-      "color": "indigo",
+      "heading": "SEND & inclusion",
+      "color": "magenta",
       "items": [
-        {"lede": "Report cards: grammar schools and the rest.", "body": "Tes reported on 21 December that one of the 31 grammar schools inspected under Ofsted's report card framework (3.2%) received a grade of 'needs attention' or lower, against 42.6% of the 725 non-selective secondaries inspected. The analysis uses SchoolDash data and covers reports published up to the start of November. Ofsted's response, as Tes reports it, was that it inspects all schools against the same standards and that strong achievement at selective schools is unsurprising.", "source": "Tes, 21 Dec", "url": "https://www.tes.com/magazine/news/general/grammar-schools-much-less-likely-be-marked-down-ofsted-inspection", "action": "Keep these figures to hand for governors who ask how report card grades compare across types of school."}
-      ]
-    },
-    {
-      "heading": "Curriculum",
-      "color": "purple",
-      "items": [
-        {"lede": "Oak National Academy: closure was an option.", "body": "Schools Week reported on 21 December that DfE's policy paper on Oak, published on 18 December, shows it considered dissolving Oak or funding only its existing resources. The paper says that would have removed an important source of support for teachers with the new curriculum. BESA, one of Oak's critics, said the money could go directly to schools. Schools Week adds that a High Court judgment on the judicial review brought by BESA, the Publishers Association and the Society of Authors is expected in the new year.", "source": "Schools Week, 21 Dec; DfE, GOV.UK, 18 Dec", "url": "https://schoolsweek.co.uk/dfe-considered-axing-oak-but-kept-it-for-new-curriculum-support/"}
-      ]
-    },
-    {
-      "heading": "Safeguarding",
-      "color": "teal",
-      "items": [
-        {"lede": "Antisemitism review: page updated.", "body": "GOV.UK lists DfE's page for the independent review into antisemitism in schools and colleges as updated on 21 December. The government's response, dated October 2026, accepted all 27 of Sir David Bell's recommendations and says Keeping children safe in education will be strengthened in 2027, subject to consultation, to mention antisemitism explicitly.", "source": "DfE, GOV.UK, 21 Dec", "url": "https://www.gov.uk/government/publications/independent-review-into-antisemitism-in-schools-and-colleges", "action": "Ask your designated safeguarding lead to look at the page for anything added."}
+        {"lede": "Independent special schools: a parting message to DfE.", "body": "Published on 22 December, Schools Week's report carries Claire Dorer's parting advice to DfE as she retires this month after 21 years leading NASS: government, she says, needs a more detailed understanding of what private special schools are delivering, amid a lack of data. Schools Week adds that the government's SEND reforms seek to constrain independent special school fees through tighter regulation and more financial transparency.", "source": "Schools Week, 22 Dec", "url": "https://schoolsweek.co.uk/ministers-must-understand-private-special-schools-better/", "action": "Pass this to colleagues who work with independent specialist placements."}
       ]
     }
   ],
-  "box": {"type": "datapoint", "big": "42.6%", "text": "of the 725 non-selective secondaries inspected under Ofsted's report card framework received a grade of 'needs attention' or lower, against one of 31 grammar schools (3.2%). Reports published up to the start of November.", "attribution": "Tes analysis using SchoolDash data, 21 December 2026"}
+  "box": {"type": "jargon", "label": "Jargon-buster - independent special school", "intro": "The type of school in today's item.", "text": "An independent school specially organised to provide for pupils with special educational needs; it is not maintained by a local authority. Under section 41 of the Children and Families Act 2014, the Secretary of State can approve one, with its proprietor's consent, so that a parent or young person can ask for it to be named in an education, health and care plan."}
 }
