@@ -1,25 +1,39 @@
 {
   "edition": "",
-  "date": "Wednesday 23 December 2026",
+  "date": "Thursday 24 December 2026",
   "topline": [
-    {"text": "Schools Week reported on 22 December that Claire Dorer, outgoing chief executive of the National Association of Special Schools, says government needs to \"understand in more detail\" what private special schools deliver.", "action": ""},
-    {"text": "Schools receiving the inclusive mainstream fund have until 31 December to publish their 2026 to 2027 inclusion strategy statement.", "action": "Check that your school's statement is live on its website."},
-    {"text": "Sheffield's community and voluntary controlled schools are on holiday until the spring term starts on 4 January 2027.", "action": ""}
+    {"text": "A Tes headline dated 23 December says DfE has awarded a tech firm up to £30m to develop and safety-test AI tools; the contract award notice names Faculty Science Ltd.", "action": ""},
+    {"text": "ASCL's general secretary used a Schools Week opinion piece dated 23 December to ask the government for \"a realistic delivery plan\" for its reforms in 2027.", "action": ""},
+    {"text": "Schools receiving the inclusive mainstream fund have until 31 December to publish their 2026 to 2027 inclusion strategy statement.", "action": "Check that your school's statement is live on its website."}
   ],
   "diary": [
     {"date": "30 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms come back online, having gone offline on 22 December."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
     {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
-    {"date": "8 Jan 2027", "color": "indigo", "text": "Deadline to complete DfE's questionnaire checking eligibility for portable air-conditioning units for summer 2027 exams."}
+    {"date": "4 Feb 2027", "color": "indigo", "text": "DfE's consultation on introducing an EdTech and AI product safety certification scheme closes at 11:59pm."}
   ],
   "sections": [
     {
-      "heading": "SEND & inclusion",
-      "color": "magenta",
+      "heading": "Technology & AI",
+      "color": "indigo",
       "items": [
-        {"lede": "Independent special schools: a parting message to DfE.", "body": "Published on 22 December, Schools Week's report carries Claire Dorer's parting advice to DfE as she retires this month after 21 years leading NASS: government, she says, needs a more detailed understanding of what private special schools are delivering, amid a lack of data. Schools Week adds that the government's SEND reforms seek to constrain independent special school fees through tighter regulation and more financial transparency.", "source": "Schools Week, 22 Dec", "url": "https://schoolsweek.co.uk/ministers-must-understand-private-special-schools-better/", "action": "Pass this to colleagues who work with independent specialist placements."}
+        {"lede": "DfE's AI delivery contract: £30m including VAT.", "body": "A Tes headline dated 23 December says DfE has awarded a tech firm up to £30m to develop and safety-test AI tools. The contract award notice, published on Find a Tender on 17 December, names Faculty Science Ltd as supplier for DfE's \"Education Data, AI and Interoperability Delivery Partner\" contract, valued at £30,000,000 including VAT. Daily AI Brief, citing Tes, says the contract runs for an initial three years, with two optional extensions of up to 12 months each.", "source": "DfE award notice, 17 Dec; Tes, 23 Dec (link: Daily AI Brief)", "url": "https://dailyaibrief.com/news/faculty-ai-department-for-education-30-million-contract-0rlSAlb3", "action": "If your school or trust is choosing AI tools, the consultation in the diary (closing 4 February) is the place to give a view on product safety."}
+      ]
+    },
+    {
+      "heading": "Policy & reform",
+      "color": "purple",
+      "items": [
+        {"lede": "ASCL asks for a delivery plan in 2027.", "body": "In a Schools Week opinion piece dated 23 December, ASCL general secretary Pepe Di'Iasio asks the government to spend time in 2027 working with the sector on \"a realistic delivery plan\", one that identifies the workforce and funding implications of its reforms and where those resources will come from. The piece says repeated policy announcements have left leaders exhausted.", "source": "Schools Week, 23 Dec", "url": "https://schoolsweek.co.uk/a-new-years-resolution-for-andy-burnham-work-with-schools-to-deliver-reform/"}
+      ]
+    },
+    {
+      "heading": "Safeguarding",
+      "color": "coral",
+      "items": [
+        {"lede": "Early years device guidance: exemption template listed.", "body": "DfE's GOV.UK list of latest publications shows, dated 23 December, an \"Early years digital device medical exemption template\" alongside its guidance \"Early years safeguarding: digital device, AI and data protection\". The guidance, first published on 3 December, is non-statutory and is for early years providers in England.", "source": "DfE, GOV.UK, 23 Dec", "url": "https://www.gov.uk/government/publications/early-years-safeguarding-digital-device-ai-and-data-protection", "action": "If your school or trust runs nursery or other early years provision, pass this to its designated safeguarding lead."}
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - independent special school", "intro": "The type of school in today's item.", "text": "An independent school specially organised to provide for pupils with special educational needs; it is not maintained by a local authority. Under section 41 of the Children and Families Act 2014, the Secretary of State can approve one, with its proprietor's consent, so that a parent or young person can ask for it to be named in an education, health and care plan."}
+  "box": {"type": "datapoint", "big": "£30m", "text": "The value, including VAT, of DfE's \"Education Data, AI and Interoperability Delivery Partner\" contract, awarded to Faculty Science Ltd.", "attribution": "Find a Tender contract award notice, published 17 December 2026"}
 }
