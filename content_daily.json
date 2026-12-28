@@ -1,39 +1,32 @@
 {
   "edition": "",
-  "date": "Thursday 24 December 2026",
+  "date": "Monday 28 December 2026",
   "topline": [
-    {"text": "A Tes headline dated 23 December says DfE has awarded a tech firm up to £30m to develop and safety-test AI tools; the contract award notice names Faculty Science Ltd.", "action": ""},
-    {"text": "ASCL's general secretary used a Schools Week opinion piece dated 23 December to ask the government for \"a realistic delivery plan\" for its reforms in 2027.", "action": ""},
-    {"text": "Schools receiving the inclusive mainstream fund have until 31 December to publish their 2026 to 2027 inclusion strategy statement.", "action": "Check that your school's statement is live on its website."}
+    {"text": "A report dated 26 December says Minister for Early Education Paul Waugh has told unions and MPs that Catholic schools in Lancashire must be given a \"genuine\" choice over becoming academies.", "action": ""},
+    {"text": "A Mail on Sunday story listed online on 26 December quotes former Harrow head Barnaby Lenon calling modern languages \"doomed\" under the curriculum reforms; DfE's reply is that keeping the status quo is not the answer.", "action": ""},
+    {"text": "Schools receiving the inclusive mainstream fund must publish their 2026 to 2027 inclusion strategy statement by 31 December.", "action": "Check that your school's statement is live on its website."}
   ],
   "diary": [
-    {"date": "30 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms come back online, having gone offline on 22 December."},
+    {"date": "30 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms come back online."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
     {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
-    {"date": "4 Feb 2027", "color": "indigo", "text": "DfE's consultation on introducing an EdTech and AI product safety certification scheme closes at 11:59pm."}
+    {"date": "7 Feb 2027", "color": "indigo", "text": "DfE's national curriculum consultation closes at 11:59pm."}
   ],
   "sections": [
     {
-      "heading": "Technology & AI",
-      "color": "indigo",
-      "items": [
-        {"lede": "DfE's AI delivery contract: £30m including VAT.", "body": "A Tes headline dated 23 December says DfE has awarded a tech firm up to £30m to develop and safety-test AI tools. The contract award notice, published on Find a Tender on 17 December, names Faculty Science Ltd as supplier for DfE's \"Education Data, AI and Interoperability Delivery Partner\" contract, valued at £30,000,000 including VAT. Daily AI Brief, citing Tes, says the contract runs for an initial three years, with two optional extensions of up to 12 months each.", "source": "DfE award notice, 17 Dec; Tes, 23 Dec (link: Daily AI Brief)", "url": "https://dailyaibrief.com/news/faculty-ai-department-for-education-30-million-contract-0rlSAlb3", "action": "If your school or trust is choosing AI tools, the consultation in the diary (closing 4 February) is the place to give a view on product safety."}
-      ]
-    },
-    {
-      "heading": "Policy & reform",
+      "heading": "Academies & trusts",
       "color": "purple",
       "items": [
-        {"lede": "ASCL asks for a delivery plan in 2027.", "body": "In a Schools Week opinion piece dated 23 December, ASCL general secretary Pepe Di'Iasio asks the government to spend time in 2027 working with the sector on \"a realistic delivery plan\", one that identifies the workforce and funding implications of its reforms and where those resources will come from. The piece says repeated policy announcements have left leaders exhausted.", "source": "Schools Week, 23 Dec", "url": "https://schoolsweek.co.uk/a-new-years-resolution-for-andy-burnham-work-with-schools-to-deliver-reform/"}
+        {"lede": "Lancashire academy dispute: minister writes to unions and MPs.", "body": "A Local Democracy Reporting Service report dated 26 December says the letter follows strikes at four schools in Preston and Fleetwood over the Diocese of Lancaster's plans to convert 27 schools. Mr Waugh wrote that it is not government policy to compel schools to join trusts, other than in \"very limited intervention circumstances\", and that consultation must be meaningful. The report says the Bishop of Lancaster has argued that a Church-run trust is the best way of safeguarding Catholic education.", "source": "Local Democracy Reporting Service via Yahoo News, 26 Dec", "url": "https://www.yahoo.com/news/politics/articles/minister-urges-genuine-choice-over-073614475.html", "action": "If your trust is talking to a school about joining, check how governors and the school community will be consulted."}
       ]
     },
     {
-      "heading": "Safeguarding",
-      "color": "coral",
+      "heading": "Curriculum",
+      "color": "indigo",
       "items": [
-        {"lede": "Early years device guidance: exemption template listed.", "body": "DfE's GOV.UK list of latest publications shows, dated 23 December, an \"Early years digital device medical exemption template\" alongside its guidance \"Early years safeguarding: digital device, AI and data protection\". The guidance, first published on 3 December, is non-statutory and is for early years providers in England.", "source": "DfE, GOV.UK, 23 Dec", "url": "https://www.gov.uk/government/publications/early-years-safeguarding-digital-device-ai-and-data-protection", "action": "If your school or trust runs nursery or other early years provision, pass this to its designated safeguarding lead."}
+        {"lede": "Languages after the reforms: a critic and DfE's reply.", "body": "The story, listed under the Daily Mail on 26 December, says the reforms would let pupils take arts or vocational subjects instead of a language or a humanity, and quotes Mr Lenon as saying languages could be dropped from many comprehensives. A DfE spokesman is quoted as saying language uptake has stagnated despite the EBacc.", "source": "Mail on Sunday, via Kiosk News listing of the Daily Mail, 26 Dec", "url": "https://kiosknews.app/article/153e47b67270fe16", "action": "Languages and curriculum leads can respond to DfE's curriculum consultation, which is in the diary."}
       ]
     }
   ],
-  "box": {"type": "datapoint", "big": "£30m", "text": "The value, including VAT, of DfE's \"Education Data, AI and Interoperability Delivery Partner\" contract, awarded to Faculty Science Ltd.", "attribution": "Find a Tender contract award notice, published 17 December 2026"}
+  "box": {"type": "jargon", "label": "Jargon-buster - EBacc", "intro": "The English Baccalaureate, named in DfE's reply on languages.", "text": "It is not a test or a qualification. It is a set of GCSE subjects: English, maths, science, a language, and history or geography. DfE's secondary accountability guidance says the EBacc performance measures have been removed; qualifications in the former EBacc subjects still count towards Attainment 8 and Progress 8."}
 }

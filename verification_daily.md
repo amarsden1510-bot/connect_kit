@@ -1,67 +1,68 @@
-# Verification - Connect Daily, Thursday 24 December 2026
+# Verification - Connect Daily, Monday 28 December 2026
 
-Window: 06:00 Wednesday 23 December 2026 to 06:03 Thursday 24 December 2026 (Wednesday 23, early Thursday 24). Date and weekday from node: "Thu, 24 Dec 2026 06:03:19 GMT". Sheffield schools are on holiday (autumn term ended 18 December; spring term starts 4 January 2027).
+Window: 06:00 Friday 25 December 2026 to 06:03 Monday 28 December 2026 (Friday 25, Christmas Day; Saturday 26, Boxing Day; Sunday 27; early Monday 28, a bank holiday). Date and weekday from node: "Mon, 28 Dec 2026 06:03:28 GMT". Sheffield schools are on holiday (spring term starts 4 January 2027).
 
-Last saved edition: Wednesday 23 December 2026. watchlist.md as checked on Friday 18 December 2026 was read and used.
+Last saved edition: Thursday 24 December 2026 (Friday's edition is not saved). watchlist.md as checked on Friday 25 December 2026 was read and used.
 
-Final word count (step 4A(j)): 471 (limit 600).
+Final word count (step 4A(j)): 433 (Monday limit 700). The edition is short because the window was a holiday weekend; it has two items, so it does not describe the period as quiet.
 
-Web fetch was not on the allow list, so every check below was made with web search. thestar.co.uk could not be searched by domain (refused by the search tool); open searches were used instead.
+Web fetch was not on the allow list, so every check below was made with web search. thestar.co.uk, dailymail.co.uk, theguardian.com, independent.co.uk, telegraph.co.uk and standard.co.uk could not be searched by domain (refused by the search tool); open searches were used instead.
 
 ## Step 1(c) searches and in-window results
 
-- gov.uk "Department for Education press release 23 December 2026": no press release (latest listed is 17 December). 3 DfE items listed for 23 December: transparency data "Open academies, free schools, studio schools and UTCs"; guidance "Early years safeguarding: digital device, AI and data protection"; guidance "Early years digital device medical exemption template". 1 used (the early years pair, as one item).
-- gov.uk "Department for Education press release 24 December 2026": 0.
-- schoolsweek.co.uk "schools news 23 December 2026" and "schools news 24 December 2026": 0 from the dated queries; a follow-up query on the same site returned 1 dated 23 December (opinion piece by ASCL's general secretary). Used.
-- tes.com "education news 23 December 2026" and "education news 24 December 2026": 0 from the dated queries; follow-up queries returned 2 headlines dated 23 December (news: "DfE awards tech firm up to £30m to develop and safety-test AI tools"; analysis: "How 'hot meals and homework' transformed a school community"). 1 used.
+- gov.uk "Department for Education press release 25 December 2026", "...26 December 2026", "...27 December 2026", "...28 December 2026": 0 in window for each. Latest DfE items listed: statutory guidance "Information sharing to safeguard children and young people", 24 December; latest press release 17 December.
+- schoolsweek.co.uk "schools news 25 / 26 / 27 / 28 December 2026": 0 in window for each (latest dated articles 23 December).
+- tes.com "education news 25 / 26 / 27 / 28 December 2026": 0 in window for each (latest dated headlines 23 December).
 - gov.uk "guidance updated December 2026 schools": 0 in window.
-- gov.uk "Ofsted December 2026" and "Ofsted published 23 December 2026": no GOV.UK page dated in the window. Ofsted's "explore an area" pages cite datasets "published 23 December 2026" (state-funded school inspections; independent school inspections; registered childcare providers and inspections), but no GOV.UK release page with that date was returned. Not used.
-- gov.uk "Ofqual December 2026" and "Ofqual news 23 December 2026": 0 in window (latest 21 December).
-- gov.uk "DfE Update 23 December 2026": no edition for 23 December returned; latest is 16 December (used for two diary lines).
-- explore-education-statistics "published December 2026": 0 in window (latest 17 December).
-- explore-education-statistics "pupil attendance in schools December 2026": 0 in window. Latest listed update 17 December 2026; not used.
-- gov.uk "statistics announcements Department for Education 24 December 2026": nothing scheduled for 24 December.
-- thestar.co.uk "Sheffield school December 2026": refused (domain not accessible). Two open searches for Sheffield school and council news: 0 in window.
-- sheffield.gov.uk "schools December 2026" and "news December 2026": 0 in window (latest council news 18 December).
-- Beat searches (schoolsweek.co.uk: national policy and legislation; SEND and AP; Ofsted and accountability. tes.com: behaviour, exclusions and attendance; safeguarding and wellbeing; funding), plus open searches for BBC News, the Guardian, the education unions, EEF/NFER/EPI/FFT Datalab, the Commons Library, IFS/IPPR/The Difference/Youth Endowment Fund, the South Yorkshire Mayoral Combined Authority and teachers' pensions: 0 further in-window items.
+- gov.uk "Ofsted December 2026": 0 in window (latest listed 23 December).
+- gov.uk "Ofqual December 2026": 0 in window (latest listed 21 December).
+- gov.uk "DfE Update 23 December 2026": no edition for 23 December returned; latest is 16 December.
+- explore-education-statistics "published December 2026": 0 in window (latest update 21 December).
+- explore-education-statistics "pupil attendance in schools December 2026" and a follow-up for week 49: 0 in window. The Week 49 2026 release is marked as the latest and dated 17 December 2026; its figures were not returned. Not used (before the window).
+- thestar.co.uk "Sheffield school December 2026": refused (domain not accessible). Two open searches for Sheffield school, council, SEND and trust news: 0 in window.
+- sheffield.gov.uk "schools December 2026": 0 in window.
+- Beat searches (schoolsweek.co.uk: national policy and legislation; SEND, inclusion and AP; Ofsted and accountability; funding. tes.com: behaviour, exclusions, suspensions and attendance; safeguarding and wellbeing): 0 in window.
+- Open searches (national press for 26 to 28 December; BBC News; the Guardian; the education unions; EPI, NFER, EEF, FFT Datalab and IFS; teachers' pensions; the SEND bill and consultation response): 2 in-window stories (both used) and 1 in-window story not used (DfE office attendance).
 
-Candidates found: 14. Used: 3 items, plus 4 diary lines and the box.
+Candidates found: 17. Used: 2 items, plus 4 diary lines and the box.
 
 ## Claims
 
-- Tes headline "DfE awards tech firm up to £30m to develop and safety-test AI tools", dated 23 December 2026 - shown on Tes pages (https://www.tes.com/magazine/news and others) in four searches; the article page itself was not returned - confirmed as a headline and date. First draft said "Tes reported"; corrected to "A Tes headline dated 23 December says", because the article page was not found.
-- DfE contract award notice (UK6) "Education Data, AI and Interoperability Delivery Partner": supplier Faculty Science Ltd, contract value including VAT £30,000,000, a DfE call-off contract for a delivery partner for its Education Data, AI and Interoperability Programme - Find a Tender listing (returned only as a search-results page, https://www.find-tender.service.gov.uk/Search/Results?page=4, so not used as the item link) - confirmed in four searches. The tender listing (https://www.stotles.com/tenders/2026/W37/dfe-education-data-ai-and-interoperability-delivery-partner) shows an estimated £25m excluding VAT over five years, which is consistent.
-- Notice published 17 December 2026 (4:31pm) - Find a Tender listing - confirmed in two searches. Before the window; the item gives both dates and leads with the 23 December coverage.
-- Contract runs for an initial three years with two optional extensions of up to 12 months each - Daily AI Brief, citing Tes and the tender, https://dailyaibrief.com/news/faculty-ai-department-for-education-30-million-contract-0rlSAlb3 - confirmed in three searches; attributed to Daily AI Brief in the text. First draft gave the Daily AI Brief article's date in the text; corrected (date removed), because only one search showed it (23 Dec 2026). This page is the item link because it is the only stable page returned that carries the item's facts.
-- Schools Week opinion piece "Dear Andy Burnham, please work with schools to deliver reform" - https://schoolsweek.co.uk/a-new-years-resolution-for-andy-burnham-work-with-schools-to-deliver-reform/ - dated 23 December 2026 in one search (the only Schools Week article it found with that date); two other searches showed a page age of "0 days ago" with no date line, which is consistent with 23 December - confirmed, inside the window either way.
-- Author is Pepe Di'Iasio, general secretary of ASCL - Schools Week page above (three searches) and ASCL's own site (https://www.ascl.org.uk/News/Our-news-and-press-releases) - confirmed.
-- He asks the government to spend time in 2027 working with the sector on "a realistic delivery plan" identifying the workforce and funding implications and where the resources will come from - Schools Week page above - confirmed (three searches return the same words).
-- "Repeated policy announcements have left leaders exhausted" - the piece's standfirst, Schools Week page above - confirmed (three searches); attributed to the piece.
-- DfE's GOV.UK list of latest publications shows, dated 23 December 2026, "Early years digital device medical exemption template" and "Early years safeguarding: digital device, AI and data protection" - https://www.gov.uk/government/organisations/department-for-education - confirmed (four searches). The template's own page was not returned, so the item links to the guidance page, https://www.gov.uk/government/publications/early-years-safeguarding-digital-device-ai-and-data-protection, and gives no detail of the template.
-- That guidance was first published on 3 December 2026, is non-statutory and is for early years providers in England - GOV.UK guidance page and the "Using technology in education" collection (3 December); LexisNexis news of 3 and 4 December - confirmed (three searches).
-- Top line and diary, 31 December: schools (including 16 to 19 academies) must publish an inclusion strategy statement for 2026 to 2027 by 31 December 2026, a condition of the inclusive mainstream fund grant - https://www.gov.uk/government/publications/dfe-update-16-december-2026/dfe-update-academies-16-december-2026 - 16 December 2026 - confirmed (three searches). The condition ("schools receiving the inclusive mainstream fund") is stated in both places.
-- Diary, 30 December: MYESF, Document exchange and Digital Forms offline from 22 December, back on 30 December - same DfE Update page - confirmed (two searches).
-- Diary, 4 January 2027: spring term starts for Sheffield community and voluntary controlled schools - https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates - confirmed (one search: pupils return on 4 January 2027).
-- Diary, 4 February 2027: DfE consultation "Introducing an EdTech and AI product safety certification scheme" closes at 11:59pm on 4 February 2027 (launched 10 November 2026) - https://www.gov.uk/government/consultations/introducing-an-edtech-and-ai-product-safety-certification-scheme - confirmed (two searches).
-- Box: £30m, value including VAT, contract awarded to Faculty Science Ltd, notice published 17 December 2026 - as above - confirmed.
+- Minister's letter on the Diocese of Lancaster's academy plans: Catholic schools in Lancashire must be given a "genuine" choice - Local Democracy Reporting Service report syndicated at https://www.yahoo.com/news/politics/articles/minister-urges-genuine-choice-over-073614475.html (the item link), also https://lancashire.thelead.uk/p/government-intervenes-in-catholic - confirmed in six searches.
+- Date 26 December 2026 - the Yahoo copy showed no date line in results; two NewsCord pages (https://newscord.org/watchdog/article/e74928cb-14ad-42f8-b31a-5bca0a714741) list the same report under BBC News with the date 26 December 2026; other results showed a page age of about one day - confirmed as 26 December, inside the window. The BBC page itself was not returned, so the item is attributed to the Local Democracy Reporting Service via Yahoo News, not to the BBC.
+- Paul Waugh is Parliamentary Under-Secretary of State (Minister for Early Education), appointed 22 July 2026 - https://www.gov.uk/government/ministers/parliamentary-under-secretary-of-state--256 - confirmed. First draft said "early education minister"; corrected to the post's title.
+- Letter went to unions and several Lancashire MPs - Yahoo and The Lead pages - confirmed.
+- Strikes at four schools in Preston and Fleetwood; plans to convert 27 schools - Yahoo and The Lead pages - confirmed (four searches).
+- "It is not the government's policy to compel schools to join trusts, other than in the very limited intervention circumstances..." - quoted from the letter in both reports - confirmed (four searches). Edition quotes only "very limited intervention circumstances".
+- Consultation must be meaningful - both reports - confirmed.
+- Bishop of Lancaster has argued a Church-run trust is the best way of safeguarding Catholic education - Yahoo page - confirmed (three searches); attributed to the report.
+- Status today: no later development found (open search for the latest position). The Lead says the diocese was unavailable for comment on the letter; an earlier diocesan statement about being willing to continue talks could not be tied to this letter - cut from the draft.
+- Barnaby Lenon, former head of Harrow, calls modern languages "doomed" under the curriculum reforms, in remarks to the Mail on Sunday - https://kiosknews.app/article/153e47b67270fe16 (Kiosk News listing of the Daily Mail article; the item link) and https://www.express-gazette.com/world/french-lessons-could-become-the-preserve-of-selective-schools-former-harrow-head-warns-329494 - confirmed (five searches). dailymail.co.uk could not be searched.
+- Date 26 December 2026 - three searches gave 26 December for the Daily Mail republication and reprints; one search read an Express Gazette copy as 27 December; the Daily Sceptic round-up dated 28 December (https://dailysceptic.org/2026/12/28/news-round-up-2109/) carries it. Used 26 December, worded as "listed online on 26 December"; inside the window on either date. NOTE: if a later run finds the Mail's own page, check this date.
+- The story says the reforms would let pupils take arts or vocational subjects instead of a language or a humanity; Lenon says languages could be dropped from many comprehensives - Kiosk News and Express Gazette pages - confirmed; attributed to the story.
+- DfE spokesman: language uptake has stagnated despite the EBacc, so sticking with the status quo is not the answer - same pages - confirmed (four searches). Given as reported speech, without quotation marks.
+- Lenon's present post (dean of education, University of Buckingham) - in the reports only - cut from the draft, as not checked on a primary page.
+- Top line and diary, 31 December: schools receiving the inclusive mainstream fund must publish a 2026 to 2027 inclusion strategy statement by 31 December 2026 - https://www.gov.uk/government/publications/inclusive-mainstream-fund-2026-to-2027/inclusive-mainstream-fund-for-schools-conditions-of-grant-2026-to-2027 and DfE Update academies, 16 December 2026 - confirmed. The condition is stated in both places.
+- Diary, 30 December: MYESF, Document exchange and Digital Forms back online on 30 December - https://www.gov.uk/government/publications/dfe-update-16-december-2026/dfe-update-academies-16-december-2026 - confirmed (three searches).
+- Diary, 4 January 2027: spring term starts for Sheffield community and voluntary controlled schools - https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates - confirmed.
+- Diary, 7 February 2027: "Education for all: a national curriculum with ambition for every child" closes at 11:59pm on 7 February 2027 - https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child - confirmed.
+- Box: the EBacc is not a test or qualification; English, maths, science, a language, and history or geography - GOV.UK EBacc documents (https://www.gov.uk/government/publications/english-baccalaureate-eligible-qualifications) - confirmed. EBacc performance measures removed; former EBacc subjects still count towards Attainment 8 and Progress 8 - https://www.gov.uk/government/publications/progress-8-school-performance-measure/secondary-accountability-measures-2025-guidance-for-maintained-secondary-schools-academies-and-free-schools - confirmed. The year the removal took effect differed between two GOV.UK pages, so the box gives no date - cut.
 - Top line and box re-read against the items and diary - consistent.
 
 ## Cut or not used
 
-- Diary line "8 Jan 2027: questionnaire on portable air-conditioning units for summer 2027 exams" (in yesterday's edition) - today's two searches confirmed the 8 January deadline only in the further education edition of DfE Update, 9 December 2026; the academies edition's text was not returned. Cut.
-- Ofsted datasets cited as "published 23 December 2026" on Ofsted's "explore an area" pages - no GOV.UK release page with that date was returned (the management information page showed older updates). Cut. FOR THE WEEKLY RUN: check whether Ofsted's monthly management information was updated on 23 December.
-- "Accenture-owned" Faculty and other background in the Daily AI Brief report - one secondary source only - not used.
-- DfE, GOV.UK, 23 December: "Open academies, free schools, studio schools and UTCs" - routine monthly transparency data - not used.
-- Tes analysis "How 'hot meals and homework' transformed a school community" (23 December) - feature, no article text returned - not used.
-- Northern Ireland Department of Education, "TPL Fund - FAQs" (23 December) - Northern Ireland only - not used.
-- Independent review into antisemitism in schools and colleges - published 21 October 2026; GOV.UK listing updated 21 December - before the window - cut.
-- Schools Week, "DfE considered axing Oak, but kept it for new curriculum support" - 21 December - before the window - cut.
-- Tes, grammar schools and Ofsted grades - 21 December - before the window - cut.
-- EEF evaluation of universal primary free school meals in London (Schools Week, "Free school meals for all primary pupils 'could boost attendance'") - EEF release dated 11 December - before the window - cut.
-- Schools Week, "Teach First signals redundancies amid trainee number cut" - 9 December - before the window - cut.
-- DSG allocations for 2027 to 2028 (schools, high needs and central school services blocks) - published 16 December 2026 per DfE Update; early years block to follow in January 2027 - before the window - cut. FOR THE WEEKLY RUN: the watch-list line saying the publication was not found can be updated.
-- DfE press release "New CCTV pilot and guidance to keep children safe in nurseries" - 2 December - before the window - used only to date the early years guidance.
+- Daily Sceptic, "Department for Education Bottom of Class for Office Attendance" (26 December) - civil service office attendance; not about schools - not used.
+- Diary line "8 Jan 2027: portable air-conditioning questionnaire" - not confirmed in the academies edition of DfE Update in this run - not used.
+- DfE, GOV.UK, 24 December: "Information sharing to safeguard children and young people" (online version of the family guide) - before the window - cut.
+- The Independent (via Yahoo), "Every private school that shut in England in 2026" - 24 December - before the window - cut.
+- Schools Week, "The festive school lunches trying to rebuild community" - 23 December - before the window - cut.
+- Tes, "More schools carrying out security lockdown drills" - 3 December - before the window - cut.
+- Tes, "Big rise in AI plagiarism in exam coursework" - 10 December - before the window - cut.
+- Schools Week, "Teachers' pensions chaos" (10 December) and TCS helpline reports (15 December) - before the window; nothing new on teachers' pensions found in the window - cut.
+- Schools Week headlines returned without dates and found to be old (Daventry UTC closure; NAHT and the phonics check; DfE legal action over isolation booths; private special school fees) - cut.
+- "Children missing education: autumn term 2026/27" - GOV.UK announcement gives only "December 2026 (provisional)"; no publication found - not used and not described as due.
+- DfE pupil attendance, Week 49 2026 - published 17 December 2026; figures not returned - before the window - not used. FOR THE WEEKLY RUN: the watch-list can record 17 December as its date.
 
-Watch-list re-checks: inclusion strategy deadline (unchanged, 31 December); teachers' pensions (nothing new in the window); no SEND bill or consultation response found; no DfE Update edition for 23 December found; NEU ballot and Talbot Specialist School were not relied on and not re-checked.
+Watch-list re-checks: inclusion strategy deadline (unchanged, 31 December); curriculum consultation (unchanged, 7 February 2027); no SEND bill or consultation response found; no DfE Update after 16 December found; teachers' pensions (nothing new in the window); Education Secretary Lucy Powell (unchanged). NEU ballot and Talbot Specialist School were not relied on and not re-checked.
 
-Totals: 15 claims confirmed, 2 corrected, 2 cut after drafting (plus 11 candidates cut or not used).
+Totals: 19 claims confirmed, 1 corrected, 3 cut after drafting (plus 15 candidates cut or not used).
