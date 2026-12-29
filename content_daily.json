@@ -1,10 +1,10 @@
 {
   "edition": "",
-  "date": "Monday 28 December 2026",
+  "date": "Tuesday 29 December 2026",
   "topline": [
-    {"text": "A report dated 26 December says Minister for Early Education Paul Waugh has told unions and MPs that Catholic schools in Lancashire must be given a \"genuine\" choice over becoming academies.", "action": ""},
-    {"text": "A Mail on Sunday story listed online on 26 December quotes former Harrow head Barnaby Lenon calling modern languages \"doomed\" under the curriculum reforms; DfE's reply is that keeping the status quo is not the answer.", "action": ""},
-    {"text": "Schools receiving the inclusive mainstream fund must publish their 2026 to 2027 inclusion strategy statement by 31 December.", "action": "Check that your school's statement is live on its website."}
+    {"text": "A quiet day: the searches behind this edition, covering yesterday's bank holiday and early today, returned nothing new from DfE, Ofsted, Ofqual, Schools Week, Tes or Sheffield sources, so there are no news items below.", "action": ""},
+    {"text": "Schools receiving the inclusive mainstream fund must publish their 2026 to 2027 inclusion strategy statement on their websites by 31 December, two days from now.", "action": "Check that your school's statement is on its website before the deadline."},
+    {"text": "DfE's funding service (MYESF), Document exchange and Digital Forms are due back online tomorrow, 30 December, according to DfE Update of 16 December.", "action": ""}
   ],
   "diary": [
     {"date": "30 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms come back online."},
@@ -12,21 +12,6 @@
     {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
     {"date": "7 Feb 2027", "color": "indigo", "text": "DfE's national curriculum consultation closes at 11:59pm."}
   ],
-  "sections": [
-    {
-      "heading": "Academies & trusts",
-      "color": "purple",
-      "items": [
-        {"lede": "Lancashire academy dispute: minister writes to unions and MPs.", "body": "A Local Democracy Reporting Service report dated 26 December says the letter follows strikes at four schools in Preston and Fleetwood over the Diocese of Lancaster's plans to convert 27 schools. Mr Waugh wrote that it is not government policy to compel schools to join trusts, other than in \"very limited intervention circumstances\", and that consultation must be meaningful. The report says the Bishop of Lancaster has argued that a Church-run trust is the best way of safeguarding Catholic education.", "source": "Local Democracy Reporting Service via Yahoo News, 26 Dec", "url": "https://www.yahoo.com/news/politics/articles/minister-urges-genuine-choice-over-073614475.html", "action": "If your trust is talking to a school about joining, check how governors and the school community will be consulted."}
-      ]
-    },
-    {
-      "heading": "Curriculum",
-      "color": "indigo",
-      "items": [
-        {"lede": "Languages after the reforms: a critic and DfE's reply.", "body": "The story, listed under the Daily Mail on 26 December, says the reforms would let pupils take arts or vocational subjects instead of a language or a humanity, and quotes Mr Lenon as saying languages could be dropped from many comprehensives. A DfE spokesman is quoted as saying language uptake has stagnated despite the EBacc.", "source": "Mail on Sunday, via Kiosk News listing of the Daily Mail, 26 Dec", "url": "https://kiosknews.app/article/153e47b67270fe16", "action": "Languages and curriculum leads can respond to DfE's curriculum consultation, which is in the diary."}
-      ]
-    }
-  ],
-  "box": {"type": "jargon", "label": "Jargon-buster - EBacc", "intro": "The English Baccalaureate, named in DfE's reply on languages.", "text": "It is not a test or a qualification. It is a set of GCSE subjects: English, maths, science, a language, and history or geography. DfE's secondary accountability guidance says the EBacc performance measures have been removed; qualifications in the former EBacc subjects still count towards Attainment 8 and Progress 8."}
+  "sections": [],
+  "box": {"type": "jargon", "label": "Jargon-buster - Inclusion strategy statement", "intro": "The document behind the 31 December deadline in the top line.", "text": "DfE's conditions of grant for the inclusive mainstream fund say the statement must include detail of the activities a school is investing in to alleviate barriers to learning and participation, and budgeted costs. Multi-academy trusts can pool the funding, but a separate statement must be published for each academy. Schools are required to publish an updated statement annually."}
 }
