@@ -1,17 +1,49 @@
 {
   "edition": "",
-  "date": "Tuesday 29 December 2026",
+  "date": "Wednesday 30 December 2026",
   "topline": [
-    {"text": "A quiet day: the searches behind this edition, covering yesterday's bank holiday and early today, returned nothing new from DfE, Ofsted, Ofqual, Schools Week, Tes or Sheffield sources, so there are no news items below.", "action": ""},
-    {"text": "Schools receiving the inclusive mainstream fund must publish their 2026 to 2027 inclusion strategy statement on their websites by 31 December, two days from now.", "action": "Check that your school's statement is on its website before the deadline."},
-    {"text": "DfE's funding service (MYESF), Document exchange and Digital Forms are due back online tomorrow, 30 December, according to DfE Update of 16 December.", "action": ""}
+    {"text": "The Minister for School Standards, Georgia Gould, has called the rollout of the Experts at Hand SEND scheme \"patchy\" and \"a huge postcode lottery\", BBC News reported yesterday, 29 December.", "action": ""},
+    {"text": "Schools receiving the inclusive mainstream fund must publish their 2026 to 2027 inclusion strategy statement on their websites by tomorrow, 31 December.", "action": "Check today that your school's statement is live on its website."},
+    {"text": "DfE's funding service (MYESF), Document exchange and Digital Forms are due back online today, 30 December, according to DfE Update of 16 December.", "action": ""}
   ],
   "diary": [
-    {"date": "30 Dec 2026", "color": "grey", "text": "DfE's funding service (MYESF), Document exchange and Digital Forms come back online."},
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
     {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
+    {"date": "8 Jan 2027", "color": "grey", "text": "Deadline for schools and FE providers to complete DfE's questionnaire checking eligibility for portable air-conditioning units for summer 2027 exams."},
     {"date": "7 Feb 2027", "color": "indigo", "text": "DfE's national curriculum consultation closes at 11:59pm."}
   ],
-  "sections": [],
-  "box": {"type": "jargon", "label": "Jargon-buster - Inclusion strategy statement", "intro": "The document behind the 31 December deadline in the top line.", "text": "DfE's conditions of grant for the inclusive mainstream fund say the statement must include detail of the activities a school is investing in to alleviate barriers to learning and participation, and budgeted costs. Multi-academy trusts can pool the funding, but a separate statement must be published for each academy. Schools are required to publish an updated statement annually."}
+  "sections": [
+    {
+      "heading": "SEND and inclusion",
+      "color": "teal",
+      "items": [
+        {
+          "lede": "Minister says Experts at Hand rollout is \"patchy\"",
+          "body": "BBC News reported on 29 December that Georgia Gould told BBC Radio 4's Woman's Hour there was \"a lot of work to do\" on the scheme, open to pupils in England's mainstream schools since September with £1.8bn committed over three years. The County Councils Network said the professionals needed are in \"chronic short supply\"; Gould said the government was \"absolutely determined\" every area should have the same access. The BBC says wider SEND plans are expected early in the new year.",
+          "source": "BBC News (via Yahoo News), 29 December 2026",
+          "url": "https://www.yahoo.com/news/us/articles/special-educational-needs-reform-rollout-031139033.html",
+          "action": "If specialist support has yet to reach your school, ask your local authority what its Experts at Hand offer covers this year."
+        },
+        {
+          "lede": "Ofsted and individual support plans",
+          "body": "Tes reported on 29 December, under the headline \"SEND expert workforce is 'patchy', admits schools minister\", that Gould also highlighted Ofsted's role in checking pupils' individual support plans under a reformed SEND system.",
+          "source": "Tes, 29 December 2026",
+          "url": "https://www.tes.com/magazine/news"
+        }
+      ]
+    },
+    {
+      "heading": "Funding",
+      "color": "amber",
+      "items": [
+        {
+          "lede": "Tes analysis looks ahead to 2027",
+          "body": "Tes published an analysis by Julia Harnden on 29 December, headed \"4 things schools need to know about education funding in 2027\". Its summary says that, despite some funding increases, 2027 will be another challenging year for schools.",
+          "source": "Tes, 29 December 2026",
+          "url": "https://www.tes.com/magazine"
+        }
+      ]
+    }
+  ],
+  "box": {"type": "jargon", "label": "Jargon-buster - Experts at Hand", "intro": "The scheme behind today's lead item.", "text": "DfE's guidance says Experts at Hand places professionals such as educational psychologists, specialist teachers and speech and language therapists in mainstream settings from September 2026. Children and young people will not need a diagnosis to access support. In year 1 (September 2026 to August 2027) support is focused on group and whole-class approaches. It does not replace existing statutory duties, including education, health and care plan processes. Local authorities and integrated care boards develop and deliver the local offer."}
 }
