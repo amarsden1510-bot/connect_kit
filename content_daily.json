@@ -1,49 +1,42 @@
 {
   "edition": "",
-  "date": "Wednesday 30 December 2026",
+  "date": "Thursday 31 December 2026",
   "topline": [
-    {"text": "The Minister for School Standards, Georgia Gould, has called the rollout of the Experts at Hand SEND scheme \"patchy\" and \"a huge postcode lottery\", BBC News reported yesterday, 29 December.", "action": ""},
-    {"text": "Schools receiving the inclusive mainstream fund must publish their 2026 to 2027 inclusion strategy statement on their websites by tomorrow, 31 December.", "action": "Check today that your school's statement is live on its website."},
-    {"text": "DfE's funding service (MYESF), Document exchange and Digital Forms are due back online today, 30 December, according to DfE Update of 16 December.", "action": ""}
+    {"text": "The New Year Honours List 2027, published at 10:30pm yesterday, 30 December, makes former DfE permanent secretary Susan Acland-Hood a dame and, by Schools Week's count, recognises 64 others with links to England's schools community.", "action": ""},
+    {"text": "Today, 31 December, is the deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement.", "action": "Check this morning that your school's statement is live on its website; in a trust, each academy needs its own."}
   ],
   "diary": [
     {"date": "31 Dec 2026", "color": "teal", "text": "Deadline for schools receiving the inclusive mainstream fund to publish their 2026 to 2027 inclusion strategy statement."},
     {"date": "4 Jan 2027", "color": "amber", "text": "Spring term starts for Sheffield community and voluntary controlled schools."},
     {"date": "8 Jan 2027", "color": "grey", "text": "Deadline for schools and FE providers to complete DfE's questionnaire checking eligibility for portable air-conditioning units for summer 2027 exams."},
-    {"date": "7 Feb 2027", "color": "indigo", "text": "DfE's national curriculum consultation closes at 11:59pm."}
+    {"date": "31 Jan 2027", "color": "indigo", "text": "Closing date for Sheffield sixth-form applications for 2027 entry."}
   ],
   "sections": [
     {
-      "heading": "SEND and inclusion",
-      "color": "teal",
+      "heading": "New Year Honours 2027",
+      "color": "purple",
       "items": [
         {
-          "lede": "Minister says Experts at Hand rollout is \"patchy\"",
-          "body": "BBC News reported on 29 December that Georgia Gould told BBC Radio 4's Woman's Hour there was \"a lot of work to do\" on the scheme, open to pupils in England's mainstream schools since September with £1.8bn committed over three years. The County Councils Network said the professionals needed are in \"chronic short supply\"; Gould said the government was \"absolutely determined\" every area should have the same access. The BBC says wider SEND plans are expected early in the new year.",
-          "source": "BBC News (via Yahoo News), 29 December 2026",
-          "url": "https://www.yahoo.com/news/us/articles/special-educational-needs-reform-rollout-031139033.html",
-          "action": "If specialist support has yet to reach your school, ask your local authority what its Experts at Hand offer covers this year."
+          "lede": "Damehood for former DfE permanent secretary",
+          "body": "The Cabinet Office published the New Year Honours List 2027 on GOV.UK at 10:30pm on 30 December. Susan Acland-Hood is appointed Dame Commander of the Order of the Bath, for public service.",
+          "source": "GOV.UK (Cabinet Office), 30 December 2026",
+          "url": "https://www.gov.uk/government/publications/new-year-honours-list-2027",
+          "action": "Look through the list for colleagues, governors and partners to congratulate when term starts."
         },
         {
-          "lede": "Ofsted and individual support plans",
-          "body": "Tes reported on 29 December, under the headline \"SEND expert workforce is 'patchy', admits schools minister\", that Gould also highlighted Ofsted's role in checking pupils' individual support plans under a reformed SEND system.",
-          "source": "Tes, 29 December 2026",
-          "url": "https://www.tes.com/magazine/news"
-        }
-      ]
-    },
-    {
-      "heading": "Funding",
-      "color": "amber",
-      "items": [
+          "lede": "64 others with links to England's schools",
+          "body": "Schools Week reported on 30 December that Acland-Hood left DfE in November after more than six years in post. Alongside her damehood it counts five CBEs, 18 OBEs, 32 MBEs and nine British Empire Medals for people working in and alongside the English school system. They include 13 academy trust chief executives and other senior leaders, 13 heads and senior leaders of schools and sixth-form colleges, and five teachers.",
+          "source": "Schools Week, 30 December 2026",
+          "url": "https://schoolsweek.co.uk/new-year-honours-ex-dfe-boss-susan-acland-hood-made-a-dame/"
+        },
         {
-          "lede": "Tes analysis looks ahead to 2027",
-          "body": "Tes published an analysis by Julia Harnden on 29 December, headed \"4 things schools need to know about education funding in 2027\". Its summary says that, despite some funding increases, 2027 will be another challenging year for schools.",
-          "source": "Tes, 29 December 2026",
-          "url": "https://www.tes.com/magazine"
+          "lede": "CBE for The Difference founder Kiran Gill",
+          "body": "In the same 30 December report, Schools Week says Kiran Gill, founder and chief executive of The Difference, and Tom Campbell, chief executive of the E-ACT academy trust, are both made CBE. It also names Natalie Perera, who set up the Education Policy Institute, among the recipients. Gill's entry in the GOV.UK list is for services to education.",
+          "source": "Schools Week, 30 December 2026",
+          "url": "https://schoolsweek.co.uk/new-year-honours-ex-dfe-boss-susan-acland-hood-made-a-dame/"
         }
       ]
     }
   ],
-  "box": {"type": "jargon", "label": "Jargon-buster - Experts at Hand", "intro": "The scheme behind today's lead item.", "text": "DfE's guidance says Experts at Hand places professionals such as educational psychologists, specialist teachers and speech and language therapists in mainstream settings from September 2026. Children and young people will not need a diagnosis to access support. In year 1 (September 2026 to August 2027) support is focused on group and whole-class approaches. It does not replace existing statutory duties, including education, health and care plan processes. Local authorities and integrated care boards develop and deliver the local offer."}
+  "box": {"type": "jargon", "label": "Jargon-buster - Inclusion strategy statement", "intro": "Due on school websites today.", "text": "DfE's conditions of grant for the inclusive mainstream fund require each school receiving the fund to publish an inclusion strategy statement for the academic year 2026 to 2027 by 31 December 2026. It must include detail of the activities invested in to alleviate barriers to learning and participation, and budgeted costs. Multi-academy trusts can pool the funding across academies, but a separate statement must be published for each academy."}
 }
