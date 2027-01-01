@@ -1,110 +1,97 @@
-# Connect Weekly - verification record - Issue 16, week ending Friday 25 December 2026
+# Connect Weekly - verification record - Issue 17, week ending Friday 1 January 2027
 
-Run time: Fri 25 Dec 2026 06:10 GMT (from node). `.claude/settings.json` has no WebFetch entry, so all research and checking was by web search. Weekdays checked with node: 17 Dec 2026 Thursday, 18 Dec Friday, 21 Dec Monday, 22 Dec Tuesday, 24 Dec Thursday, 25 Dec Friday.
+Run time: Fri 01 Jan 2027 06:10 GMT (from node). `.claude/settings.json` has no WebFetch entry, so all research and checking was by web search. Weekdays checked with node: 26 Dec 2026 Saturday, 29 Dec Tuesday, 30 Dec Wednesday, 31 Dec Thursday, 4 Jan 2027 Monday.
 
 ## Window
 
-06:00 Friday 18 December 2026 to 06:10 Friday 25 December 2026. Days in the window: 18, 19, 20, 21, 22, 23, 24 December; early 25 December. A school holiday week (Sheffield's autumn term ended on 18 December).
+06:00 Friday 25 December 2026 to 06:10 Friday 1 January 2027. Days in the window: 25, 26, 27, 28, 29, 30, 31 December; early 1 January. A school holiday week with three bank holidays (Sheffield's spring term starts on 4 January 2027).
 
-Final word count (step 4A(j) command): 1,296.
+Final word count (step 4A(j) command): 943. Below the 1,100 target on purpose: a quiet week, not padded.
 
-Last saved brief (content_weekly.json before this run): "Issue 15", week ending 18 December 2026. Its edition number was not copied; Issue 16 was worked out from the calendar (4 December = Issue 13, plus three Fridays). watchlist.md dated 18 December 2026 was read and took precedence over the prompt's list. Dailies read as leads: 21, 22, 23 and 24 December.
+Last saved brief (content_weekly.json before this run): "Issue 16", week ending 25 December 2026. Its edition number was not copied; Issue 17 was worked out from the calendar (4 December = Issue 13, plus four Fridays). watchlist.md dated 25 December 2026 was read and took precedence over the prompt's list. Dailies read as leads: 28, 29, 30 and 31 December.
 
 ## Step 1(c) searches and in-window results
 
 | Search (single site) | In-window results |
 |---|---|
-| gov.uk "Department for Education press release 18 December 2026" | 0 press releases; 2 listings dated 18 Dec (Oak National Academy policy paper; Ofsted workforce management information) |
-| gov.uk "Department for Education press release 20 December 2026" | 0 dated 19 or 20 Dec; listings for 21 to 24 Dec (antisemitism review page, spend control data, information sharing guidance) |
-| gov.uk "Department for Education press release 24 December 2026" | 0 press releases; 1 listing dated 24 Dec (Information sharing to safeguard children and young people); 23 Dec listings (open academies data, early years device guidance) |
-| gov.uk "Department for Education news 22 December 2026" | 3 (revised direction to North and West Northamptonshire; two teacher training funding manuals) plus a 21 Dec webinar listing |
-| gov.uk "DfE Update 23 December 2026" | 0 (latest edition returned: 16 Dec, before the window) |
-| gov.uk "Ofsted December 2026" | 2 minor (workforce management information 18 Dec; childcare providers statistics 23 Dec) |
-| gov.uk "Ofqual December 2026" | 1 (V Level subject-level consultations listed for 21 Dec) |
-| gov.uk "guidance updated December 2026 schools" | 0 new in window (DSG allocations and operational guides dated 16 Dec) |
-| explore-education-statistics "published December 2026" | 0 in window (latest returned: 17 Dec) |
-| explore-education-statistics "pupil attendance in schools December 2026" | 0 (latest dated release found: week 47, 3 Dec; a "Week 49 2026" release is linked as latest but no date or figures were returned) |
-| schoolsweek.co.uk "schools news 18 December 2026" | 2 (CMA construction cartel; PISA volume 2) |
-| schoolsweek.co.uk "schools news 20 December 2026" | 0 dated 19 or 20 Dec; Oak (21 Dec) and NASS (22 Dec) returned |
-| schoolsweek.co.uk "schools news 22 December 2026" | 1 (NASS outgoing chief executive, 22 Dec) plus the 23 Dec ASCL column |
-| schoolsweek.co.uk "schools news 21 December 2026 23 December 2026" | 4 (Oak 21 Dec; pensions clawback flexibility headline 21 Dec; festive lunches 23 Dec; ASCL column 23 Dec) |
-| schoolsweek.co.uk "schools news 24 December 2026" | 0 dated 24 Dec |
-| tes.com "education news 18 December 2026" | 4 (construction cartel; Oak; IB results; headlines for curriculum costs and teacher pensions) |
-| tes.com "education news 20 December 2026" | 0 dated 19 or 20 Dec; grammar schools analysis (21 Dec) returned |
-| tes.com "education news 22 December 2026" | 1 (grammar schools analysis, 21 Dec) |
-| tes.com "education news 24 December 2026" | 1 headline (DfE AI contract, 23 Dec); 0 dated 24 Dec |
-| thestar.co.uk "Sheffield school December 2026" | Search refused: the domain cannot be searched by this tool. Open searches for Sheffield school and council news returned nothing dated in the window |
+| gov.uk "Department for Education press release 25 December 2026" | 0 |
+| gov.uk "Department for Education press release 27 December 2026" | 0 |
+| gov.uk "Department for Education press release 28 December 2026" | 0 |
+| gov.uk "Department for Education news 29 December 2026" | 1 (Office of the Schools Adjudicator decision, a Devon infant school, 29 Dec) |
+| gov.uk "Department for Education published 30 December 2026" | 2 (DfE workforce management information; Ofsted state-funded school inspections data, both 30 Dec) |
+| gov.uk "Department for Education press release 31 December 2026" | 0 press releases; deadlines falling on 31 Dec (inclusion strategy statement; pupil premium quarter 3 payments); statistics listed as announcements only |
+| gov.uk "Department for Education announcement 1 January 2027" | 0 (scheduled January items only) |
+| gov.uk "DfE Update 30 December 2026" | 0 (latest edition returned: 16 Dec) |
+| gov.uk "Ofsted December 2026" | 0 in window (latest: 8 and 10 Dec announcements) |
+| gov.uk "Ofqual December 2026" | 0 in window (latest: V Level consultations, 21 Dec) |
+| gov.uk "guidance updated December 2026 schools" | 0 in window |
+| gov.uk "New Year Honours list 2027" | 5 (main list, high awards, overseas list, military divisions, press notice, all 30 Dec) |
+| educationhub.blog.gov.uk "December 2026 schools" | 1 (honours round-up, 30 to 31 Dec) |
+| explore-education-statistics "published December 2026" | 0 in window (latest: 17 Dec) |
+| explore-education-statistics "pupil attendance in schools December 2026" (twice) | 0 (latest dated release returned: 3 Dec, data to 20 Nov) |
+| explore-education-statistics "Parental responsibility measures 2025/26" | 0 (latest release: 2024/25) |
+| schoolsweek.co.uk "schools news" for 25, 26, 27, 28-29, 30 and 31 December 2026 | 1 (New Year honours, 30 Dec); nothing else dated after 23 Dec |
+| tes.com "education news" for 25, 28, 29, 30 and 31 December 2026 | 6 (SEND workforce "patchy", 29 Dec; funding analysis, 29 Dec; honours, 30 Dec; AI task force headline, 30 Dec; safeguarding in 2027 analysis headline, 30 Dec; research round-up headline, 31 Dec) |
+| thestar.co.uk "Sheffield school December 2026" | Search refused: the domain cannot be searched by this tool. Open searches for Sheffield and South Yorkshire school and council news returned nothing dated in the window |
+| theguardian.com (education, 30 December) | Search refused: the domain cannot be searched by this tool |
 | sheffield.gov.uk "schools December 2026" | 0 new (standing dates: term dates; sixth-form applications) |
 
-Beat searches (1(d)) on Schools Week, Tes and GOV.UK: SEND, inclusion and alternative provision; behaviour, exclusions, suspensions and attendance; Ofsted and accountability; safeguarding and wellbeing; funding, workforce and pensions. Open or named searches: Teachers' Pension Scheme written statement, Teachers' Pensions service updates, MoneySavingExpert, CMA, Oak National Academy, PISA 2025, Education Committee, EPI/NFER/EEF/IFS/FFT Datalab/Sutton Trust, South Yorkshire MCA, Sheffield schools and council, NEU ballot, Talbot Specialist School, exclusion reform call for evidence, SEND bill, ASCL and PCS disputes.
+Beat searches (1(d)) on Schools Week, Tes and GOV.UK: SEND and inclusion; behaviour, exclusions, suspensions and attendance; Ofsted and accountability; safeguarding; funding; workforce and pensions; predictions for 2027. Open or named searches: BBC News (Experts at Hand), the Guardian copy of the same story, AI in Education Taskforce, Lancashire Catholic schools dispute, New Year Honours for Sheffield and South Yorkshire, EPI/NFER/Sutton Trust/IFS/FFT Datalab/Youth Endowment Fund, Teachers' Pensions, NEU ballot, Talbot Specialist School, SEND bill, Oak National Academy judicial review, exclusion reform call for evidence.
 
-Completeness test: DfE - no press release found in the window; publications were the Oak remit paper (18 Dec), the information sharing practitioner overview and family guide (18 and 24 Dec), transparency data and funding manuals. Parliament - no statement or vote on schools found inside the window; the Teachers' Pension Scheme written statement was made on 17 Dec. Statistics - none on schools found in the window; pupil attendance not confirmed. Guidance - information sharing materials (18 and 24 Dec); early years device exemption template (23 Dec). Ofsted - workforce data and childcare statistics only. Ofqual - V Level consultations (21 Dec). Schools Week and Tes leads - construction cartel, PISA, Oak, grammar schools analysis, NASS, teacher pensions. Sheffield and South Yorkshire - nothing dated in the window was returned by search.
+Completeness test: DfE - no press release found in the window; the Education Hub honours round-up, transparency data and an adjudicator decision were the only publications found. Parliament - in recess; no statement or vote. Statistics - none on schools found as published in the window. Guidance - none found as issued or updated in the window. Ofsted - inspections management information, 30 Dec. Ofqual - nothing. Schools Week and Tes leads - New Year honours; the schools minister on Experts at Hand; the AI task force. Sheffield and South Yorkshire - nothing dated in the window beyond local names in the honours list.
 
-Candidates found: 27 dated inside the window, from GOV.UK, Schools Week, Tes, UK Parliament, Teachers' Pensions and MoneySavingExpert (a quiet holiday week; the searches were repeated across seven dates). Used: 7 items.
+Candidates found: 20 dated inside the window, from BBC News, Tes, Schools Week, GOV.UK, the DfE Education Hub, the AI in Education Taskforce, the Local Democracy Reporting Service and the Mail on Sunday. Used: 4 items.
 
 ## Claims
 
 | Claim | Source URL | Source date | Result |
 |---|---|---|---|
-| CMA provisionally found 13 contractors and building surveyors breached competition law by rigging construction bids | https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel | 18 Dec 2026 | Confirmed (GOV.UK; Schools Week and Tes agree) |
-| More than 1,100 tenders affected; over 800 for school repairs; Condition Improvement Fund and schools' own budgets | same | 18 Dec 2026 | Confirmed (GOV.UK and Schools Week) |
-| Firms agreed who would win work; 'cover prices' | same | 18 Dec 2026 | Confirmed (GOV.UK) |
-| Provisional; firms can respond; should not be assumed any company has broken the law | same | 18 Dec 2026 | Confirmed (GOV.UK and Schools Week) |
-| Schools Week, same day: worst-hit areas greater London, Buckinghamshire, west Midlands, Bedfordshire | https://schoolsweek.co.uk/construction-firms-cartel-rigged-800-school-repair-bids-says-cma/ | 18 Dec 2026 | Confirmed; attributed |
-| Teachers' Pensions service update of 18 Dec: record transfer complete; priority for bereavement, serious ill-health, financial hardship | https://www.teacherspensions.co.uk/members/news/latest-news | 18 Dec 2026 | Confirmed (two searches of the Latest News listing) |
-| Written statement "Teachers' Pension Scheme: Administration and Member Payments", Lucy Powell, 17 Dec (HCWS615) | https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2026-12-17.pdf | 17 Dec 2026 | Confirmed (two parliament.uk searches). Made the day before the window; the item leads with the 18 Dec update and gives both dates |
-| Tata Consultancy Services took over administration from Capita on 1 Nov 2026 | same; Commons Library | 17 Dec 2026 | Confirmed |
-| TCS: some cases where final benefits cannot be calculated in time; interim payments must be in place; reconciled against final entitlements | same | 17 Dec 2026 | Confirmed (parliament.uk Daily Report; MoneySavingExpert quotes the same words) |
-| Paying members retiring this winter on time is 'an absolute priority' | same; https://www.moneysavingexpert.com/news/2026/12/teachers-pensions-scheme-payment-delays-tata/ | 17 Dec 2026 | Confirmed (two reports of the statement); attributed to the statement |
-| Lucy Powell is Education Secretary | parliament.uk statement listing | 17 Dec 2026 | Confirmed |
-| 'Practitioner overview: information sharing to safeguard children' on GOV.UK, 18 Dec; one-page printable poster; section 16LA Children Act 2004 | https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children | 18 Dec 2026 | Confirmed (two searches) |
-| Information Sharing Duty came into force on 30 Sept 2026 | https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people | page update 10 Sept 2026 | Confirmed (two searches) |
-| Practitioners' guide: must share information when it may help another practitioner safeguard or promote welfare of children aged 0 to 18 | https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children/information-sharing-duty-practitioners-guide | 18 Dec 2026 | Confirmed; "must" kept as the page has it |
-| Illustrated guide 'Sharing information to keep you safe' added 18 Dec; online version 24 Dec | https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people | 18 and 24 Dec 2026 | Confirmed (update log, two searches) |
-| PISA 2025 national report for England, volume 2, added to GOV.UK 17 Dec; Schools Week report 18 Dec | https://www.gov.uk/government/publications/pisa-2025-national-reports-for-england ; https://schoolsweek.co.uk/pisa-englands-pupils-less-likely-to-use-ai-for-schoolwork-than-other-countries/ | 17 and 18 Dec 2026 | Confirmed; both dates given |
-| England significantly below OECD average for feeling safe and belonging; significantly more frequent bullying | GOV.UK volume 2; Schools Week | 17 and 18 Dec 2026 | Confirmed (report and Schools Week); wording taken from the report |
-| Disadvantaged pupils less likely to feel safe or belong; more bullying | same | same | Confirmed (both) |
-| More than 5,500 pupils in 183 schools in England | Schools Week; Tes (5,619 pupils, 183 schools) | 18 Dec 2026 | Confirmed (two sources) |
-| "between February and May 2025" | Schools Week only | 18 Dec 2026 | Corrected - removed; one source only |
-| Report cautions that self-reporting is subject to some bias | Schools Week | 18 Dec 2026 | Confirmed; attributed to Schools Week |
-| Pupils in England use AI for schoolwork less often than OECD average | Schools Week | 18 Dec 2026 | Confirmed (two searches) |
-| Schools Week 22 Dec: Claire Dorer, retiring after 21 years leading the National Association of Special Schools; 'understand in more detail' | https://schoolsweek.co.uk/ministers-must-understand-private-special-schools-better/ | 22 Dec 2026 | Confirmed (three searches); organisation named as the source has it |
-| SEND reforms seek to constrain independent special school fees through tighter regulation and financial transparency | same | 22 Dec 2026 | Confirmed; attributed |
-| Tes 21 Dec: one of 31 grammar schools (3.2%) 'needs attention' or lower; 42.6% of 725 non-selective secondaries | https://www.tes.com/magazine/news/general/grammar-schools-much-less-likely-be-marked-down-ofsted-inspection | 21 Dec 2026 | Confirmed (three searches). Tes's "10 times" headline figure not used |
-| SchoolDash data; reports published up to the start of November | same | 21 Dec 2026 | Confirmed |
-| Di'Iasio: non-selective schools serving disadvantaged communities effectively penalised by inspection methodology | same | 21 Dec 2026 | Confirmed (two searches) |
-| Ofsted: inspects all schools in the same way, same standards; high achievement with selective intake hardly surprising | same | 21 Dec 2026 | Confirmed (three searches) |
-| Chief inspector's warning on the achievement grade was covered in Issue 15 | content_weekly.json as saved 18 Dec | 18 Dec 2026 | Confirmed |
-| DfE policy paper 'Oak National Academy: strategic remit and funding' dated 18 Dec | GOV.UK listings | 18 Dec 2026 | Confirmed (two searches; Schools Week says it was published on the Friday) |
-| Tes 18 Dec: benefits outweigh negative impacts; £22.8 million this financial year, up from £17.4 million in 2025-26 | https://www.tes.com/magazine/news/general/oak-national-academy-benefits-outweigh-negatives-dfe-states | 18 Dec 2026 | Confirmed (Tes twice; Schools Week agrees on £22.8m) |
-| Schools Week 21 Dec: ministers considered dissolving Oak or funding only existing resources; 2026-27 remit includes phased updates to key stage 1 to 4 resources | https://schoolsweek.co.uk/dfe-considered-axing-oak-but-kept-it-for-new-curriculum-support/ | 21 Dec 2026 | Confirmed (two searches) |
-| BESA's Caroline Wright: ministers continue to redirect money that could go directly to schools | same | 21 Dec 2026 | Confirmed |
-| High Court judgment on challenge by BESA, Publishers Association and Society of Authors expected in the new year | same | 21 Dec 2026 | Confirmed; attributed |
-| Box: 800+ | CMA press release above | 18 Dec 2026 | Confirmed; matches the item |
-| Diary: inclusion strategy statement by 31 Dec 2026 (schools receiving the inclusive mainstream fund) | https://www.gov.uk/government/publications/inclusive-mainstream-fund-2026-to-2027/inclusive-mainstream-fund-for-schools-conditions-of-grant-2026-to-2027 | current; DfE Update 16 Dec | Confirmed |
-| Diary: air-conditioning eligibility questionnaire by 8 Jan 2027 | https://www.gov.uk/government/publications/dfe-update-9-december-2026 | 25 Nov and 9 Dec 2026 | Confirmed |
+| BBC News, 29 Dec: Georgia Gould called the Experts at Hand rollout "patchy" on BBC Woman's Hour | https://www.yahoo.com/news/us/articles/special-educational-needs-reform-rollout-031139033.html | 29 Dec 2026 | Confirmed (four searches; date from Tes's report of the same remarks dated 29 Dec and a second report dated 29 Dec) |
+| Gould's title | https://www.gov.uk/government/ministers/minister-of-state--187 | current | Corrected - GOV.UK pages differ on whether "Minister for School Standards" is her current title; changed to "schools minister", as the BBC has it |
+| "a huge postcode lottery"; "a lot of work to do" | same BBC report | 29 Dec 2026 | Confirmed (three searches) |
+| Scheme places speech and language therapists, educational psychologists and others in mainstream classes; open to mainstream schools in England since September; £1.8bn over three years | same; GOV.UK guidance | 29 Dec 2026 | Confirmed (BBC report and GOV.UK) |
+| County Councils Network: "chronic short supply" | same | 29 Dec 2026 | Confirmed (three searches) |
+| Local Government Association: shortages risk undermining the programme | same | 29 Dec 2026 | Confirmed (two searches) |
+| Derek Munn, Royal College of Speech and Language Therapists: "some areas are well ahead" | same | 29 Dec 2026 | Confirmed (two searches) |
+| Gould: "absolutely determined" that everywhere has the same access | same | 29 Dec 2026 | Confirmed (two searches) |
+| BBC: wider SEND plans expected early in the new year | same | 29 Dec 2026 | Confirmed |
+| RCSLT survey: 63% of services short of staff; £26m and £15m training figures | same | 29 Dec 2026 | Cut - returned by one search only |
+| Inclusion strategy statement: schools receiving the inclusive mainstream fund must publish for 2026 to 2027 by 31 Dec 2026, on their websites | https://www.gov.uk/government/publications/inclusive-mainstream-fund-2026-to-2027/inclusive-mainstream-fund-for-schools-conditions-of-grant-2026-to-2027 ; DfE Update academies 16 Dec | current; 16 Dec 2026 | Confirmed (three searches) |
+| Statement must include detail of activities and budgeted costs; separate statement for each academy; trusts can pool funding | same | current | Confirmed; "must" kept as the page has it |
+| DfE intends the annual requirement to continue | same | current | Confirmed |
+| The fund and Experts at Hand are both part of the SEND reforms | https://www.gov.uk/government/consultations/send-reform-putting-children-and-young-people-first/send-reform-putting-children-and-young-people-first-html-version | 2026 | Confirmed |
+| AI in Education Taskforce: independent; co-chaired by Sir Anthony Seldon and Tim Bunting; in association with The Times; more than 60 members | https://www.aieducationtaskforce.co.uk/ | undated page | Confirmed (three searches of the taskforce's site) |
+| Launched on 30 December | Tes news listing (30 Dec); press reports "launched on Wednesday" | 30 Dec 2026 | Confirmed (Tes listing dated 30 Dec; reports say Wednesday, which node gives as 30 Dec) |
+| Taskforce says the UK is falling behind in its response | https://www.aieducationtaskforce.co.uk/ | undated page | Confirmed (two searches) |
+| Framework due April 2027; call for evidence open until midnight on 14 Feb 2027 | same | undated page | Confirmed |
+| Rishi Sunak advises the taskforce and called for AI lessons in schools | https://uk.news.yahoo.com/rishi-sunak-calls-ai-lessons-131954743.html | 30 Dec 2026 | Confirmed (three searches) |
+| Seldon's criticism of DfE; "Powell welcomed the initiative" | press reports | 30 Dec 2026 | Cut - DfE's response not found; one report only for Powell |
+| DfE EdTech and AI product safety certification consultation closes 11:59pm, 4 Feb 2027 | https://www.gov.uk/government/consultations/introducing-an-edtech-and-ai-product-safety-certification-scheme | current | Confirmed |
+| New Year Honours List 2027 published on GOV.UK, 30 Dec | https://www.gov.uk/government/publications/new-year-honours-list-2027 | 30 Dec 2026 | Confirmed |
+| Kiran Gill, founder of The Difference, CBE | https://educationhub.blog.gov.uk/2026/12/the-kings-new-year-honours-list-2027-whos-been-recognised-for-services-to-education-skills-and-childrens-social-care/ ; Tes; Schools Week | 30 Dec 2026 | Confirmed (three sources) |
+| Tom Campbell, chief executive of E-ACT, CBE | https://www.tes.com/magazine/news/general/new-year-honours-list-2027-school-sector-figures-honoured ; Schools Week | 30 Dec 2026 | Confirmed (two sources) |
+| Amanda Allard, formerly director of the Council for Disabled Children, honoured for services to children with SEND | Education Hub; Tes | 30 Dec 2026 | Corrected - grade removed (OBE in two places, listed under CBE in one) |
+| Susan Acland-Hood, former DfE permanent secretary, Dame Commander of the Order of the Bath, for public service | GOV.UK; Education Hub; Schools Week; Tes | 30 Dec 2026 | Confirmed (four sources) |
+| Schools Week counts 64 others with links to England's schools community | https://schoolsweek.co.uk/new-year-honours-ex-dfe-boss-susan-acland-hood-made-a-dame/ | 30 Dec 2026 | Confirmed (three searches) |
+| Schools Week breakdown (five CBEs, 18 OBEs, 32 MBEs, nine BEMs) | same | 30 Dec 2026 | Cut - returned by one search, not by the re-check |
+| Natalie Poornomansy, primary teacher, Outwood Primary Academy Woodlands, Doncaster, British Empire Medal for services to education | Education Hub; GOV.UK list | 30 Dec 2026 | Confirmed (two sources) |
+| Professor Sally Pearse, Sheffield Hallam University, recognised for services to early years and to education | GOV.UK list as reprinted by Yahoo News UK, Yorkshire Live and others | 30 Dec 2026 | Confirmed (three searches); grade not stated in the brief |
+| Box: Experts at Hand - around £1.8 billion over three years; initial delivery from September 2026; no diagnosis needed; additional to, not replacing, EHC plan support; local authorities work with integrated care boards | https://www.gov.uk/government/publications/supporting-send-reform-developing-the-experts-at-hand-offer/developing-and-delivering-the-experts-at-hand-offer-in-year-1-supporting-guidance ; https://www.gov.uk/government/publications/experts-at-hand-local-authority-send-transformation-fund | 2026 | Confirmed (GOV.UK) |
+| Diary: Sheffield spring term starts 4 Jan 2027 | https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates | current | Confirmed |
+| Diary: air-conditioning eligibility questionnaire by 8 Jan 2027 | https://www.gov.uk/government/publications/dfe-update-25-november-2026 ; https://www.gov.uk/government/publications/dfe-update-9-december-2026 | 25 Nov and 9 Dec 2026 | Confirmed |
 | Diary: settlement consultation closes 14 Jan 2027 | https://www.gov.uk/government/consultations/provisional-local-government-finance-settlement-2027-to-2028-consultation/provisional-local-government-finance-settlement-2027-to-2028-consultation | 17 Dec 2026 | Confirmed |
-| Diary: Education Committee NEET and attainment gap inquiry, written evidence by 29 Jan 2027 | https://committees.parliament.uk/committee/203/education-committee/ | opened 10 Dec 2026 | Confirmed (two searches) |
+| Diary: spring school census day 21 Jan 2027 | https://www.gov.uk/guidance/complete-the-school-census/census-dates | current | Confirmed |
 | Diary: Sheffield sixth-form applications close 31 Jan 2027 | https://www.sheffield.gov.uk/sites/default/files/2026-09/sixth-form-application-info-entry-2027.pdf | Sept 2026 | Confirmed |
-| Diary: curriculum consultation closes 11:59pm 7 Feb 2027 | https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child | 30 Nov 2026 | Confirmed |
+| Diary: curriculum consultation closes 11:59pm, 7 Feb 2027 | https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child | 30 Nov 2026 | Confirmed |
 | Top line | items above | - | Re-read; matches the checked items |
-| Special schools pensions clawback: DfE gives councils more flexibility | GOV.UK high needs operational guide (December 2026 update, announced in DfE Update 16 Dec); Tes 17 Dec; Schools Week headline 21 Dec | 16, 17 and 21 Dec 2026 | Cut - the guidance change and Tes report are dated before the window, and the Schools Week article of 21 Dec was returned as a headline only, not as a page |
-| DfE AI delivery partner contract, up to £30m | Tes headline 23 Dec; award notice 17 Dec (via Daily) | 23 Dec 2026 | Cut - Tes article page not returned; notice dated before the window |
-| ASCL general secretary's column asking for a delivery plan | https://schoolsweek.co.uk/a-new-years-resolution-for-andy-burnham-work-with-schools-to-deliver-reform/ | 23 Dec 2026 | Cut - opinion piece; lowest priority |
-| Antisemitism review page updated | GOV.UK | 21 Dec 2026 | Cut - what changed on 21 Dec was not identified |
-| Tes: unfunded costs of the new curriculum | Tes headline | 18 Dec 2026 | Cut - article page not returned |
-| TCS hardship phone line for interim payments | https://www.moneysavingexpert.com/news/2026/12/teachers-pensions-scheme-payment-delays-tata/ | December 2026, day not shown | Cut - article's own date not confirmed |
-| Tes and Schools Week headlines on Powell and interim payments | headlines only | 18 Dec (Tes) | Cut - pages not returned; the written statement itself was used |
-| Early years digital device medical exemption template | GOV.UK | 23 Dec 2026 | Cut - early years only |
-| Tes: more schools carrying out lockdown drills | Tes | about three weeks old | Cut - before the window |
-| Tes: Speakers Trust oracy report | Tes | about five weeks old | Cut - before the window |
-| DSG allocations 2027 to 2028 | DfE Update 16 Dec | 16 Dec 2026 | Cut - before the window |
-| IB November results | Tes | 18 Dec 2026 | Cut - less relevant to the brief |
-| Ofqual V Level subject-level consultations | GOV.UK | 21 Dec 2026 | Cut - post-16 technical; less relevant |
-| Open academies data; spend control data; teacher training funding manuals; Ofsted workforce and childcare statistics | GOV.UK | 18 to 23 Dec 2026 | Cut - minor |
-| PCS civil service strike of 17 Dec | open search | 16 and 17 Dec | Cut - before the window; DfE participation not confirmed |
-| Sheffield and South Yorkshire stories | open searches; sheffield.gov.uk | - | Cut - nothing dated in the window was returned |
+| Lancashire Catholic schools: minister Paul Waugh's letter on a "genuine" choice over academy conversion | https://www.blogpreston.co.uk/2026/12/government-tells-catholic-church-schools-in-preston-must-be-given-choice-in-academy-row/ ; https://lancashire.thelead.uk/p/government-intervenes-in-catholic | late Dec 2026, day not shown | Cut - content confirmed by four searches, but no search returned the reports' own date (the Daily of 28 Dec gave 26 Dec) |
+| Tes: "4 things schools need to know about education funding in 2027" | Tes listing | 29 Dec 2026 | Cut - article page not returned |
+| Tes: "Safeguarding in 2027" analysis; research round-up | Tes listing | 30 and 31 Dec 2026 | Cut - headlines only |
+| Mail on Sunday: languages under the curriculum reforms | aggregator listing (Daily, 28 Dec) | 26 Dec 2026 | Cut - no page from the paper returned |
+| Ofsted state-funded school inspections data; DfE workforce data; adjudicator decision | GOV.UK | 29 and 30 Dec 2026 | Cut - minor |
+| Pupil attendance, school funding and parental responsibility measures statistics listed for 31 Dec | GOV.UK announcements | - | Cut - listed as announcements; no published release was returned |
+| Teachers' pensions and 1 January retirements | Teachers' Pensions; Tes; Schools Week | latest 18 to 24 Dec | Cut - no development dated in the window |
 
-Watch-list: NEU national ballot - still paused, no relaunch found; not used. Talbot Specialist School - nothing after 22 November; not used. Exclusion reform call for evidence - no response found; not used. Teachers' pensions administration - used (statement 17 Dec, service update 18 Dec). Pensions clawback - development found but cut (see above). SEND bill and consultation response - nothing published; not used. Curriculum, Ofsted changes, RISE, bursaries, ten-year plan, DSG deficit grant, SATs review, Bromcom - no new dated development found; not repeated.
+Watch-list: NEU national ballot - still paused, no relaunch found; not used. Talbot Specialist School - nothing after 22 November; not used. Exclusion reform call for evidence - no response found; not used. SEND bill and consultation response - the BBC says plans are expected early in the new year; nothing published. Oak judgment, CMA final decision - nothing new found. Curriculum, Ofsted changes, ten-year plan, pensions clawback, DSG - no new dated development found; not repeated.
 
-Totals: 41 confirmed, 1 corrected, 16 cut.
+Totals: 33 confirmed, 2 corrected, 10 cut.
