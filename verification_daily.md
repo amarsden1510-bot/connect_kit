@@ -1,72 +1,63 @@
-# Verification - Connect Daily, Thursday 31 December 2026
+# Verification - Connect Daily, Friday 1 January 2027
 
-Window: 06:00 Wednesday 30 December 2026 to 06:03 Thursday 31 December 2026 (Wednesday 30; early Thursday 31). Date and weekday from node: "Thu, 31 Dec 2026 06:03:28 GMT". Sheffield schools are on holiday (spring term starts 4 January 2027).
+Window: 06:00 Thursday 31 December 2026 to 06:03 Friday 1 January 2027 (Thursday 31 December; early Friday 1 January, a bank holiday). Date and weekday from node: "Fri, 01 Jan 2027 06:03:14 GMT". Sheffield schools are on holiday (spring term starts 4 January 2027).
 
-Last saved edition: Wednesday 30 December 2026 (Experts at Hand, Tes funding analysis). watchlist.md as checked on Friday 25 December 2026 was read and used.
+Last saved edition: Thursday 31 December 2026 (New Year Honours; inclusion strategy deadline). watchlist.md as checked on Friday 25 December 2026 was read and used.
 
-Final word count (step 4A(j)): 441 (limit 600). Below the 450 target because only one story fell inside the window; nothing was added to pad it.
+Final word count (step 4A(j)): 214 (limit 600). Quiet-day edition: no items, so it is well below the 450 target; nothing was added to pad it.
 
-Web fetch was not on the allow list, so every check below was made with web search. thestar.co.uk could not be searched by domain (refused by the search tool); open searches were used for Sheffield news.
+Web fetch was not on the allow list, so every check below was made with web search. thestar.co.uk and theguardian.com could not be searched by domain (refused by the search tool); open searches were used instead.
 
 ## Step 1(c) searches and in-window results
 
-- gov.uk "Department for Education press release 30 December 2026": 0 press releases; 1 transparency item dated 30 December (DfE monthly workforce management information: 2026 to 2027) - not used.
-- gov.uk "Department for Education press release 31 December 2026": 0 in window.
-- schoolsweek.co.uk "schools news 30 December 2026": 0 from the listing search; the Schools Week honours report of 30 December was found by a later search (1 in window).
-- schoolsweek.co.uk "schools news 31 December 2026": 0 in window.
-- tes.com "education news 30 December 2026": 0 in window (latest items are 29 December, covered yesterday).
-- tes.com "education news 31 December 2026": 0 in window.
-- gov.uk "guidance updated December 2026 schools": 0 in window (DfE Update of 16 December is the latest).
-- gov.uk "Ofsted December 2026": 0 in window.
+- gov.uk "Department for Education press release 31 December 2026": 0 in window (returned DfE Update 16 December and deadlines falling on 31 December, no press release).
+- gov.uk "Department for Education press release 1 January 2027": 0 in window.
+- schoolsweek.co.uk "schools news 31 December 2026": 0 in window (latest is the honours report of 30 December, covered yesterday).
+- schoolsweek.co.uk "schools news 1 January 2027": 0 in window.
+- tes.com "education news 31 December 2026": 0 in window (latest dated items are 30 December).
+- tes.com "education news 1 January 2027": 0 in window.
+- gov.uk "guidance updated December 2026 schools": 0 in window.
+- gov.uk "Ofsted December 2026": 0 in window (latest 10 December).
 - gov.uk "Ofqual December 2026": 0 in window.
-- gov.uk "DfE Update 30 December 2026": no edition for 30 December returned; latest is 16 December.
+- gov.uk "DfE Update 30 December 2026": no edition returned; latest is 16 December.
 - explore-education-statistics "published December 2026": 0 in window.
-- explore-education-statistics "pupil attendance in schools December 2026": 0 in window (latest release dated 17 December; not used).
-- gov.uk "official statistics announcements Department for Education 31 December 2026": nothing scheduled for today was returned.
-- thestar.co.uk "Sheffield school December 2026": refused (domain not accessible). Open searches for Sheffield school news and Sheffield honours: 0 school or trust items in window.
-- sheffield.gov.uk "schools December 2026": 0 in window.
-- gov.uk "New Year Honours 2027": 1 in window (list published by the Cabinet Office at 22:30 on 30 December 2026).
+- explore-education-statistics "pupil attendance in schools December 2026" (and "Week 51 2026", "Week 49 2026"): 0 in window. Latest release is Week 49 2026, published 17 December 2026; its figures were not returned, so it was not used.
+- gov.uk searches for the school funding statistics, parental responsibility measures 2025/26 and pupil attendance announcements: no release dated inside the window was returned; nothing is said about them in the edition.
+- thestar.co.uk "Sheffield school December 2026": refused (domain not accessible). Open searches for Sheffield school news, Sheffield City Council SEND and schools news, and South Yorkshire honours: 0 secondary, trust or council items in window.
+- sheffield.gov.uk "schools December 2026" and "schools January 2027": 0 in window.
 - Beat searches (schoolsweek.co.uk: national policy and legislation; behaviour, exclusions, suspensions and attendance; safeguarding and wellbeing. tes.com: SEND, inclusion and AP; Ofsted and accountability; funding): 0 in window.
-- Open searches: BBC News and Guardian education for 30 December, national schools news for 30 and 31 December, teachers' pensions, SEND bill and consultation response: 0 further in window that could be used.
+- Open searches: BBC News and national schools news for 31 December and 1 January; Education Secretary and new year; union statements; teachers' pensions and 1 January retirements; SEND bill and consultation response; year-ahead pieces on Schools Week and Tes: 0 in window that could be used.
 
-Candidates found: 10. Used: 2 sources (GOV.UK honours list; Schools Week honours report), written as 3 items.
+Quiet-day test: every search in 1(c) was run for both days in the window and all came back empty, as listed above.
+
+Candidates found: 7. Used as items: 0.
 
 ## Claims
 
-- Top line 1 and item 1: New Year Honours List 2027 published by the Cabinet Office at 22:30 on Wednesday 30 December 2026 - https://www.gov.uk/government/publications/new-year-honours-list-2027 - 30 December 2026 - confirmed in three searches (news copies of the list are time-stamped from 22:30 on 30 December).
-- Item 1: Susan Elizabeth Acland-Hood, Dame Commander of the Order of the Bath, listed under "For Public Service" - GOV.UK list PDF and https://www.gov.uk/government/publications/new-year-honours-list-2027-high-awards/new-year-honours-list-2027-high-awards-html - 30 December 2026 - confirmed in three searches.
-- Top line 1: "former" DfE permanent secretary - Simon Ridley's appointment announced 21 October 2026, https://www.gov.uk/government/news/simon-ridley-appointed-as-new-department-for-education-permanent-secretary ; in post from 20 November 2026 (DfE annual report) - confirmed.
-- Item 2: Schools Week report "New year honours: Damehood for ex-DfE boss Susan Acland-Hood" - https://schoolsweek.co.uk/new-year-honours-ex-dfe-boss-susan-acland-hood-made-a-dame/ - 30 December 2026 (dated 30 December in two search results; cannot predate the 22:30 release) - confirmed.
-- Item 2: Acland-Hood left DfE in November after more than six years in post - same Schools Week report - confirmed.
-- Top line 1 and item 2: 64 others with links to England's schools community - same report - confirmed in four searches.
-- Item 2: five CBEs, 18 OBEs, 32 MBEs and nine British Empire Medals (5+18+32+9 = 64) - same report - confirmed in three searches; sum checked.
-- Item 2: 13 academy trust CEOs and other senior leaders, 13 heads and senior leaders of schools and sixth form colleges, five teachers - same report - confirmed in three searches.
-- Item 3: Kiran Gill, founder and CEO of The Difference, CBE - same report; also Eastern Eye's list - confirmed.
-- Item 3: Tom Campbell, chief executive of E-ACT, CBE - same report; GOV.UK list shows Thomas John Campbell, Chief Executive Officer, E-ACT, in the CBE division - confirmed.
-- Item 3: Natalie Perera, who set up the Education Policy Institute, named among the recipients - same report - confirmed. Corrected: the draft said she was among "the CBEs" and "now works at AQA"; Schools Week's page was not consistently returned with her award level or the AQA detail, so the item now says only that she is named, and the AQA detail was cut.
-- Item 3: Gill's entry in the GOV.UK list (Laura-Kiran Kushwant Gill, Founder and Chief Executive Officer, The Difference Charity) is for services to education - GOV.UK list PDF - confirmed.
-- Item 2 lede: corrected from "65 honours" (own arithmetic) to "64 others", Schools Week's own figure.
-- Top line 2, diary and box: schools receiving the inclusive mainstream fund must publish their 2026 to 2027 inclusion strategy statement by 31 December 2026 - https://www.gov.uk/government/publications/inclusive-mainstream-fund-2026-to-2027/inclusive-mainstream-fund-for-schools-conditions-of-grant-2026-to-2027 and DfE Update academies, 16 December 2026 ("on their websites by Thursday 31 December 2026") - confirmed in three searches; no change to the deadline found.
-- Top line 2 action and box: MATs can pool the fund across academies but a separate statement must be published for each academy - same conditions of grant - confirmed in two searches.
-- Box: statement must include detail of activities invested in to alleviate barriers to learning and participation, and budgeted costs - same conditions of grant - confirmed in two searches.
-- "Yesterday" (Wednesday 30 December) and "today" (Thursday 31 December) - node - confirmed.
-- Diary, 4 Jan 2027: spring term starts for Sheffield community and voluntary controlled schools ("Monday 4 January 2027 until Friday 12 February 2027") - https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates - confirmed.
-- Diary, 8 Jan 2027: questionnaire on eligibility for portable air-conditioning units for summer 2027 exams to be completed by Friday 8 January 2027 - DfE Update, 25 November and 9 December 2026, https://www.gov.uk/government/publications/dfe-update-9-december-2026 - confirmed.
+- Top line 1: quiet window - the searches above - confirmed (no in-window source found on any of the sites named).
+- "Yesterday, 31 December" is Thursday 31 December 2026 - node ("Thu, 31 Dec 2026") - confirmed.
+- Top line 2: schools receiving the inclusive mainstream fund had to publish their 2026 to 2027 inclusion strategy statement by 31 December 2026 - https://www.gov.uk/government/publications/inclusive-mainstream-fund-2026-to-2027/inclusive-mainstream-fund-for-schools-conditions-of-grant-2026-to-2027 and DfE Update academies, 16 December 2026 - confirmed in two searches; no change to the deadline found.
+- Top line 2 action: a separate statement must be published for each academy in a trust - same conditions of grant - confirmed.
+- Diary, 4 Jan 2027: spring term starts for Sheffield community and voluntary controlled schools ("Monday 4 January 2027 until Friday 12 February 2027") - https://www.sheffield.gov.uk/schools-childcare/school-information-term-dates - confirmed in two searches.
+- Diary, 8 Jan 2027: eligibility questionnaire for portable air-conditioning units for summer 2027 exams (schools and FE providers) to be completed by Friday 8 January 2027 - https://www.gov.uk/government/publications/dfe-update-9-december-2026 (first announced in DfE Update, 25 November 2026) - confirmed.
 - Diary, 31 Jan 2027: closing date for Sheffield sixth-form applications for 2027 entry - https://www.sheffield.gov.uk/sites/default/files/2026-09/sixth-form-application-info-entry-2027.pdf - confirmed in two searches.
-- Top line and box re-read against the items - consistent. No weekday names in the diary; lines in date order. No quotations used.
+- Diary, 14 Feb 2027: AI in Education Taskforce call for evidence closes on Sunday 14 February 2027; co-chairs Sir Anthony Seldon and Tim Bunting; developing a national framework for AI in schools - https://www.aieducationtaskforce.co.uk/ - confirmed in two searches of the taskforce's own site. Included as a diary date only (see "Cut or not used"). Chosen ahead of nearer dates already covered in earlier editions (14 January local government finance settlement consultation; 29 January Education Committee evidence; 7 February curriculum consultation).
+- Diary: no weekday names; lines in date order; all four dates in the future - confirmed.
+- Box: suspension rate 3.77 per 100 pupils in autumn term 2025/26, down from 4.02 in autumn term 2024/25 - https://explore-education-statistics.service.gov.uk/find-statistics/suspensions-and-permanent-exclusions-in-england/2025-26-autumn-term - published 19 November 2026 - confirmed in two searches (rate is per 100 pupils; England, state-funded primary, secondary and special schools).
+- Box: 3,300 permanent exclusions, down from 3,700; rate 0.04 in both terms - same release - confirmed in two searches. No percentage change stated.
+- Box: "the latest release" - GOV.UK exclusions statistics collection lists autumn term 2025 to 2026 first, https://www.gov.uk/government/statistics/suspensions-and-permanent-exclusions-in-england-autumn-term-2025-to-2026 - confirmed.
+- Top line and box re-read against the checked claims - consistent. No quotations used.
 
 ## Cut or not used
 
-- Delia Smith (Ark Academy) CBE - sources disagreed on the grade - cut before drafting.
-- A remark attributed to Kiran Gill about suspension days - source page not identified - cut before drafting.
-- "The SEN information report remains a statutory requirement" (box) - not clearly from the conditions of grant - cut before drafting.
-- FE Week, "New year honours 2027: Who got what in FE and skills?" - article's own date not returned - not used.
-- South Yorkshire entries in the honours list (Barnsley and Doncaster primary and early years staff) - name and citation pairings jumbled in the returned text; primary-only - not used.
-- Sheffield SEND monitoring visit outcome (Ofsted and CQC; council news item dated 20 November 2026) - before the window - not used.
-- Tes, "Teacher pension admin delays 'unacceptable', says Powell" - dated 18 December - before the window - not used.
-- Examiner Live report of 30 December on a West Yorkshire village primary's Ofsted report - outside the area, single primary school - not used.
-- DfE monthly workforce management information (30 December) - transparency data of no direct use to schools - not used.
+- National AI in Education Taskforce launch and call for evidence (Tes, "Task force warns UK is 'falling behind' on AI in education"; PA report "Rishi Sunak calls for AI lessons in school") - launched on Wednesday 30 December 2026, before the window, and not covered in yesterday's edition; the Tes article was returned as a headline only. Not used as an item. Its closing date is in the diary. For the Weekly to consider.
+- Tes, "New Year Honours list 2027: school sector figures recognised" - 30 December - before the window; honours covered yesterday.
+- Tes, "SEND: Pupils 'more likely to feel belonging' in special schools" (Sutton Trust polling) and "More schools carrying out security lockdown drills" (Teacher Tapp) - article dates not returned; not used.
+- Tes headline "Could a virtual reality headset help beat exam stress?" - article and date not returned; not used.
+- South Yorkshire entries in the honours list (Barnsley and Doncaster primary and early years staff; Sheffield Hallam and University of Sheffield academics) - list dated 30 December, before the window; grades not confirmed; not used.
+- Reports on private school closures in 2026 (Yahoo; School Management Plus) - dates not returned; independent sector only; not used.
+- DfE pupil attendance, Week 49 2026 (published 17 December) - before the window; figures not returned; not used.
 
-Watch-list re-checks: inclusion strategy deadline (unchanged; remove after today); no SEND bill or consultation response found; no DfE Update after 16 December found; teachers' pensions (nothing dated inside the window); pupil attendance (latest release 17 December, figures not returned, not used). NEU ballot, Talbot Specialist School and the curriculum consultation were not relied on and not re-checked.
+Watch-list re-checks: inclusion strategy deadline (passed 31 December; remove from the watch-list); no SEND bill or consultation response found; no DfE Update after 16 December found; teachers' pensions (nothing dated inside the window); pupil attendance (latest release 17 December, figures not returned). NEU ballot, Talbot Specialist School and the curriculum consultation were not relied on and not re-checked.
 
-Totals: 20 claims confirmed, 2 corrected, 1 cut after drafting (plus 3 cut before drafting and 6 candidates not used).
+Totals: 13 claims confirmed, 0 corrected, 0 cut after drafting (7 candidates not used).
